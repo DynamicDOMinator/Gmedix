@@ -1,20 +1,14 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./LocaleLink";
 import Image from "next/image";
 import { useLanguage } from "./LanguageContext";
-import { Phone, Mail, MapPin, AlertCircle } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, articlePaths } = useLanguage();
 
-  const labels = {
-    en: { nav: "Navigation", legal: "Compliance", help: "Assistance", support: "Direct Support" },
-    ru: { nav: "Навигация", legal: "Юр. информация", help: "Помощь", support: "Поддержка" },
-    es: { nav: "Navegación", legal: "Cumplimiento", help: "Asistencia", support: "Soporte Directo" }
-  };
-
-  const l = labels[t.lang] || labels.en;
+  const l = t.footer;
 
   return (
     <footer className="bg-white border-t border-gray-200 pt-24 pb-12 relative overflow-hidden">
@@ -29,17 +23,11 @@ export default function Footer() {
               <Image src="/logo2.png" alt="GMedix" width={200} height={200} className="w-auto h-16 md:h-20 object-contain" />
             </Link>
             <p className="text-gray-500 text-sm leading-relaxed mb-8">
-              {t.footer?.desc || "Coordinating clinical excellence and seamless medical journeys for international patients in Istanbul, Turkey."}
+              {l.desc}
             </p>
             <div className="flex items-center gap-4">
-              <a href="https://instagram.com/gravity.med" className="w-10 h-10 rounded-full bg-black/5 flex items-center justify-center text-gray-500 hover:bg-[#C9A96E] hover:text-[#0D1B2A] transition-all shadow-lg">
+              <a href="https://instagram.com/gravity.med" aria-label="Instagram" className="w-10 h-10 rounded-full bg-black/5 flex items-center justify-center text-gray-500 hover:bg-[#C9A96E] hover:text-[#0D1B2A] transition-all shadow-lg">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-black/5 flex items-center justify-center text-gray-500 hover:bg-[#C9A96E] hover:text-[#0D1B2A] transition-all shadow-lg">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-black/5 flex items-center justify-center text-gray-500 hover:bg-[#C9A96E] hover:text-[#0D1B2A] transition-all shadow-lg">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
               </a>
             </div>
           </div>
@@ -53,6 +41,9 @@ export default function Footer() {
               <li><Link href="/medical-tourism" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.nav.tourism}</Link></li>
               <li><Link href="/results" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.nav.results}</Link></li>
               <li><Link href="/about" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.nav.about}</Link></li>
+              <li><Link href="/guarantee" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.navSubmenu.tourism.guarantee}</Link></li>
+              <li><Link href="/faq" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.footer.faq}</Link></li>
+              {articlePaths.length > 0 && <li><Link href="/blog" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.blog}</Link></li>}
             </ul>
           </div>
 
@@ -60,9 +51,11 @@ export default function Footer() {
           <div>
             <h4 className="text-[#0D1B2A] font-black text-xs uppercase tracking-[0.3em] mb-8">{l.legal}</h4>
             <ul className="space-y-4">
-              <li><Link href="/legal/privacy-policy" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.footer.privacy}</Link></li>
-              <li><Link href="/legal/terms-and-conditions" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.footer.terms}</Link></li>
-              <li><Link href="/legal/medical-disclaimer" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">Medical Disclaimer</Link></li>
+              <li><Link href="/legal/privacy-policy" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.legal.privacy}</Link></li>
+              <li><Link href="/legal/terms-and-conditions" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.legal.terms}</Link></li>
+              <li><Link href="/legal/medical-disclaimer" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.legal.disclaimer}</Link></li>
+              <li><Link href="/legal/cookie-policy" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.legal.cookies}</Link></li>
+              <li><Link href="/legal/company-details" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.legal.company}</Link></li>
             </ul>
           </div>
 
@@ -76,19 +69,27 @@ export default function Footer() {
                 </div>
                 <div>
                   <span className="text-[9px] text-gray-500 font-black uppercase tracking-widest block mb-1">WhatsApp</span>
-                  <a href="tel:+905498728012" className="text-[#0D1B2A] font-bold hover:text-[#C9A96E] transition-colors">+90 549 872 80 12</a>
+                  <a href={t.phone.tel} dir="ltr" className="text-[#0D1B2A] font-bold hover:text-[#C9A96E] transition-colors">{t.phone.display}</a>
                 </div>
               </div>
-             
+              <div className="flex items-start gap-4">
+                <div className="p-2 rounded-lg bg-black/5 text-[#C9A96E]">
+                  <Mail size={18} />
+                </div>
+                <div>
+                  <span className="text-[9px] text-gray-500 font-black uppercase tracking-widest block mb-1">{t.form.email}</span>
+                  <a href="mailto:patientcare@gmedix.online" className="text-[#0D1B2A] font-bold hover:text-[#C9A96E] transition-colors break-words">patientcare@<wbr />gmedix.online</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-8 pt-8 border-t border-gray-100 text-gray-500 text-[10px] font-bold uppercase tracking-widest">
-          <p>{t.footer.rights}</p>
+          <p>{l.rights}</p>
           <div className="flex gap-8">
-            <Link href="/legal/privacy-policy" className="hover:text-[#0D1B2A] transition-colors">{t.footer.privacy}</Link>
-            <Link href="/legal/terms-and-conditions" className="hover:text-[#0D1B2A] transition-colors">{t.footer.terms}</Link>
+            <Link href="/legal/privacy-policy" className="hover:text-[#0D1B2A] transition-colors">{t.legal.privacy}</Link>
+            <Link href="/legal/terms-and-conditions" className="hover:text-[#0D1B2A] transition-colors">{t.legal.terms}</Link>
           </div>
         </div>
       </div>

@@ -1,13 +1,20 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./LocaleLink";
+import { usePathname } from "next/navigation";
+import { LOCALES, localePath, stripLocale } from "./i18n";
 import { useState, useEffect } from "react";
 import { useLanguage } from "./LanguageContext";
 import Image from "next/image";
-import { ChevronDown, Menu, X, Phone, Upload, Calendar } from "lucide-react";
+import { ChevronDown, Menu, X, Phone, Upload } from "lucide-react";
 
 export default function Navbar() {
-  const { lang, changeLanguage, t } = useLanguage();
+  const { lang, t, articlePaths } = useLanguage();
+  const pathname = usePathname();
+  const route = stripLocale(pathname);
+  // Articles have a different address in each language; other pages only change the prefix.
+  const article = articlePaths.find((a) => stripLocale(decodeURI(a[lang])) === decodeURI(route));
+  const pathIn = (l) => article?.[l] ?? localePath(route, l);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [openMobileSection, setOpenMobileSection] = useState(null);
@@ -18,12 +25,7 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close mobile menu on route change
-  useEffect(() => {
-    setIsMobileMenuOpen(false);
-  }, [lang]);
-
-  const ns = t.navSubmenu || {};
+  const ns = t.navSubmenu;
 
   const navLinks = [
     { name: t.nav.home, href: "/" },
@@ -31,39 +33,42 @@ export default function Navbar() {
       name: t.nav.services,
       href: "/services",
       submenu: [
-        { name: ns.services?.general || "General Dentistry", href: "/services/general-dentistry" },
-        { name: ns.services?.cosmetic || "Cosmetic Dentistry", href: "/services/cosmetic-dentistry" },
-        { name: ns.services?.orthodontics || "Orthodontics", href: "/services/orthodontics" },
-        { name: ns.services?.endodontics || "Endodontics", href: "/services/endodontics" },
-        { name: ns.services?.periodontics || "Periodontics", href: "/services/periodontics" },
-        { name: ns.services?.oral_surgery || "Oral Surgery", href: "/services/oral-surgery" },
-        { name: ns.services?.pediatric || "Pediatric Dentistry", href: "/services/pediatric-dentistry" },
-        { name: ns.services?.emergency || "Emergency Dentistry", href: "/services/emergency-dentistry" },
+        { name: ns.services.general, href: "/services/general-dentistry" },
+        { name: ns.services.cosmetic, href: "/services/cosmetic-dentistry" },
+        { name: ns.services.orthodontics, href: "/services/orthodontics" },
+        { name: ns.services.endodontics, href: "/services/endodontics" },
+        { name: ns.services.periodontics, href: "/services/periodontics" },
+        { name: ns.services.oral_surgery, href: "/services/oral-surgery" },
+        { name: ns.services.pediatric, href: "/services/pediatric-dentistry" },
+        { name: ns.services.emergency, href: "/services/emergency-dentistry" },
+        { name: ns.services.veneers, href: "/veneers" },
+        { name: ns.services.crowns, href: "/zirconia-crowns" },
       ]
     },
     {
       name: t.nav.implants,
       href: "/services/dental-implants",
       submenu: [
-        { name: ns.implants?.single || "Single Implants", href: "/services/dental-implants" },
-        { name: ns.implants?.allOn4 || "All-on-4 / All-on-6", href: "/services/dental-implants/all-on-4-all-on-6" },
-        { name: ns.implants?.types || "Types & Materials", href: "/services/dental-implants/types-and-materials" },
-        { name: ns.implants?.aftercare || "Aftercare & Eligibility", href: "/services/dental-implants/aftercare-and-eligibility" },
+        { name: ns.implants.single, href: "/services/dental-implants" },
+        { name: ns.implants.allOn4, href: "/services/dental-implants/all-on-4-all-on-6" },
+        { name: ns.implants.types, href: "/services/dental-implants/types-and-materials" },
+        { name: ns.implants.aftercare, href: "/services/dental-implants/aftercare-and-eligibility" },
       ]
     },
     {
       name: t.nav.tourism,
       href: "/medical-tourism",
       submenu: [
-        { name: ns.tourism?.packages || "Treatment Packages", href: "/medical-tourism/packages" },
-        { name: ns.tourism?.travel || "Travel & Visa", href: "/medical-tourism/travel-and-visa" },
-        { name: ns.tourism?.journey || "Patient Journey", href: "/medical-tourism/patient-journey" },
-        { name: ns.tourism?.pricing || "Pricing & Finance", href: "/medical-tourism/pricing-financing-and-insurance" },
+        { name: ns.tourism.packages, href: "/medical-tourism/packages" },
+        { name: ns.tourism.travel, href: "/medical-tourism/travel-and-visa" },
+        { name: ns.tourism.journey, href: "/medical-tourism/patient-journey" },
+        { name: ns.tourism.pricing, href: "/medical-tourism/pricing-financing-and-insurance" },
+        { name: ns.tourism.guarantee, href: "/guarantee" },
       ]
     },
     { name: t.nav.results, href: "/results" },
     { name: t.nav.about, href: "/about" },
-    { name: t.nav.doctors || "Our Doctors", href: "/doctors" },
+    { name: t.nav.doctors, href: "/doctors" },
     { name: t.nav.contact, href: "/contact" },
   ];
 
@@ -80,19 +85,21 @@ export default function Navbar() {
         {!isScrolled && (
           <div className="hidden lg:block border-b border-gray-100">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-1.5 text-[10px] uppercase tracking-widest font-bold text-gray-500">
-              <a href="tel:+905498728012" className="flex items-center gap-2 hover:text-[#0D1B2A] transition-colors">
-                <Phone size={11} className="text-[#C9A96E]" /> +90 549 872 80 12
+              <a href={t.phone.tel} className="flex items-center gap-2 hover:text-[#0D1B2A] transition-colors">
+                <Phone size={11} className="text-[#C9A96E]" /> <span dir="ltr">{t.phone.display}</span>
               </a>
               <div className="flex items-center gap-4">
-                {['en','ru','de','es'].map((l, i) => (
+                {LOCALES.map((l, i) => (
                   <span key={l} className="flex items-center gap-4">
                     {i > 0 && <span className="text-gray-300">|</span>}
-                    <button
-                      onClick={() => changeLanguage(l)}
+                    <a
+                      href={pathIn(l)}
+                      hrefLang={l}
+                      lang={l}
                       className={`transition-colors hover:text-[#0D1B2A] ${lang === l ? 'text-[#C9A96E]' : ''}`}
                     >
                       {l.toUpperCase()}
-                    </button>
+                    </a>
                   </span>
                 ))}
               </div>
@@ -121,7 +128,7 @@ export default function Navbar() {
                 <div key={link.href} className="relative group">
                   <Link
                     href={link.href}
-                    className="flex items-center gap-1 px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-gray-600 hover:text-[#0D1B2A] transition-colors whitespace-nowrap"
+                    className="flex items-center gap-1 px-2 xl:px-3 py-2 text-[11px] font-bold uppercase tracking-normal xl:tracking-wider text-gray-600 hover:text-[#0D1B2A] transition-colors whitespace-nowrap"
                   >
                     {link.name}
                     {link.submenu && (
@@ -130,7 +137,7 @@ export default function Navbar() {
                   </Link>
 
                   {link.submenu && (
-                    <div className="absolute left-0 top-full pt-2 opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+                    <div className="absolute start-0 top-full pt-2 opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
                       <div className="bg-white border border-gray-100 rounded-xl shadow-xl shadow-black/10 py-2 min-w-[200px]">
                         {link.submenu.map((sub) => (
                           <Link
@@ -152,7 +159,7 @@ export default function Navbar() {
             <div className="hidden lg:flex items-center gap-3 shrink-0">
               <Link
                 href="/upload-photos-or-xray"
-                className="flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 text-gray-600 text-[10px] font-black uppercase tracking-widest hover:bg-gray-100 hover:text-[#0D1B2A] transition-all duration-200"
+                className="hidden xl:flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 text-gray-600 text-[10px] font-black uppercase tracking-widest hover:bg-gray-100 hover:text-[#0D1B2A] transition-all duration-200"
               >
                 <Upload size={11} /> {t.nav.upload}
               </Link>
@@ -206,7 +213,7 @@ export default function Navbar() {
                 <>
                   <button
                     onClick={() => setOpenMobileSection(openMobileSection === link.href ? null : link.href)}
-                    className="w-full flex items-center justify-between px-5 py-3.5 text-sm font-black text-[#0D1B2A] uppercase tracking-wider text-left"
+                    className="w-full flex items-center justify-between px-5 py-3.5 text-sm font-black text-[#0D1B2A] uppercase tracking-wider text-start"
                   >
                     {link.name}
                     <ChevronDown
@@ -259,14 +266,16 @@ export default function Navbar() {
             {t.nav.upload}
           </Link>
           <div className="flex justify-center gap-4 pt-2">
-            {['en','ru','de','es'].map(l => (
-              <button
+            {LOCALES.map(l => (
+              <a
                 key={l}
-                onClick={() => { changeLanguage(l); setIsMobileMenuOpen(false); }}
+                href={pathIn(l)}
+                hrefLang={l}
+                lang={l}
                 className={`text-xs font-black uppercase tracking-widest transition-colors ${lang === l ? 'text-[#C9A96E]' : 'text-gray-500 hover:text-[#0D1B2A]'}`}
               >
-                {l === 'en' ? 'EN' : l === 'ru' ? 'RU' : l === 'de' ? 'DE' : 'ES'}
-              </button>
+                {l.toUpperCase()}
+              </a>
             ))}
           </div>
         </div>

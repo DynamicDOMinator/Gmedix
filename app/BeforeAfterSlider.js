@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 
-export default function BeforeAfterSlider({ beforeImage, afterImage, patientName }) {
+export default function BeforeAfterSlider({ beforeImage, afterImage, labels = ["Before", "After"] }) {
   const [sliderPosition, setSliderPosition] = useState(50);
   const [isDragging, setIsDragging] = useState(false);
   const containerRef = useRef(null);
@@ -38,6 +38,7 @@ export default function BeforeAfterSlider({ beforeImage, afterImage, patientName
     <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl relative select-none">
       <div 
         ref={containerRef}
+        dir="ltr"
         className="relative w-full aspect-[4/3] sm:aspect-[16/9] cursor-ew-resize"
         onMouseDown={() => setIsDragging(true)}
         onTouchStart={() => setIsDragging(true)}
@@ -46,7 +47,7 @@ export default function BeforeAfterSlider({ beforeImage, afterImage, patientName
       >
         {/* After Image (Background) */}
         <div className="absolute inset-0">
-          <Image src={afterImage} alt="After" fill className="object-cover pointer-events-none" unoptimized />
+          <Image src={afterImage} alt={labels[1]} fill className="object-cover pointer-events-none" unoptimized />
         </div>
 
         {/* Before Image (Clipped) */}
@@ -54,7 +55,7 @@ export default function BeforeAfterSlider({ beforeImage, afterImage, patientName
           className="absolute inset-0" 
           style={{ clipPath: `inset(0 ${100 - sliderPosition}% 0 0)` }}
         >
-          <Image src={beforeImage} alt="Before" fill className="object-cover pointer-events-none" unoptimized />
+          <Image src={beforeImage} alt={labels[0]} fill className="object-cover pointer-events-none" unoptimized />
         </div>
 
         {/* Slider Handle */}
