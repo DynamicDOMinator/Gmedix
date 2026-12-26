@@ -1,5 +1,6 @@
 // Server side: reads the articles in content/blog/<number>/<lang>.md.
 // Every language has its own article address (the "url" line of each file).
+// Its picture is public/articles/<number>/<the "image" line>, described by "image_alt".
 // An article appears only when all its files say "publish: yes".
 import fs from "node:fs";
 import path from "node:path";
@@ -47,8 +48,13 @@ const articles = ids
 
 export const hasBlog = articles.length > 0;
 
+export const articleImage = (article, lang) => {
+  const { image, image_alt } = article[lang].meta;
+  return image ? { src: `/articles/${article.id}/${image}`, alt: image_alt || article[lang].h1 } : null;
+};
+
 export const listArticles = (lang) =>
-  articles.map((a) => ({ route: a[lang].route, title: a[lang].h1, desc: a[lang].meta.description }));
+  articles.map((a) => ({ route: a[lang].route, title: a[lang].h1, desc: a[lang].meta.description, image: articleImage(a, lang) }));
 
 export const getArticle = (lang, slug) => articles.find((a) => a[lang].slug === decodeURIComponent(slug));
 

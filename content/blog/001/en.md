@@ -6,7 +6,8 @@ title: "Do Dental Implants Hurt? What to Expect, Day by Day"
 description: "Do dental implants hurt? What you feel during surgery, how long the soreness lasts, how it compares with an extraction, and when to call your dentist."
 keyword: do dental implants hurt
 secondary: are dental implants painful; dental implant pain; tooth implant pain; dental implant aftercare; dental implant recovery; does getting a tooth implant hurt; what to eat after dental implant
-image_alt: "Dentist explaining the steps of a dental implant to a patient before treatment"
+image: cover.jpg
+image_alt: "Cross-section illustration of a dental implant in the jawbone, with its abutment and crown, between two natural teeth"
 ---
 # Do Dental Implants Hurt? What to Expect Before, During and After
 

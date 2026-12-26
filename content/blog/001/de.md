@@ -6,7 +6,8 @@ title: "Zahnimplantat-Schmerzen: Was normal ist und was nicht"
 description: "Zahnimplantat-Schmerzen richtig einordnen: Dauer, Schwellung, Kühlen, Krankschreibung und die Warnzeichen, bei denen Sie in der Praxis anrufen sollten."
 keyword: zahnimplantat schmerzen
 secondary: zahnimplantat ablauf; implantat schmerzen; schmerzen nach zahnimplantat; zahnimplantat krankschreibung; starke schmerzen nach zahnimplantat; zahnimplantat schwellung; zahnimplantat schmerzen nach 1 woche
-image_alt: "Zahnarzt erklärt einer Patientin vor der Behandlung den Ablauf einer Implantation"
+image: cover.jpg
+image_alt: "Querschnitt: Zahnimplantat im Kieferknochen mit Abutment und Krone zwischen zwei natürlichen Zähnen"
 ---
 # Zahnimplantat-Schmerzen: Welche Beschwerden normal sind und welche nicht
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
 import Link from "./LocaleLink";
 import { Blocks } from "./Sections";
@@ -21,6 +22,11 @@ export default function ArticleView({ article }) {
           <ArrowLeft size={14} /> {t.blog}
         </Link>
         <h1 className="text-3xl md:text-5xl font-black font-outfit text-[#0D1B2A] tracking-tighter mb-12 rtl:leading-snug break-words">{article.h1}</h1>
+        {article.image && (
+          <div className="relative aspect-video rounded-[2.5rem] overflow-hidden mb-14">
+            <Image src={article.image.src} alt={article.image.alt} fill priority sizes="(max-width: 896px) 100vw, 832px" className="object-cover" />
+          </div>
+        )}
         <div className="space-y-14">
           {groups.map((g, i) => (
             <section key={i}>
