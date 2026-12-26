@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --color-brand-orange: #eb6b26;
+  --color-brand-orange-light: #f48c42;
+  --color-brand-dark: #0B0F19;
+  --color-brand-darker: #080B13;
+  --animate-fadeIn: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
