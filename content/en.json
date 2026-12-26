@@ -1460,7 +1460,7 @@
       "ul": [
        "The clinic exam is free, and treatment is not charged before it.",
        "After the exam you go through the final plan and cost. Payment and treatment follow your approval.",
-       "You can pay in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. We tell you beforehand about any difference between payment methods.",
+       "You can pay in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. Card payments carry a 10% fee on the amount paid by card.",
        "With two visits, you know what is due on each before you start.",
        "You receive an invoice for what you paid."
       ]
@@ -2360,7 +2360,7 @@
        },
        {
         "q": "How can I pay? Are there instalments?",
-        "a": "Cash or card, in US dollars, euros or Turkish lira. Instalments are not available. The final amount may differ by payment method, and we put it in writing before you travel."
+        "a": "Cash or card, in US dollars, euros or Turkish lira. Instalments are not available. Card payments carry a 10% fee on the amount paid by card. We put the final amount in writing before you travel."
        },
        {
         "q": "What if I decide not to go ahead?",
@@ -2717,7 +2717,7 @@
     "ol": [
      "**Our role.** Gmedix organises your treatment trip as an authorised intermediary. The licensed clinic named in your plan provides the treatment.",
      "**The assessment before travel is initial** and does not replace an exam. It covers suggested treatment, costs and foreseeable extras. The plan is confirmed after the exam and necessary X-rays.",
-     "**Price and payment.** The clinic exam is free, and treatment is not charged before it. The final plan, cost and any change are explained before you agree. No treatment cost is added without your knowledge and consent. Payment is in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. Any difference by payment method is stated beforehand.",
+     "**Price and payment.** The clinic exam is free, and treatment is not charged before it. The final plan, cost and any change are explained before you agree. No treatment cost is added without your knowledge and consent. Payment is in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. A 10% fee applies to the amount paid by card.",
      "**Free choice and cancellation.** Before treatment starts, you may get a second opinion or choose another clinic with no cancellation fee from Gmedix. Agreed services already used, such as hotel and transfers, are payable. If part of the treatment is done, the completed work, its cost and the effect of changing the plan are explained before anything continues.",
      "**Your health information.** You tell us and the dentist accurately about illnesses and medication, and follow aftercare instructions.",
      "**Guarantee.** As set out in the written document you receive. No one can guarantee a specific medical result.",

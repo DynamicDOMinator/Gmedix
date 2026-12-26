@@ -1449,7 +1449,7 @@
       "ul": [
        "Die Untersuchung ist kostenlos, und vorher wird keine Behandlung berechnet.",
        "Danach gehen Sie Plan und Kosten durch. Zahlung und Behandlung folgen nach Ihrer Zustimmung.",
-       "Sie zahlen bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Unterschiede je nach Zahlungsart nennen wir vorher.",
+       "Sie zahlen bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Bei Kartenzahlung kommen 10 % Gebühr auf den mit Karte gezahlten Betrag hinzu.",
        "Bei zwei Reisen wissen Sie vorab, was jeweils fällig ist.",
        "Sie erhalten eine Rechnung."
       ]
@@ -2337,7 +2337,7 @@
        },
        {
         "q": "Wie kann ich zahlen? Gibt es Raten?",
-        "a": "Bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Raten bieten wir nicht an. Die Endsumme kann je nach Zahlungsart abweichen und steht vor der Reise schriftlich fest."
+        "a": "Bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Raten bieten wir nicht an. Bei Kartenzahlung kommen 10 % Gebühr auf den mit Karte gezahlten Betrag hinzu. Die Endsumme steht vor der Reise schriftlich fest."
        },
        {
         "q": "Und wenn ich mich dagegen entscheide?",
@@ -2694,7 +2694,7 @@
     "ol": [
      "**Unsere Rolle.** Gmedix organisiert Ihre Behandlungsreise als autorisierter Vermittler. Die Behandlung erbringt die in Ihrem Plan genannte lizenzierte Klinik.",
      "**Die Einschätzung vor der Reise ist vorläufig** und ersetzt keine Untersuchung. Sie enthält Behandlungsvorschlag, Kosten und absehbare Zusatzposten. Bestätigt wird der Plan nach Untersuchung und nötigen Aufnahmen.",
-     "**Preis und Zahlung.** Die Untersuchung ist kostenlos, vorher wird keine Behandlung berechnet. Endgültiger Plan, Kosten und Änderungen werden vor Ihrer Zustimmung erklärt. Behandlungskosten kommen nicht ohne Ihr Wissen und Ihre Zustimmung hinzu. Gezahlt wird bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Unterschiede je nach Zahlungsart werden vorher genannt.",
+     "**Preis und Zahlung.** Die Untersuchung ist kostenlos, vorher wird keine Behandlung berechnet. Endgültiger Plan, Kosten und Änderungen werden vor Ihrer Zustimmung erklärt. Behandlungskosten kommen nicht ohne Ihr Wissen und Ihre Zustimmung hinzu. Gezahlt wird bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Auf den mit Karte gezahlten Betrag kommen 10 % Gebühr hinzu.",
      "**Freie Wahl und Stornierung.** Vor Beginn können Sie eine zweite Meinung einholen oder eine andere Klinik wählen, ohne Stornogebühr von Gmedix. Bereits genutzte, vereinbarte Leistungen wie Hotel und Transfer sind zu zahlen. Ist ein Teil der Behandlung erfolgt, werden Leistungen, Kosten und Folgen einer Änderung vor der Fortsetzung erklärt.",
      "**Ihre Gesundheitsangaben.** Sie informieren uns und den Zahnarzt genau über Erkrankungen und Medikamente und befolgen die Nachsorgehinweise.",
      "**Garantie.** Nach dem schriftlichen Dokument, das Sie erhalten. Niemand kann ein bestimmtes medizinisches Ergebnis garantieren.",
