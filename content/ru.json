@@ -1377,6 +1377,10 @@
         "Да"
        ],
        [
+        "Лекарства, назначенные для вашего лечения",
+        "Да"
+       ],
+       [
         "Общий наркоз",
         "Отдельно, если выбран после проверки"
        ],
@@ -2083,6 +2087,7 @@
       "ul": [
        "Разрешение на международный медицинский туризм: № AK-1736, выдано USHAŞ 14 августа 2026 года",
        "Проверить разрешение: [На сайте USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
+       "Gmedix на HealthTürkiye: [Официальный список агентств](https://healthturkiye.gov.tr/ru/agency): введите **gmedix** в поле поиска",
        "Зарегистрированный адрес: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
@@ -2738,6 +2743,10 @@
      [
       "Проверить разрешение",
       "[На сайте USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Gmedix на HealthTürkiye",
+      "[Официальный список агентств](https://healthturkiye.gov.tr/ru/agency): введите **gmedix** в поле поиска"
      ],
      [
       "Надзорные органы",

@@ -1401,6 +1401,10 @@
         "نعم"
        ],
        [
+        "الأدوية التي يصفها طبيبك للعلاج",
+        "نعم"
+       ],
+       [
         "التخدير العام",
         "منفصل عند اختياره بعد تقييم الملاءمة"
        ],
@@ -2153,6 +2157,7 @@
       "ul": [
        "شهادة التفويض في السياحة الصحية الدولية: رقم AK-1736، صادرة عن USHAŞ بتاريخ 14 أغسطس 2026",
        "التحقق من الشهادة: [على موقع USHAŞ الرسمي](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
+       "Gmedix على HealthTürkiye: [قائمة الوكالات الرسمية](https://healthturkiye.gov.tr/ar/agency): اكتب **gmedix** في خانة البحث",
        "العنوان المسجل: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
@@ -2231,7 +2236,7 @@
        ],
        [
         "صفحة العيادة على HealthTürkiye",
-        "https://www.healthturkiye.gov.tr/hospital/ozel-vsc-yenibosna-agiz-ve-dis-sagligi-poliklinigi"
+        "[HealthTürkiye](https://www.healthturkiye.gov.tr/hospital/ozel-vsc-yenibosna-agiz-ve-dis-sagligi-poliklinigi)"
        ]
       ]
      }
@@ -2786,6 +2791,10 @@
      [
       "التحقق من الشهادة",
       "[على موقع USHAŞ الرسمي](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Gmedix على HealthTürkiye",
+      "[قائمة الوكالات الرسمية](https://healthturkiye.gov.tr/ar/agency): اكتب **gmedix** في خانة البحث"
      ],
      [
       "الجهات الرقابية",

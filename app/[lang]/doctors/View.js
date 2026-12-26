@@ -3,15 +3,15 @@
 import Image from "next/image";
 import Link from "../../LocaleLink";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle, Quote } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import FadeIn from "../../FadeIn";
-import Sections, { PageTitle } from "../../Sections";
+import Sections, { PageTitle, SectionTitle } from "../../Sections";
 import { useLanguage } from "../../LanguageContext";
-import doctorsByLanguage from "../../../content/doctors";
+import getDoctors from "../../../content/doctors";
 
 export default function DoctorsPage({ c }) {
-  const { lang, dir, t } = useLanguage();
-  const doctors = doctorsByLanguage[lang] || [];
+  const { lang, t } = useLanguage();
+  const doctors = getDoctors(lang);
 
   return (
     <div className="bg-white min-h-screen pb-32 pt-20">
@@ -37,59 +37,36 @@ export default function DoctorsPage({ c }) {
       </section>
 
       {/* Doctor Cards */}
-      {doctors.length > 0 && (
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="space-y-10">
-          {doctors.map((doc, idx) => (
-            <FadeIn key={idx} delay={idx * 0.1}>
-              <div className="bg-white rounded-[2.5rem] border border-gray-100 hover:border-[#C9A96E]/20 transition-all duration-500 overflow-hidden group">
-                <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-0">
-                  {/* Photo */}
-                  <div className="relative h-72 md:h-auto md:min-h-[360px] overflow-hidden">
-                    <Image
-                      src={doc.photo}
-                      alt={`${doc.name} — ${doc.title}`}
-                      fill
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                    />
-                    <div className={`absolute inset-0 bg-linear-to-${dir === 'rtl' ? 'l' : 'r'} from-transparent via-transparent to-white hidden md:block`}></div>
-                    <div className="absolute inset-0 bg-linear-to-t from-white via-transparent to-transparent md:hidden"></div>
-                  </div>
-
-                  {/* Content */}
-                  <div className="p-8 md:p-12 flex flex-col justify-center">
-                    <div className="mb-6">
-                      <h2 className="text-3xl md:text-4xl font-bold font-outfit text-[#0D1B2A] mb-2">{doc.name}</h2>
-                      <div className="flex flex-wrap items-center gap-3">
-                        <span className="text-[#C9A96E] font-semibold text-lg">{doc.title}</span>
-                        <span className="text-gray-300 hidden md:block">•</span>
-                        <span className="text-gray-500">{doc.specialty}</span>
-                      </div>
-                    </div>
-
-                    <div className="mb-8 space-y-4">
-                      {doc.credentials.map((cred, i) => (
-                        <div key={i} className="flex items-start gap-3">
-                          <CheckCircle size={18} className="text-[#C9A96E] mt-1 shrink-0" />
-                          <span className="text-gray-600 leading-relaxed">{cred}</span>
-                        </div>
-                      ))}
-                    </div>
-
-                    <div className="bg-gray-50 rounded-2xl p-6 relative border border-gray-100">
-                      <Quote size={24} className="text-[#C9A96E]/20 absolute top-6 end-6" />
-                      <p className="text-gray-600 italic leading-relaxed relative z-10 pe-8">
-                        &ldquo;{doc.quote}&rdquo;
-                      </p>
-                    </div>
-                  </div>
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+        <FadeIn><SectionTitle>{doctors.title}</SectionTitle></FadeIn>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+          {doctors.list.map((doc, idx) => (
+            <FadeIn key={doc.photo} delay={(idx % 5) * 0.1} className="h-full">
+              <a
+                href={doc.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={doctors.profile}
+                className="flex flex-col h-full bg-white rounded-3xl border border-gray-100 hover:border-[#C9A96E]/30 transition-all duration-500 overflow-hidden group"
+              >
+                <div className="relative aspect-[4/5] overflow-hidden">
+                  <Image
+                    src={doc.photo}
+                    alt={`${doc.name}, ${doc.specialty}`}
+                    fill
+                    sizes="(max-width: 768px) 50vw, 250px"
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  />
                 </div>
-              </div>
+                <div className="p-4 md:p-5">
+                  <h3 className="text-base md:text-lg font-bold font-outfit text-[#0D1B2A] leading-snug mb-2">{doc.name}</h3>
+                  <p className="text-[#A98442] text-xs md:text-sm font-semibold leading-relaxed">{doc.specialty}</p>
+                </div>
+              </a>
             </FadeIn>
           ))}
         </div>
       </section>
-      )}
 
       <Sections items={c.sections} start="gray" />
 

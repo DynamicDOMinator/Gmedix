@@ -1387,6 +1387,10 @@
         "Yes"
        ],
        [
+        "Medicines prescribed for your treatment",
+        "Yes"
+       ],
+       [
         "General anaesthetic",
         "Separate, if chosen after assessment"
        ],
@@ -2115,6 +2119,7 @@
       "ul": [
        "International Health Tourism Authorisation Certificate: no. AK-1736, issued by USHAŞ on 14 August 2026",
        "Check the certificate: [On the USHAŞ website](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
+       "Gmedix on HealthTürkiye: [Official agency list](https://healthturkiye.gov.tr/agency): type **gmedix** in the search box",
        "Registered address: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
@@ -2770,6 +2775,10 @@
      [
       "Check the certificate",
       "[On the USHAŞ website](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Gmedix on HealthTürkiye",
+      "[Official agency list](https://healthturkiye.gov.tr/agency): type **gmedix** in the search box"
      ],
      [
       "Supervisory authorities",

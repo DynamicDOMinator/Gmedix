@@ -1376,6 +1376,10 @@
         "Ja"
        ],
        [
+        "Vom Zahnarzt verordnete Medikamente zur Behandlung",
+        "Ja"
+       ],
+       [
         "Vollnarkose",
         "Getrennt, wenn nach Prüfung gewählt"
        ],
@@ -2092,6 +2096,7 @@
       "ul": [
        "Autorisierung für internationalen Gesundheitstourismus: Nr. AK-1736, ausgestellt von USHAŞ am 14. August 2026",
        "Zertifikat prüfen: [Auf der Website von USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
+       "Gmedix auf HealthTürkiye: [Offizielle Agenturliste](https://healthturkiye.gov.tr/agency): **gmedix** ins Suchfeld eingeben",
        "Eingetragene Adresse: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
@@ -2747,6 +2752,10 @@
      [
       "Zertifikat prüfen",
       "[Auf der Website von USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Gmedix auf HealthTürkiye",
+      "[Offizielle Agenturliste](https://healthturkiye.gov.tr/agency): **gmedix** ins Suchfeld eingeben"
      ],
      [
       "Aufsichtsbehörden",
