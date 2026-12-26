@@ -1,5 +1,5 @@
 ---
-publish: no
+publish: yes
 lang: ru
 url: /ru/blog/bolno-li-stavit-implant-zuba
 title: "Больно ли ставить имплант зуба? Боль, отёк, температура"

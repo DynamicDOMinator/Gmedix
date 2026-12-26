@@ -116,7 +116,7 @@ const pages = {
     faq: [
       { q: "Whitening or veneers?", a: "If shape and position are fine and only the colour bothers you, whitening may be enough. Veneers change shape as well, and are not reversible in most cases." },
       { q: "Will it look natural?", a: "That depends on shade, shape and thickness. You see all three at the try-in, and nothing is bonded before you agree." },
-      { q: "How long do I need to stay?", a: "It depends on the treatment. Crowns usually take 6 to 7 days. Your plan states the days before you book." },
+      { q: "How long do I need to stay?", a: "It depends on the treatment. Crowns usually take 6 to 7 days, veneers about 9. Your plan states the days before you book." },
     ],
   },
   "/services/orthodontics": {
@@ -197,9 +197,9 @@ const pages = {
   },
   "/services/pediatric-dentistry": {
     name: "Dental care for children",
-    meta: { title: "Children's Dentist in Istanbul: Ask Us First | Gmedix", desc: "Travelling to Istanbul with a child who needs dental care? Tell us age and problem first, so we can check which service and dentist are available." },
+    meta: { title: "Children's Dentist in Istanbul: Ask Us First | Gmedix", desc: "Travelling to Istanbul with a child who needs dental care? Tell us age and problem first, so the right specialist is there for you." },
     h1: "Dental care for children in Istanbul: ask us before you travel",
-    lead: "Children need a dentist with the time and experience for them. Tell us your child's age and what is wrong before you travel, and we check what is available.",
+    lead: "Children need a dentist with the time and experience for them. We treat children by arrangement. Tell us your child's age and what is wrong before you travel, so we can make sure the right specialist is there.",
     whoTitle: "What to tell us",
     who: ["Your child's age", "What hurts, and since when", "Illnesses, allergies and medicines", "Earlier dental visits and how they went"],
     stepsTitle: "What we do",
@@ -210,7 +210,7 @@ const pages = {
     ],
     notes: ["Fever with facial swelling, or trouble swallowing or breathing: go to an emergency department.", "A knocked-out baby tooth is not put back. A permanent tooth is an emergency: see [urgent dental problems](/services/emergency-dentistry)."],
     faq: [
-      { q: "Can my child be treated during my own trip?", a: "Possibly. Send the details early, so that the appointment can be arranged before you arrive." },
+      { q: "Can my child be treated during my own trip?", a: "Yes, by arrangement. Send the details early, so that the specialist and the appointment are confirmed before you arrive." },
       { q: "Do baby teeth need fillings?", a: "Often yes. They keep space for the permanent teeth, and decay can hurt." },
     ],
   },
@@ -265,8 +265,8 @@ const pages = {
     h1: "Dental tourism in Turkey: one person plans it with you",
     lead: "You come for your teeth, but you also need a hotel, a route and someone who answers. One coordinator holds it together, in your language.",
     logistics: { title: "What we help with", text: "You choose what you need. Every paid service is priced before you agree.", items: [
-      { title: "Hotel", desc: "We help you find a hotel that fits your budget and is close to the clinic." },
-      { title: "Transfers", desc: "Airport pick-up and rides to the clinic, if you want them. Your quote states the cost." },
+      { title: "Hotel", desc: "Free advice on a hotel near the clinic and within your budget. The VIP package includes the hotel you choose." },
+      { title: "Transfers", desc: "Rides within Istanbul during treatment are included, for you and your companions. The VIP package adds the airport." },
       { title: "Language", desc: "English, Arabic, German and Russian, before, during and after your stay." },
       { title: "Flight dates", desc: "You book your own flight. We tell you when to come, and the dentist when you can fly home." },
       { title: "Insurance papers", desc: "You receive your plan and invoice for your insurer. Ask them in writing before you travel." },
@@ -280,17 +280,17 @@ const pages = {
   },
   "/medical-tourism/packages": {
     name: "Treatment packages",
-    meta: { title: "Turkey Teeth Packages: What Is Included? | Gmedix", desc: "Turkey teeth packages without a fixed number of crowns: treatment planned for you, with hotel and transfers added only if you want them. Three examples." },
+    meta: { title: "Turkey Teeth Packages: What Is Included? | Gmedix", desc: "Turkey teeth packages without a fixed number of crowns: treatment planned for you, what every trip includes, and what the VIP package adds. Three examples." },
     h1: "Turkey teeth packages: planned around your teeth",
     lead: "Many packages start with a number of crowns. Ours start with your exam. These three examples show what a trip can include. The number of teeth, the materials and the cost are in your own assessment.",
     packages: [
-      { focus: "Implants", title: "Implant trip in two visits", features: ["Itemised assessment before you fly", "Implant with abutment, local anaesthetic included", "First visit usually 3 to 4 days, second 6 to 7", "Implant card and written guarantee", "Hotel and transfers if you want them"] },
-      { focus: "Veneers and crowns", title: "Smile trip in one visit", features: ["Shape and shade agreed before preparation", "Temporary teeth where needed", "Try-in before the final fitting", "Crowns usually take 6 to 7 days", "Hotel and transfers if you want them"] },
-      { focus: "All-on-4 / All-on-6", title: "Full jaw trip", features: ["3D imaging before the final plan", "Four or six implants per jaw, by your bone", "Temporary solution explained and priced beforehand", "Final bridge after three to six months of healing", "Hotel and transfers if you want them"] },
+      { focus: "Implants", title: "Implant trip in two visits", features: ["Itemised assessment before you fly", "Implant with abutment, local anaesthetic included", "First visit usually 3 to 4 days, second 6 to 7", "Implant card and written guarantee", "Rides within Istanbul included, airport and hotel with VIP"] },
+      { focus: "Veneers and crowns", title: "Smile trip in one visit", features: ["Shape and shade agreed before preparation", "Temporary teeth where needed", "Try-in before the final fitting", "Crowns usually take 6 to 7 days, veneers about 9", "Rides within Istanbul included, airport and hotel with VIP"] },
+      { focus: "All-on-4 / All-on-6", title: "Full jaw trip", features: ["X-ray included, 3D scan only if medically needed", "Four or six implants per jaw, by your bone", "Temporary solution explained and priced beforehand", "Final bridge after three to six months of healing", "Rides within Istanbul included, airport and hotel with VIP"] },
     ],
     button: "Get my assessment",
-    note: "Hotel, transfers, general anaesthetic and temporary teeth are listed separately. Your quote says what your package includes and what it does not.",
-    banner: ["Hotel near the clinic", "Airport pick-up on request", "Reply within one hour"],
+    note: "Every trip includes X-rays, exams, translation, guidance and rides within Istanbul, for you and your companions. The VIP package adds airport pick-up and drop-off and the hotel you choose. General anaesthetic and temporary teeth are listed separately in your quote.",
+    banner: ["Hotel near the clinic", "Airport pick-up with VIP", "Reply within one hour"],
   },
   "/upload-photos-or-xray": {
     name: "Upload photos or X-ray",

@@ -597,7 +597,7 @@
      },
      {
       "ol": [
-       "Exam and 3D imaging, then plan and price are confirmed.",
+       "Exam and X-ray, plus a 3D scan if the dentist needs one. Then plan and price are confirmed.",
        "Teeth that cannot be saved are removed.",
        "The implants are placed. Local anaesthetic is included. General anaesthetic can be discussed at extra cost if suitable.",
        "The temporary solution is chosen by how firmly the implants sit: a fixed bridge, or something else. You know what you will wear and what it costs.",
@@ -898,7 +898,7 @@
       ]
      },
      {
-      "p": "One visit is usually enough."
+      "p": "One visit is usually enough. Plan about 9 days in Istanbul."
      }
     ]
    },
@@ -1229,7 +1229,7 @@
     "h": "If your child needs care",
     "blocks": [
      {
-      "p": "Tell us your child's age and what they need before you travel, so we can check which service and dentist are available."
+      "p": "Yes, children can be treated, by arrangement. Tell us your child's age and what they need before you travel, so we can make sure the right specialist is there. [Dental care for children](/services/pediatric-dentistry)"
      }
     ]
    },
@@ -1371,7 +1371,15 @@
         "Yes, free"
        ],
        [
-        "Coordinator in your language",
+        "X-ray",
+        "Yes"
+       ],
+       [
+        "3D scan (CT)",
+        "Only if the X-ray shows you need one, for example with marked bone loss. You hear the cost first"
+       ],
+       [
+        "Coordinator, translation and guidance in your language",
         "Yes, free"
        ],
        [
@@ -1395,12 +1403,16 @@
         "Free when a new implant replaces the tooth. Wisdom teeth are separate"
        ],
        [
-        "Airport pick-up and transfers",
-        "Optional. Your quote states the cost, or whether your package includes it"
+        "Rides within Istanbul during treatment",
+        "Yes, for you and your companions"
+       ],
+       [
+        "Airport pick-up and drop-off",
+        "Included in the VIP package"
        ],
        [
         "Hotel",
-        "Optional. Your quote states nights, hotel and cost"
+        "Included in the VIP package, at the hotel you choose. Otherwise we advise you and your companions, free of charge"
        ],
        [
         "Flights",
@@ -1434,7 +1446,7 @@
     "h": "Is a \"Turkey teeth package\" right for you?",
     "blocks": [
      {
-      "p": "Packages combine treatment with hotel and transfers. That can be convenient, if the medical part was planned for you. A fixed number of crowns or veneers for everyone is not a treatment plan. We plan the teeth first. Hotel and transfers are added if you want them, each with its own cost."
+      "p": "A package joins treatment with travel. That can be convenient, if the medical part was planned for you. A fixed number of crowns or veneers for everyone is not a treatment plan, so we plan the teeth first. Rides within Istanbul, translation and guidance come with every treatment. The VIP package adds airport pick-up and drop-off and a stay at the hotel you choose."
      },
      {
       "btn": "Discuss my quote with the team"
@@ -1448,7 +1460,7 @@
       "ul": [
        "The clinic exam is free, and treatment is not charged before it.",
        "After the exam you go through the final plan and cost. Payment and treatment follow your approval.",
-       "You can pay in cash or by card. Instalments are not available. We tell you beforehand about accepted currencies and any difference between payment methods.",
+       "You can pay in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. We tell you beforehand about any difference between payment methods.",
        "With two visits, you know what is due on each before you start.",
        "You receive an invoice for what you paid."
       ]
@@ -1579,6 +1591,10 @@
        [
         "Removable dentures",
         "2 years"
+       ],
+       [
+        "Temporary teeth",
+        "The recovery period, up to 6 months"
        ]
       ]
      },
@@ -1600,6 +1616,20 @@
      },
      {
       "p": "None of these means an automatic refusal. We review the case and explain the outcome. If a clinic error played a part, its responsibility is set out under the document. If you need urgent care, get it first and tell us when you can."
+     }
+    ]
+   },
+   {
+    "h": "Travel, hotel and your guarantee: who pays for what",
+    "blocks": [
+     {
+      "ul": [
+       "**Temporary teeth.** They are made for the recovery period only and are covered for all of it, up to 6 months, under the conditions of use. If you choose to come back to have them refitted, you pay for your flight, one or two hotel nights and transfers.",
+       "**Coming back for a correction.** Travel and accommodation are yours to pay, as services you use. The correction itself follows your guarantee document.",
+       "**Hotel not ready or transport not there?** If we arranged it, we put it right or compensate you straight away.",
+       "**Flight lost because of our mistake.** If an organisational mistake of ours costs you your flight, we cover the ticket and, if needed, your stay.",
+       "**Medical error.** The treating clinic corrects it under your guarantee, and we follow it through with you."
+      ]
      }
     ]
    },
@@ -1891,7 +1921,7 @@
     "h": "Hotel and transfers",
     "blocks": [
      {
-      "p": "We help you find a hotel that fits your budget and is close to the clinic, and arrange transfers if you want them. Your quote states nights, transfers and cost, including for a companion."
+      "p": "Rides within Istanbul during your treatment are included, for you and your companions. So is our advice on where to stay near the clinic and within your budget. With the VIP package, we also collect you from the airport, take you back, and cover your stay at the hotel you choose."
      },
      {
       "p": "Ask your coordinator about the route, a pharmacy or anything that is hard to manage in Turkish."
@@ -1917,6 +1947,10 @@
        [
         "Crowns",
         "6 to 7 days"
+       ],
+       [
+        "Veneers",
+        "About 9 days"
        ],
        [
         "Work on a titanium bar",
@@ -2080,11 +2114,20 @@
      {
       "ul": [
        "International Health Tourism Authorisation Certificate: no. AK-1736, issued by USHAŞ on 14 August 2026",
+       "Check the certificate: [On the USHAŞ website](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
        "Registered address: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
      {
       "p": "Gmedix coordinates your trip. The licensed clinic provides the medical care. Both are named on this site and in your documents."
+     },
+     {
+      "img": {
+       "src": "/certificate-ak-1736.jpg",
+       "alt": "International Health Tourism Authorisation Certificate of Gmedix, no. AK-1736, issued by USHAŞ",
+       "width": 1600,
+       "height": 1091
+      }
      }
     ]
    }
@@ -2317,7 +2360,7 @@
        },
        {
         "q": "How can I pay? Are there instalments?",
-        "a": "Cash or card. Instalments are not available. The final amount may differ by payment method, and we put it in writing before you travel."
+        "a": "Cash or card, in US dollars, euros or Turkish lira. Instalments are not available. The final amount may differ by payment method, and we put it in writing before you travel."
        },
        {
         "q": "What if I decide not to go ahead?",
@@ -2349,7 +2392,7 @@
        },
        {
         "q": "How many days will I stay in Istanbul?",
-        "a": "3 to 4 days to place implants and 6 to 7 for crowns. Work on a titanium bar needs 10."
+        "a": "3 to 4 days to place implants, 6 to 7 for crowns and about 9 for veneers. Work on a titanium bar needs 10."
        },
        {
         "q": "Is general anaesthetic available?",
@@ -2461,6 +2504,14 @@
        {
         "q": "Do you help outside clinic hours?",
         "a": "Yes. Your coordinator helps with directions, hotel and communication while you are in Turkey. Any extra paid service is explained first."
+       },
+       {
+        "q": "Who pays for travel if something needs correcting?",
+        "a": "You pay for the flight and hotel. The correction itself follows your guarantee document. If the cause is an organisational mistake of ours, we cover the loss. [Guarantee and travel](/guarantee)"
+       },
+       {
+        "q": "Can my child be treated too?",
+        "a": "Yes, by arrangement. Tell us early, so we can make sure the right specialist is there."
        }
       ]
      },
@@ -2641,7 +2692,10 @@
     "p": "**Why:** to prepare your treatment plan, organise appointments and travel, follow up afterwards and meet our legal duties. We process health data with your explicit consent. You receive marketing only if you ask for it."
    },
    {
-    "p": "**Who sees it:** our team, the treating clinic, the travel agency (booking details only), and our hosting and messaging providers."
+    "p": "**Who sees it:** our team, the treating clinic, the hotel or driver you ask us to book (booking details only), and our hosting and messaging providers."
+   },
+   {
+    "p": "**Where it is kept and for how long:** in electronic files at our company. Your guarantee can run for years, and for life with implants, so we keep your file with no fixed end date, until you ask us to delete it. We use it only for your treatment, follow-up and guarantee, and do not pass it on for any other purpose."
    },
    {
     "p": "**Your rights:** you can ask to see, correct, copy or delete your data, object to its use or withdraw consent, within the applicable rules and legal retention periods. We do not publish your photos without separate consent. If you withdraw it, we remove them from channels we manage within one working day. Withdrawal does not affect earlier lawful use or records we must keep. You can also complain to the competent authority."
@@ -2663,11 +2717,13 @@
     "ol": [
      "**Our role.** Gmedix organises your treatment trip as an authorised intermediary. The licensed clinic named in your plan provides the treatment.",
      "**The assessment before travel is initial** and does not replace an exam. It covers suggested treatment, costs and foreseeable extras. The plan is confirmed after the exam and necessary X-rays.",
-     "**Price and payment.** The clinic exam is free, and treatment is not charged before it. The final plan, cost and any change are explained before you agree. No treatment cost is added without your knowledge and consent. Payment is in cash or by card. Instalments are not available. Currencies and any difference by payment method are stated beforehand.",
+     "**Price and payment.** The clinic exam is free, and treatment is not charged before it. The final plan, cost and any change are explained before you agree. No treatment cost is added without your knowledge and consent. Payment is in cash or by card, in US dollars, euros or Turkish lira. Instalments are not available. Any difference by payment method is stated beforehand.",
      "**Free choice and cancellation.** Before treatment starts, you may get a second opinion or choose another clinic with no cancellation fee from Gmedix. Agreed services already used, such as hotel and transfers, are payable. If part of the treatment is done, the completed work, its cost and the effect of changing the plan are explained before anything continues.",
      "**Your health information.** You tell us and the dentist accurately about illnesses and medication, and follow aftercare instructions.",
      "**Guarantee.** As set out in the written document you receive. No one can guarantee a specific medical result.",
-     "**Complaints.** As described on the guarantee and patient rights page."
+     "**If the mistake is ours.** We make good any loss caused by an organisational mistake on our part. That includes your flight ticket and, if needed, your stay. The treating clinic is responsible for correcting a medical error under your guarantee, and we follow it through with you.",
+     "**Complaints.** As described on the guarantee and patient rights page.",
+     "**Supervision.** Our work is overseen by the Turkish Ministry of Health, the Ministry of Trade (consumer protection) and the Ministry of Culture and Tourism."
     ]
    }
   ],
@@ -2712,6 +2768,14 @@
       "AK-1736, 14 August 2026, issued by USHAŞ"
      ],
      [
+      "Check the certificate",
+      "[On the USHAŞ website](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Supervisory authorities",
+      "Turkish Ministry of Health; Ministry of Trade, Directorate General for Consumer Protection; Ministry of Culture and Tourism"
+     ],
+     [
       "Email",
       "patientcare@gmedix.online"
      ],
@@ -2720,6 +2784,14 @@
       "+90 549 872 80 12"
      ]
     ]
+   },
+   {
+    "img": {
+     "src": "/certificate-ak-1736.jpg",
+     "alt": "International Health Tourism Authorisation Certificate of Gmedix, no. AK-1736, issued by USHAŞ",
+     "width": 1600,
+     "height": 1091
+    }
    }
   ],
   "sections": [],

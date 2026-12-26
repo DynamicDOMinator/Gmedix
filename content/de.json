@@ -597,7 +597,7 @@
      },
      {
       "ol": [
-       "Untersuchung, 3D-Röntgen, Bestätigung von Plan und Preis.",
+       "Untersuchung und Röntgen, bei Bedarf eine 3D-Aufnahme. Danach stehen Plan und Preis fest.",
        "Nicht erhaltbare Zähne werden entfernt.",
        "Die Implantate werden gesetzt. Örtliche Betäubung ist enthalten, eine Vollnarkose bei Eignung gegen Aufpreis möglich.",
        "Das Provisorium richtet sich danach, wie fest die Implantate sitzen: feste Brücke oder andere Lösung. Sie wissen, was Sie tragen und was es kostet.",
@@ -887,7 +887,7 @@
       ]
      },
      {
-      "p": "Meist genügt eine Reise."
+      "p": "Meist genügt eine Reise. Planen Sie etwa 9 Tage in Istanbul ein."
      }
     ]
    },
@@ -1218,7 +1218,7 @@
     "h": "Wenn Ihr Kind behandelt werden soll",
     "blocks": [
      {
-      "p": "Nennen Sie uns vor der Reise Alter und Anliegen. Wir klären, welche Behandlung und welcher Zahnarzt verfügbar sind."
+      "p": "Ja, auch Kinder werden behandelt, nach vorheriger Absprache. Nennen Sie uns vor der Reise Alter und Anliegen, damit der passende Spezialist zum Termin da ist. [Zahnbehandlung für Kinder](/services/pediatric-dentistry)"
      }
     ]
    },
@@ -1360,7 +1360,15 @@
         "Ja, kostenlos"
        ],
        [
-        "Koordinator in Ihrer Sprache",
+        "Röntgen",
+        "Ja"
+       ],
+       [
+        "3D-Röntgen (DVT/CT)",
+        "Nur wenn das Röntgenbild den Bedarf zeigt, etwa bei starkem Knochenschwund. Den Preis erfahren Sie vorher"
+       ],
+       [
+        "Koordination, Übersetzung und Beratung in Ihrer Sprache",
         "Ja, kostenlos"
        ],
        [
@@ -1384,12 +1392,16 @@
         "Kostenlos, wenn dort ein neues Implantat gesetzt wird. Weisheitszähne getrennt"
        ],
        [
-        "Abholung und Transfer",
-        "Optional. Der Preis, oder ob das Paket sie enthält, steht im Angebot"
+        "Fahrten in Istanbul während der Behandlung",
+        "Ja, für Sie und Ihre Begleitung"
+       ],
+       [
+        "Transfer vom und zum Flughafen",
+        "Im VIP-Paket enthalten"
        ],
        [
         "Hotel",
-        "Optional. Nächte, Hotel und Preis stehen im Angebot"
+        "Im VIP-Paket enthalten, im Hotel Ihrer Wahl. Sonst beraten wir Sie und Ihre Begleitung kostenlos"
        ],
        [
         "Flug",
@@ -1423,7 +1435,7 @@
     "h": "„All inclusive“-Pakete: worauf achten?",
     "blocks": [
      {
-      "p": "Pakete verbinden Behandlung, Hotel und Transfer. Das ist bequem, wenn der medizinische Teil für Sie geplant wurde. Eine feste Zahl Kronen für alle ist kein Behandlungsplan. Wir planen zuerst die Zähne. Hotel und Transfer kommen auf Wunsch dazu, jeweils mit eigenem Preis."
+      "p": "Pakete verbinden Behandlung und Reise. Das ist bequem, wenn der medizinische Teil für Sie geplant wurde. Eine feste Zahl Kronen für alle ist kein Behandlungsplan, deshalb planen wir zuerst die Zähne. Fahrten in Istanbul, Übersetzung und Beratung gehören zu jeder Behandlung. Im VIP-Paket kommen der Flughafentransfer und das Hotel Ihrer Wahl dazu."
      },
      {
       "btn": "Angebot mit dem Team besprechen"
@@ -1437,7 +1449,7 @@
       "ul": [
        "Die Untersuchung ist kostenlos, und vorher wird keine Behandlung berechnet.",
        "Danach gehen Sie Plan und Kosten durch. Zahlung und Behandlung folgen nach Ihrer Zustimmung.",
-       "Möglich sind Barzahlung und Karte, Ratenzahlung nicht. Währungen und Unterschiede je nach Zahlungsart nennen wir vorher.",
+       "Sie zahlen bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Unterschiede je nach Zahlungsart nennen wir vorher.",
        "Bei zwei Reisen wissen Sie vorab, was jeweils fällig ist.",
        "Sie erhalten eine Rechnung."
       ]
@@ -1568,6 +1580,10 @@
        [
         "Herausnehmbare Prothesen",
         "2 Jahre"
+       ],
+       [
+        "Provisorische Zähne",
+        "Einheilzeit, höchstens 6 Monate"
        ]
       ]
      },
@@ -1589,6 +1605,20 @@
      },
      {
       "p": "Das führt nicht automatisch zur Ablehnung. Wir prüfen den Fall und begründen das Ergebnis. Hat ein Fehler der Klinik beigetragen, richtet sich ihre Verantwortung nach dem Dokument. Dringende Behandlung geht immer vor. Informieren Sie uns, sobald Sie können."
+     }
+    ]
+   },
+   {
+    "h": "Reise, Hotel und Garantie: Wer zahlt was?",
+    "blocks": [
+     {
+      "ul": [
+       "**Provisorische Zähne.** Sie sind nur für die Einheilzeit gedacht und in dieser Zeit abgedeckt, höchstens 6 Monate und nach den Nutzungsbedingungen. Möchten Sie zum erneuten Einsetzen kommen, zahlen Sie Flug, ein bis zwei Hotelnächte und Transfers.",
+       "**Rückkehr zur Korrektur.** Reise und Unterkunft zahlen Sie als genutzte Leistungen. Für die Korrektur selbst gilt Ihr Garantiedokument.",
+       "**Hotel nicht bereit, Fahrer nicht da?** Haben wir es organisiert, sorgen wir sofort für Ersatz oder entschädigen Sie.",
+       "**Flug durch unseren Fehler verpasst.** Liegt es an unserer Organisation, übernehmen wir das Ticket und, falls nötig, den Aufenthalt.",
+       "**Medizinischer Fehler.** Die behandelnde Klinik korrigiert ihn im Rahmen Ihrer Garantie. Wir begleiten das bis zum Abschluss."
+      ]
      }
     ]
    },
@@ -1871,7 +1901,7 @@
     "h": "Hotel und Transfer",
     "blocks": [
      {
-      "p": "Wir helfen bei einem Hotel, das zu Budget und Klinik passt, und organisieren auf Wunsch den Transfer. Nächte, Fahrten und Preis stehen im Angebot, auch für eine Begleitperson."
+      "p": "Fahrten in Istanbul während der Behandlung sind enthalten, für Sie und Ihre Begleitung. Auch die Beratung zu einer Unterkunft, die zu Budget und Klinik passt, kostet nichts. Im VIP-Paket holen wir Sie außerdem am Flughafen ab, bringen Sie zurück und übernehmen das Hotel Ihrer Wahl."
      },
      {
       "btn": "Hotel und Abholung organisieren"
@@ -1894,6 +1924,10 @@
        [
         "Kronen",
         "6 bis 7 Tage"
+       ],
+       [
+        "Veneers",
+        "etwa 9 Tage"
        ],
        [
         "Arbeiten auf Titansteg",
@@ -2057,11 +2091,20 @@
      {
       "ul": [
        "Autorisierung für internationalen Gesundheitstourismus: Nr. AK-1736, ausgestellt von USHAŞ am 14. August 2026",
+       "Zertifikat prüfen: [Auf der Website von USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)",
        "Eingetragene Adresse: Mahmutbey Mah., Taşocağı Yolu Cad., B Blok, Ağaoğlu My Office No: 3, İç Kapı No: 348, Bağcılar / İstanbul"
       ]
      },
      {
       "p": "Gmedix koordiniert Ihre Reise. Die medizinische Behandlung übernimmt die lizenzierte Klinik. Beide sind auf dieser Website und in Ihren Unterlagen genannt."
+     },
+     {
+      "img": {
+       "src": "/certificate-ak-1736.jpg",
+       "alt": "Autorisierung von Gmedix für internationalen Gesundheitstourismus, Nr. AK-1736, ausgestellt von USHAŞ",
+       "width": 1600,
+       "height": 1091
+      }
      }
     ]
    }
@@ -2294,7 +2337,7 @@
        },
        {
         "q": "Wie kann ich zahlen? Gibt es Raten?",
-        "a": "Bar oder mit Karte. Raten bieten wir nicht an. Die Endsumme kann je nach Zahlungsart abweichen und steht vor der Reise schriftlich fest."
+        "a": "Bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Raten bieten wir nicht an. Die Endsumme kann je nach Zahlungsart abweichen und steht vor der Reise schriftlich fest."
        },
        {
         "q": "Und wenn ich mich dagegen entscheide?",
@@ -2326,7 +2369,7 @@
        },
        {
         "q": "Wie viele Tage bleibe ich in Istanbul?",
-        "a": "3 bis 4 Tage zum Setzen, 6 bis 7 Tage für Kronen, 10 Tage bei Arbeiten auf Titansteg."
+        "a": "3 bis 4 Tage zum Setzen der Implantate, 6 bis 7 Tage für Kronen, etwa 9 für Veneers, 10 Tage bei Arbeiten auf Titansteg."
        },
        {
         "q": "Gibt es eine Vollnarkose?",
@@ -2438,6 +2481,14 @@
        {
         "q": "Helfen Sie auch außerhalb der Klinikzeiten?",
         "a": "Ja, bei Wegen, Hotel und Verständigung während Ihres Aufenthalts. Zusätzliche kostenpflichtige Leistungen nennen wir vorher."
+       },
+       {
+        "q": "Wer zahlt die Reise, wenn etwas korrigiert werden muss?",
+        "a": "Flug und Hotel zahlen Sie. Für die Korrektur selbst gilt Ihr Garantiedokument. Liegt die Ursache in unserer Organisation, tragen wir den Schaden. [Garantie und Reise](/guarantee)"
+       },
+       {
+        "q": "Kann auch mein Kind behandelt werden?",
+        "a": "Ja, nach Absprache. Melden Sie sich früh, damit der passende Spezialist da ist."
        }
       ]
      },
@@ -2618,7 +2669,10 @@
     "p": "**Wozu:** für Behandlungsplan, Termine, Reise, Nachsorge und gesetzliche Pflichten. Gesundheitsdaten verarbeiten wir mit Ihrer ausdrücklichen Einwilligung. Werbung erhalten Sie nur auf Wunsch."
    },
    {
-    "p": "**Wer sie sieht:** unser Team, die behandelnde Klinik, die Reiseagentur (nur Buchungsdaten) sowie Hosting- und Nachrichtendienste."
+    "p": "**Wer sie sieht:** unser Team, die behandelnde Klinik, das Hotel oder der Fahrer, den wir für Sie buchen (nur Buchungsdaten), sowie Hosting- und Nachrichtendienste."
+   },
+   {
+    "p": "**Wo und wie lange wir sie speichern:** in elektronischen Akten in unserem Unternehmen. Ihre Garantie läuft über Jahre, bei Implantaten lebenslang. Deshalb bewahren wir Ihre Akte ohne festes Enddatum auf, bis Sie die Löschung verlangen. Wir nutzen sie nur für Behandlung, Nachsorge und Garantie und geben sie zu keinem anderen Zweck weiter."
    },
    {
     "p": "**Ihre Rechte:** Sie können Auskunft, Berichtigung, Kopie oder Löschung verlangen, der Nutzung widersprechen und Einwilligungen widerrufen, im Rahmen der geltenden Regeln und Aufbewahrungsfristen. Bilder veröffentlichen wir nicht ohne eigene Einwilligung. Widerrufen Sie diese, entfernen wir sie innerhalb eines Werktags aus den von uns verwalteten Kanälen. Die Rechtmäßigkeit der früheren Nutzung und aufzubewahrende Unterlagen bleiben davon unberührt. Sie können sich auch bei der zuständigen Behörde beschweren."
@@ -2640,11 +2694,13 @@
     "ol": [
      "**Unsere Rolle.** Gmedix organisiert Ihre Behandlungsreise als autorisierter Vermittler. Die Behandlung erbringt die in Ihrem Plan genannte lizenzierte Klinik.",
      "**Die Einschätzung vor der Reise ist vorläufig** und ersetzt keine Untersuchung. Sie enthält Behandlungsvorschlag, Kosten und absehbare Zusatzposten. Bestätigt wird der Plan nach Untersuchung und nötigen Aufnahmen.",
-     "**Preis und Zahlung.** Die Untersuchung ist kostenlos, vorher wird keine Behandlung berechnet. Endgültiger Plan, Kosten und Änderungen werden vor Ihrer Zustimmung erklärt. Behandlungskosten kommen nicht ohne Ihr Wissen und Ihre Zustimmung hinzu. Gezahlt wird bar oder mit Karte, Ratenzahlung gibt es nicht. Währungen und Unterschiede je nach Zahlungsart werden vorher genannt.",
+     "**Preis und Zahlung.** Die Untersuchung ist kostenlos, vorher wird keine Behandlung berechnet. Endgültiger Plan, Kosten und Änderungen werden vor Ihrer Zustimmung erklärt. Behandlungskosten kommen nicht ohne Ihr Wissen und Ihre Zustimmung hinzu. Gezahlt wird bar oder mit Karte, in Euro, US-Dollar oder Türkischer Lira. Ratenzahlung gibt es nicht. Unterschiede je nach Zahlungsart werden vorher genannt.",
      "**Freie Wahl und Stornierung.** Vor Beginn können Sie eine zweite Meinung einholen oder eine andere Klinik wählen, ohne Stornogebühr von Gmedix. Bereits genutzte, vereinbarte Leistungen wie Hotel und Transfer sind zu zahlen. Ist ein Teil der Behandlung erfolgt, werden Leistungen, Kosten und Folgen einer Änderung vor der Fortsetzung erklärt.",
      "**Ihre Gesundheitsangaben.** Sie informieren uns und den Zahnarzt genau über Erkrankungen und Medikamente und befolgen die Nachsorgehinweise.",
      "**Garantie.** Nach dem schriftlichen Dokument, das Sie erhalten. Niemand kann ein bestimmtes medizinisches Ergebnis garantieren.",
-     "**Beschwerden.** Wie auf der Seite Garantie und Patientenrechte beschrieben."
+     "**Wenn der Fehler bei uns liegt.** Schäden durch einen Organisationsfehler von Gmedix tragen wir. Dazu gehören das Flugticket und, falls nötig, der Aufenthalt. Einen medizinischen Fehler korrigiert die behandelnde Klinik im Rahmen Ihrer Garantie. Wir begleiten das bis zum Abschluss.",
+     "**Beschwerden.** Wie auf der Seite Garantie und Patientenrechte beschrieben.",
+     "**Aufsicht.** Unsere Tätigkeit unterliegt der Aufsicht des türkischen Gesundheitsministeriums, des Handelsministeriums (Verbraucherschutz) und des Ministeriums für Kultur und Tourismus."
     ]
    }
   ],
@@ -2689,6 +2745,14 @@
       "AK-1736, 14. August 2026, ausgestellt von USHAŞ"
      ],
      [
+      "Zertifikat prüfen",
+      "[Auf der Website von USHAŞ](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)"
+     ],
+     [
+      "Aufsichtsbehörden",
+      "Gesundheitsministerium der Türkei; Handelsministerium, Generaldirektion Verbraucherschutz; Ministerium für Kultur und Tourismus"
+     ],
+     [
       "E-Mail",
       "patientcare@gmedix.online"
      ],
@@ -2697,6 +2761,14 @@
       "+90 549 872 80 12"
      ]
     ]
+   },
+   {
+    "img": {
+     "src": "/certificate-ak-1736.jpg",
+     "alt": "Autorisierung von Gmedix für internationalen Gesundheitstourismus, Nr. AK-1736, ausgestellt von USHAŞ",
+     "width": 1600,
+     "height": 1091
+    }
    }
   ],
   "sections": [],

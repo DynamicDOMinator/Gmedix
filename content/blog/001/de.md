@@ -1,5 +1,5 @@
 ---
-publish: no
+publish: yes
 lang: de
 url: /de/blog/zahnimplantat-schmerzen
 title: "Zahnimplantat-Schmerzen: Was normal ist und was nicht"

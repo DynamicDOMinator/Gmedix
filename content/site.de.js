@@ -116,7 +116,7 @@ const pages = {
     faq: [
       { q: "Bleaching oder Veneers?", a: "Stört nur die Farbe, kann Bleaching genügen. Veneers verändern auch die Form und lassen sich meist nicht rückgängig machen." },
       { q: "Sieht es natürlich aus?", a: "Das hängt von Farbe, Form und Dicke ab. Alles sehen Sie bei der Anprobe. Vor Ihrer Zustimmung wird nichts befestigt." },
-      { q: "Wie lange muss ich bleiben?", a: "Das hängt von der Behandlung ab. Kronen brauchen meist 6 bis 7 Tage. Die Dauer steht in Ihrem Plan, bevor Sie buchen." },
+      { q: "Wie lange muss ich bleiben?", a: "Das hängt von der Behandlung ab. Kronen brauchen meist 6 bis 7 Tage, Veneers etwa 9. Die Dauer steht in Ihrem Plan, bevor Sie buchen." },
     ],
   },
   "/services/orthodontics": {
@@ -197,9 +197,9 @@ const pages = {
   },
   "/services/pediatric-dentistry": {
     name: "Zahnbehandlung für Kinder",
-    meta: { title: "Kinderzahnarzt Istanbul: vor der Reise fragen | Gmedix", desc: "Ihr Kind braucht in Istanbul einen Zahnarzt? Nennen Sie uns vor der Reise Alter und Beschwerden. Wir klären, was möglich ist und wer behandelt." },
+    meta: { title: "Kinderzahnarzt Istanbul: vor der Reise fragen | Gmedix", desc: "Ihr Kind braucht in Istanbul einen Zahnarzt? Nennen Sie uns vor der Reise Alter und Beschwerden. So ist der passende Spezialist zum Termin da." },
     h1: "Kinderzahnarzt in Istanbul: Fragen Sie uns vor der Reise",
-    lead: "Kinder brauchen einen Zahnarzt mit Zeit und Erfahrung. Nennen Sie uns vor der Reise Alter und Beschwerden. Wir klären, was verfügbar ist.",
+    lead: "Kinder brauchen einen Zahnarzt mit Zeit und Erfahrung. Wir behandeln Kinder nach Absprache: Nennen Sie uns vor der Reise Alter und Beschwerden, damit der passende Spezialist da ist.",
     whoTitle: "Das sollten wir wissen",
     who: ["Das Alter Ihres Kindes", "Was weh tut und seit wann", "Krankheiten, Allergien und Medikamente", "Frühere Zahnarztbesuche und wie sie waren"],
     stepsTitle: "Das tun wir",
@@ -210,7 +210,7 @@ const pages = {
     ],
     notes: ["Fieber mit Gesichtsschwellung oder Probleme beim Schlucken oder Atmen: Fahren Sie in die Notaufnahme.", "Ein ausgeschlagener Milchzahn wird nicht zurückgesetzt. Bei einem bleibenden Zahn zählt jede Minute: siehe [Zahnnotfall](/services/emergency-dentistry)."],
     faq: [
-      { q: "Kann mein Kind während meiner Reise behandelt werden?", a: "Vielleicht. Schreiben Sie uns früh, damit der Termin vor Ihrer Ankunft steht." },
+      { q: "Kann mein Kind während meiner Reise behandelt werden?", a: "Ja, nach Absprache. Schreiben Sie uns früh, damit Spezialist und Termin vor Ihrer Ankunft feststehen." },
       { q: "Müssen Milchzähne gefüllt werden?", a: "Oft ja. Sie halten den Platz für die bleibenden Zähne, und Karies kann weh tun." },
     ],
   },
@@ -265,8 +265,8 @@ const pages = {
     h1: "Zahntourismus in der Türkei: eine Person plant mit Ihnen",
     lead: "Sie kommen wegen Ihrer Zähne, brauchen aber auch ein Hotel, einen Weg zur Klinik und jemanden, der antwortet. Darum kümmert sich ein Koordinator, auf Deutsch.",
     logistics: { title: "Wobei wir helfen", text: "Sie nehmen nur, was Sie brauchen. Jede bezahlte Leistung hat einen Preis, den Sie vorher kennen.", items: [
-      { title: "Hotel", desc: "Wir helfen Ihnen, ein Hotel nahe der Klinik zu finden, das zu Ihrem Budget passt." },
-      { title: "Transfer", desc: "Abholung am Flughafen und Fahrten zur Klinik, wenn Sie möchten. Die Kosten stehen im Angebot." },
+      { title: "Hotel", desc: "Wir beraten Sie kostenlos zu Hotels nahe der Klinik und passend zum Budget. Im VIP-Paket ist das Hotel Ihrer Wahl enthalten." },
+      { title: "Transfer", desc: "Fahrten in Istanbul während der Behandlung sind für Sie und Ihre Begleitung enthalten. Im VIP-Paket kommt der Flughafentransfer dazu." },
       { title: "Sprache", desc: "Deutsch, Englisch, Arabisch und Russisch, vor, während und nach dem Aufenthalt." },
       { title: "Flugtermine", desc: "Den Flug buchen Sie selbst. Wir nennen den Anreisetag, der Zahnarzt den frühesten Rückflug." },
       { title: "Unterlagen für die Kasse", desc: "Sie bekommen Plan und Rechnung. Lassen Sie sich eine Erstattung vor der Reise schriftlich bestätigen." },
@@ -284,13 +284,13 @@ const pages = {
     h1: "Zahnbehandlung in der Türkei im Paket: Was ist enthalten?",
     lead: "Viele Pakete beginnen mit einer Zahl von Kronen. Bei uns beginnt es mit der Untersuchung. Diese drei Beispiele zeigen, was eine Reise umfassen kann. Zahnzahl, Material und Kosten stehen in Ihrer persönlichen Einschätzung.",
     packages: [
-      { focus: "Implantate", title: "Implantate in zwei Reisen", features: ["Aufgeschlüsselte Einschätzung vor dem Flug", "Implantat mit Abutment und örtlicher Betäubung", "Erste Reise meist 3 bis 4 Tage, zweite 6 bis 7", "Implantatpass und schriftliche Garantie", "Hotel und Transfer auf Wunsch"] },
-      { focus: "Veneers und Kronen", title: "Neues Lächeln in einer Reise", features: ["Form und Farbe vor dem Beschleifen vereinbart", "Provisorien, wenn nötig", "Anprobe vor dem Einsetzen", "Kronen meist in 6 bis 7 Tagen", "Hotel und Transfer auf Wunsch"] },
-      { focus: "All-on-4 / All-on-6", title: "Ein ganzer Kiefer", features: ["3D-Aufnahme vor dem endgültigen Plan", "Vier oder sechs Implantate, je nach Knochen", "Provisorium vorab erklärt und berechnet", "Endgültige Brücke nach drei bis sechs Monaten", "Hotel und Transfer auf Wunsch"] },
+      { focus: "Implantate", title: "Implantate in zwei Reisen", features: ["Aufgeschlüsselte Einschätzung vor dem Flug", "Implantat mit Abutment und örtlicher Betäubung", "Erste Reise meist 3 bis 4 Tage, zweite 6 bis 7", "Implantatpass und schriftliche Garantie", "Fahrten in Istanbul inklusive, Flughafen und Hotel im VIP-Paket"] },
+      { focus: "Veneers und Kronen", title: "Neues Lächeln in einer Reise", features: ["Form und Farbe vor dem Beschleifen vereinbart", "Provisorien, wenn nötig", "Anprobe vor dem Einsetzen", "Kronen meist in 6 bis 7 Tagen, Veneers in etwa 9", "Fahrten in Istanbul inklusive, Flughafen und Hotel im VIP-Paket"] },
+      { focus: "All-on-4 / All-on-6", title: "Ein ganzer Kiefer", features: ["Röntgen inklusive, 3D-Aufnahme nur bei medizinischem Bedarf", "Vier oder sechs Implantate, je nach Knochen", "Provisorium vorab erklärt und berechnet", "Endgültige Brücke nach drei bis sechs Monaten", "Fahrten in Istanbul inklusive, Flughafen und Hotel im VIP-Paket"] },
     ],
     button: "Einschätzung anfordern",
-    note: "Hotel, Transfer, Vollnarkose und Provisorien stehen als eigene Positionen im Angebot. Dort lesen Sie, was Ihr Paket enthält und was nicht.",
-    banner: ["Hotel nahe der Klinik", "Abholung am Flughafen auf Wunsch", "Antwort innerhalb einer Stunde"],
+    note: "Jede Reise enthält Röntgen, Untersuchungen, Übersetzung, Beratung und Fahrten in Istanbul, für Sie und Ihre Begleitung. Das VIP-Paket ergänzt den Transfer vom und zum Flughafen und das Hotel Ihrer Wahl. Vollnarkose und Provisorien stehen als eigene Positionen im Angebot.",
+    banner: ["Hotel nahe der Klinik", "Abholung am Flughafen im VIP-Paket", "Antwort innerhalb einer Stunde"],
   },
   "/upload-photos-or-xray": {
     name: "Fotos oder Röntgenbild senden",

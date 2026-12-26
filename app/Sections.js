@@ -2,6 +2,7 @@
 
 // Renders the texts of content/*.json with the card, table, step and FAQ styles
 // that the site already uses.
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import Link from "./LocaleLink";
@@ -168,6 +169,7 @@ export function Blocks({ blocks, href, small = false, card, textClass = "text-gr
         if (k === "ol") return <NumberList key={i} items={b.ol} />;
         if (k === "table") return <Table key={i} rows={b.table} card={card} />;
         if (k === "faq") return <FAQAccordion key={i} items={b.faq} />;
+        if (k === "img") return <Image key={i} {...b.img} alt={b.img.alt} sizes="(max-width: 1024px) 100vw, 640px" className="w-full h-auto rounded-2xl border border-gray-100 shadow-xl" />;
         if (k === "btn") return <div key={i}>{small ? <TextButton label={b.btn} href={href} /> : <GoldButton label={b.btn} href={href} />}</div>;
         return null;
       })}

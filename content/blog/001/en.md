@@ -1,5 +1,5 @@
 ---
-publish: no
+publish: yes
 lang: en
 url: /blog/do-dental-implants-hurt
 title: "Do Dental Implants Hurt? What to Expect, Day by Day"

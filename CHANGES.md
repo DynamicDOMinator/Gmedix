@@ -8,6 +8,7 @@ Design, components and libraries are unchanged. Build and start as before: `npm 
 - **Texts:** `content/<lang>.json` (main pages) and `content/site.<lang>.js` (menus, forms, other pages). No visible text is left in the components.
 - **New pages:** `/guarantee`, `/legal/company-details`, `/legal/cookie-policy`, `/blog`.
 - **Blog:** `content/blog/<number>/<lang>.md`. An article appears after a build when its four files say `publish: yes`. With no published article, `/blog` returns 404 and is not linked.
+- **Company certificate:** `public/certificate-ak-1736.jpg`, shown on `/about` and `/legal/company-details` through a new `img` block in `app/Sections.js`.
 - **Doctors:** `content/doctors.js` is empty until the real details are confirmed.
 - **Forms:** same API address and fields. A consent checkbox was added in the browser only.
 - **Fixes:** menu no longer overflows at 1024 px, unreadable text on dark gradients, dead social links removed.
