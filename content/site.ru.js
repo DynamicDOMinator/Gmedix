@@ -7,7 +7,7 @@ const ui = {
   nav: { home: "Главная", services: "Услуги", implants: "Импланты", tourism: "Поездка", results: "Работы", about: "О нас", doctors: "Клиника", contact: "Контакты", upload: "Отправить фото", book: "Бесплатная оценка" },
   navSubmenu: {
     services: { general: "Осмотр и чистка зубов", cosmetic: "Эстетическая стоматология", orthodontics: "Элайнеры и брекеты", endodontics: "Лечение каналов", periodontics: "Лечение дёсен", oral_surgery: "Зубы мудрости и хирургия", pediatric: "Детям", emergency: "Срочная помощь", veneers: "Виниры и голливудская улыбка", crowns: "Коронки и мосты" },
-    implants: { single: "Имплантация зубов", allOn4: "All-on-4 / All-on-6", types: "Виды и бренды", aftercare: "Показания и уход" },
+    implants: { single: "Имплантация зубов", allOn4: "All-on-4 / All-on-6", zygoma: "Скуловые импланты", types: "Виды и бренды", aftercare: "Показания и уход" },
     tourism: { packages: "Пакеты лечения", travel: "Дорога и проживание", journey: "Как проходит поездка", pricing: "Стоимость и что в неё входит", guarantee: "Гарантия и ваши права" },
   },
   bar: { call: "Звонок", book: "Запись", upload: "Фото", results: "Работы" },
@@ -241,13 +241,17 @@ const pages = {
     lead: "Важнее названия то, подходит ли система вашей кости и найдутся ли к ней детали через годы. Вот что доступно и о чём стоит спросить.",
     titanium: { title: "Имплант из титана", desc: "Обычный материал для части в кости. Его применяют и изучают десятилетиями.", features: ["Срастается с костью за время заживления", "Подходит в большинстве случаев: от одного зуба до всей челюсти", "Аллергия редка. Сообщите, если она у вас есть"] },
     zirconia: { title: "Цирконий сверху", desc: "Прочная керамика в цвет зуба для видимой части: коронки или моста.", features: ["Не меняет цвет", "Подходит для жевательных зубов и больших мостов", "При поломке чинить сложнее, чем акрил"] },
-    brands: { title: "Доступные системы", subtitle: "Врач поможет выбрать под ваш случай и бюджет. Система указана в плане, а вы получите паспорт импланта.", items: [
-      { name: "Straumann", origin: "Швейцария", desc: "Известная система, детали к ней есть во многих странах." },
-      { name: "Neodent", origin: "Бразилия", desc: "Входит в группу Straumann, часто используется для всей челюсти." },
-      { name: "MegaGen", origin: "Южная Корея", desc: "Есть модели для более мягкой кости." },
-      { name: "NucleOSS", origin: "Турция", desc: "Турецкий производитель. Спросите нас о деталях в вашей стране." },
+    brands: { title: "Доступные системы", subtitle: "Врач поможет выбрать под ваш случай и бюджет. Система указана в плане, а вы получите паспорт импланта.", note: "Нужна другая система? Её можно подобрать по вашему желанию, если она есть в Турции и это согласовано заранее.", alt: "Зубной имплант", site: "Официальный сайт", photo: "Фото производителя", items: [
+      { name: "Straumann", origin: "Швейцария", desc: "Известная система, детали к ней есть во многих странах.", image: "/implants/straumann.webp", url: "https://www.straumann.com/blx.html" },
+      { name: "Neodent", origin: "Бразилия", desc: "Входит в группу Straumann, часто используется для всей челюсти. Есть и скуловой имплант.", image: "/implants/neodent.webp", url: "https://www.straumann.com/neodent/en/discover/portfolio.html" },
+      { name: "MegaGen", origin: "Южная Корея", desc: "Есть модели для более мягкой кости. Поставка может занять около 20 дней.", image: "/implants/megagen.webp", url: "https://imegagen.com/product/1292/" },
+      { name: "Medigma", origin: "Германия", desc: "Немецкая марка, в линейке есть импланты с коническим соединением.", image: "/implants/medigma.webp", url: "https://www.medigma-implants.com/products/conical-connection/" },
+      { name: "iRES", origin: "Швейцария", desc: "Швейцарская марка с имплантами разной формы для разных условий кости.", image: "/implants/ires.webp", url: "https://www.en.ires.dental/implant-systems/" },
+      { name: "ImplantSwiss", origin: "Швейцария", desc: "Производитель Novodent SA, Ивердон-ле-Бен. В линейке есть скуловой имплант.", image: "/implants/implantswiss.webp", url: "https://www.implantswiss.com/en/" },
+      { name: "SLH", origin: "Германия", desc: "SLH Microtech из Хеппенхайма. Импланты уровня кости нескольких диаметров.", image: "/implants/slh.webp", url: "https://www.slhimplant.com/implants" },
+      { name: "NucleOSS", origin: "Турция", desc: "Турецкий производитель. Спросите нас о деталях в вашей стране.", url: "https://www.nucleoss.com/en/" },
     ] },
-    crowns: { title: "А что с видимой частью?", text: "Имплант держит коронку, но видите и чувствуете вы именно её. Цирконий прочный, он хорош для жевательных зубов и мостов. E-max пропускает свет и подходит для передних. Материал и цена указаны в вашем плане.", links: [{ label: "Коронки и мосты", href: "/zirconia-crowns" }, { label: "Виниры", href: "/veneers" }] },
+    crowns: { title: "А что с видимой частью?", text: "Имплант держит коронку, но видите и чувствуете вы именно её. Цирконий прочный, он хорош для жевательных зубов и мостов. E-max пропускает свет и подходит для передних. Материал и цена указаны в вашем плане. Используются и материалы Ivoclar.", links: [{ label: "Коронки и мосты", href: "/zirconia-crowns" }, { label: "Виниры", href: "/veneers" }] },
     cta: "Какая система подойдёт мне?",
   },
   "/services/dental-implants/aftercare-and-eligibility": {

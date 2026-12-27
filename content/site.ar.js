@@ -7,7 +7,7 @@ const ui = {
   nav: { home: "الرئيسية", services: "العلاجات", implants: "الزراعة", tourism: "رحلتك", results: "النتائج", about: "من نحن", doctors: "العيادة", contact: "تواصل", upload: "أرسل صورك", book: "تقييم مجاني" },
   navSubmenu: {
     services: { general: "الفحص وتنظيف الأسنان", cosmetic: "تجميل الأسنان", orthodontics: "التقويم الشفاف والمعدني", endodontics: "علاج عصب الأسنان", periodontics: "علاج اللثة", oral_surgery: "ضرس العقل وجراحة الفم", pediatric: "أسنان الأطفال", emergency: "الحالات العاجلة", veneers: "الفينير وهوليود سمايل", crowns: "التيجان والجسور" },
-    implants: { single: "زراعة الأسنان", allOn4: "زراعة الفك الكامل", types: "الأنواع والماركات", aftercare: "الشروط والعناية" },
+    implants: { single: "زراعة الأسنان", allOn4: "زراعة الفك الكامل", zygoma: "زراعة الزيجوما", types: "الأنواع والماركات", aftercare: "الشروط والعناية" },
     tourism: { packages: "باقات العلاج", travel: "السفر والإقامة", journey: "خطوات الرحلة", pricing: "التكلفة وما تشمله", guarantee: "الضمان وحقوقك" },
   },
   bar: { call: "اتصال", book: "احجز", upload: "صورك", results: "النتائج" },
@@ -241,13 +241,17 @@ const pages = {
     lead: "الأهم من اسم الماركة أن تناسب عظمك، وأن تجد قطعها بعد سنوات. إليك المتاح، وما يستحق أن تسأل عنه.",
     titanium: { title: "زرعة التيتانيوم", desc: "المادة المعتادة للجزء المزروع في العظم، وعليها عقود من الاستعمال والأبحاث.", features: ["يلتحم بها العظم في فترة الشفاء", "تناسب أغلب الحالات، من سن واحد إلى فك كامل", "الحساسية منها نادرة. أخبرنا إن كانت لديك حساسية معروفة"] },
     zirconia: { title: "الزيركون فوق الزرعة", desc: "سيراميك صلب بلون السن للجزء الظاهر: التاج أو الجسر.", features: ["يحافظ على لونه", "يناسب الأضراس والجسور الكاملة", "إصلاحه إذا انكسر أصعب من الأكريليك"] },
-    brands: { title: "الأنظمة المتاحة", subtitle: "يساعدك الطبيب على اختيار النظام المناسب لحالتك وميزانيتك، ويُكتب اسمه في خطتك وتستلم بطاقته.", items: [
-      { name: "ستراومان Straumann", origin: "سويسرا", desc: "نظام معروف منذ عقود، وقطعه متوفرة في بلدان كثيرة." },
-      { name: "نيودنت Neodent", origin: "البرازيل", desc: "من مجموعة ستراومان، ويُستعمل كثيراً في زراعة الفك الكامل." },
-      { name: "ميجاجين MegaGen", origin: "كوريا الجنوبية", desc: "لديه تصاميم للعظم الأقل كثافة." },
-      { name: "نوكلوس NucleOSS", origin: "تركيا", desc: "صناعة تركية. اسألنا عن توفر قطعه في بلدك." },
+    brands: { title: "الأنظمة المتاحة", subtitle: "يساعدك الطبيب على اختيار النظام المناسب لحالتك وميزانيتك، ويُكتب اسمه في خطتك وتستلم بطاقته.", note: "سيتوفر لك نوع الزرعة الذي ترغب فيه من مختلف الأنواع، حسب توافره في تركيا وبتنسيق مسبق.", alt: "زرعة أسنان", site: "الموقع الرسمي", photo: "الصورة من الشركة المصنّعة", items: [
+      { name: "ستراومان Straumann", origin: "سويسرا", desc: "نظام معروف منذ عقود، وقطعه متوفرة في بلدان كثيرة.", image: "/implants/straumann.webp", url: "https://www.straumann.com/blx.html" },
+      { name: "نيودنت Neodent", origin: "البرازيل", desc: "من مجموعة ستراومان، ويُستعمل كثيراً في زراعة الفك الكامل، ومن منتجاته زرعة للزيجوما.", image: "/implants/neodent.webp", url: "https://www.straumann.com/neodent/en/discover/portfolio.html" },
+      { name: "ميجاجين MegaGen", origin: "كوريا الجنوبية", desc: "لديه تصاميم للعظم الأقل كثافة. قد يستغرق توفيره نحو 20 يوماً.", image: "/implants/megagen.webp", url: "https://imegagen.com/product/1292/" },
+      { name: "ميديجما Medigma", origin: "ألمانيا", desc: "علامة ألمانية، ومن منتجاتها زرعات بوصلة مخروطية.", image: "/implants/medigma.webp", url: "https://www.medigma-implants.com/products/conical-connection/" },
+      { name: "آيرس iRES", origin: "سويسرا", desc: "علامة سويسرية بأشكال متعددة من الزرعات لحالات العظم المختلفة.", image: "/implants/ires.webp", url: "https://www.en.ires.dental/implant-systems/" },
+      { name: "إمبلانت سويس ImplantSwiss", origin: "سويسرا", desc: "من إنتاج شركة Novodent السويسرية، ومن منتجاته زرعة للزيجوما.", image: "/implants/implantswiss.webp", url: "https://www.implantswiss.com/en/" },
+      { name: "إس إل إتش SLH", origin: "ألمانيا", desc: "من إنتاج SLH Microtech في ألمانيا، بأقطار متعددة تُزرع بمستوى العظم.", image: "/implants/slh.webp", url: "https://www.slhimplant.com/implants" },
+      { name: "نوكلوس NucleOSS", origin: "تركيا", desc: "صناعة تركية. اسألنا عن توفر قطعه في بلدك.", url: "https://www.nucleoss.com/en/" },
     ] },
-    crowns: { title: "وماذا عن السن الظاهر؟", text: "الزرعة تحمل التاج، لكن ما تراه وتمضغ به هو التاج. الزيركون صلب ويناسب الأضراس والجسور، والإيماكس يمرر الضوء ويناسب الأسنان الأمامية. تجد المادة وتكلفتها في خطتك.", links: [{ label: "التيجان والجسور", href: "/zirconia-crowns" }, { label: "الفينير", href: "/veneers" }] },
+    crowns: { title: "وماذا عن السن الظاهر؟", text: "الزرعة تحمل التاج، لكن ما تراه وتمضغ به هو التاج. الزيركون صلب ويناسب الأضراس والجسور، والإيماكس يمرر الضوء ويناسب الأسنان الأمامية. تجد المادة وتكلفتها في خطتك. وتُستخدم كذلك خامات إيفوكلار Ivoclar بأنواعها.", links: [{ label: "التيجان والجسور", href: "/zirconia-crowns" }, { label: "الفينير", href: "/veneers" }] },
     cta: "اسأل عن النظام المناسب لي",
   },
   "/services/dental-implants/aftercare-and-eligibility": {

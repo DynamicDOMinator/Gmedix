@@ -1,10 +1,11 @@
 "use client";
 
 import { useLanguage } from "../../../../LanguageContext";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import Link from "../../../../LocaleLink";
 import { PageTitle, Rich } from "../../../../Sections";
-import { ArrowLeft, Award, Shield, CheckCircle2, Globe, Sparkles } from "lucide-react";
+import { ArrowLeft, Award, Shield, CheckCircle2, ExternalLink, Globe, Sparkles } from "lucide-react";
 import FadeIn from "../../../../FadeIn";
 
 export default function ImplantMaterialsPage({ c: m }) {
@@ -93,7 +94,15 @@ export default function ImplantMaterialsPage({ c: m }) {
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {m.brands.items.map((brand, idx) => (
-                  <div key={idx} className="bg-gray-100 rounded-3xl p-8 border border-gray-100 hover:border-[#C9A96E]/20 transition-all">
+                  <div key={idx} className="bg-gray-100 rounded-3xl p-8 border border-gray-100 hover:border-[#C9A96E]/20 transition-all flex flex-col">
+                    {brand.image ? (
+                      <div className="mb-6">
+                        <Image src={brand.image} alt={`${m.brands.alt} ${brand.name}`} width={800} height={540} sizes="(max-width: 768px) 100vw, 560px" className="w-full h-auto rounded-2xl" />
+                        <p className="text-[11px] text-gray-400 mt-2">{m.brands.photo}</p>
+                      </div>
+                    ) : (
+                      <div aria-hidden="true" className="mb-6 aspect-[800/540] rounded-2xl bg-white flex items-center justify-center text-3xl font-black font-outfit text-[#0D1B2A]/20">{brand.name}</div>
+                    )}
                     <div className="flex justify-between items-start mb-6">
                       <h3 className="text-xl font-black text-[#0D1B2A] uppercase tracking-tight mb-1">{brand.name}</h3>
                       <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-black/5 border border-gray-200">
@@ -101,10 +110,14 @@ export default function ImplantMaterialsPage({ c: m }) {
                         <span className="text-[10px] font-bold text-gray-500 uppercase tracking-widest">{brand.origin}</span>
                       </div>
                     </div>
-                    <p className="text-gray-500 text-sm leading-relaxed">{brand.desc}</p>
+                    <p className="text-gray-500 text-sm leading-relaxed mb-6">{brand.desc}</p>
+                    <a href={brand.url} target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 text-[#A98442] text-sm font-semibold hover:text-[#0D1B2A] transition-colors">
+                      {m.brands.site} <ExternalLink size={14} aria-hidden="true" />
+                    </a>
                   </div>
                 ))}
               </div>
+              <p className="mt-10 max-w-3xl mx-auto text-center text-[#0D1B2A] font-medium leading-relaxed">{m.brands.note}</p>
             </div>
           </FadeIn>
         )}

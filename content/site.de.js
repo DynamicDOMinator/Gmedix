@@ -7,7 +7,7 @@ const ui = {
   nav: { home: "Start", services: "Behandlung", implants: "Implantate", tourism: "Ihre Reise", results: "Ergebnisse", about: "Über uns", doctors: "Klinik", contact: "Kontakt", upload: "Fotos senden", book: "Kostenlos beraten" },
   navSubmenu: {
     services: { general: "Kontrolle & Zahnreinigung", cosmetic: "Ästhetische Zahnmedizin", orthodontics: "Zahnspange & Aligner", endodontics: "Wurzelbehandlung", periodontics: "Parodontitis & Zahnfleisch", oral_surgery: "Weisheitszähne & Oralchirurgie", pediatric: "Kinder", emergency: "Zahnnotfall", veneers: "Veneers & Hollywood Smile", crowns: "Kronen & Brücken" },
-    implants: { single: "Zahnimplantate", allOn4: "All-on-4 / All-on-6", types: "Marken & Material", aftercare: "Eignung & Pflege" },
+    implants: { single: "Zahnimplantate", allOn4: "All-on-4 / All-on-6", zygoma: "Zygoma-Implantate", types: "Marken & Material", aftercare: "Eignung & Pflege" },
     tourism: { packages: "Behandlungspakete", travel: "Anreise & Hotel", journey: "Ablauf der Reise", pricing: "Kosten & Leistungen", guarantee: "Garantie & Ihre Rechte" },
   },
   bar: { call: "Anruf", book: "Beratung", upload: "Fotos", results: "Ergebnisse" },
@@ -241,13 +241,17 @@ const pages = {
     lead: "Wichtiger als der Name ist, ob das System zu Ihrem Knochen passt und ob es in Jahren noch Ersatzteile gibt. Hier sehen Sie, was verfügbar ist und wonach Sie fragen sollten.",
     titanium: { title: "Implantat aus Titan", desc: "Das übliche Material für den Teil im Knochen, seit Jahrzehnten eingesetzt und erforscht.", features: ["Verwächst während der Heilung mit dem Knochen", "Für die meisten Fälle geeignet, vom Einzelzahn bis zum ganzen Kiefer", "Allergien sind selten. Nennen Sie uns bekannte Allergien"] },
     zirconia: { title: "Zirkon für den sichtbaren Teil", desc: "Eine harte, zahnfarbene Keramik für Krone oder Brücke.", features: ["Behält seine Farbe", "Geeignet für Backenzähne und große Brücken", "Bei Bruch schwerer zu reparieren als Kunststoff"] },
-    brands: { title: "Verfügbare Implantatsysteme", subtitle: "Der Zahnarzt hilft bei der Wahl nach Fall und Budget. Das System steht in Ihrem Plan, und Sie bekommen den Implantatpass.", items: [
-      { name: "Straumann", origin: "Schweiz", desc: "Seit Jahrzehnten etabliert, Teile sind in vielen Ländern erhältlich." },
-      { name: "Neodent", origin: "Brasilien", desc: "Gehört zur Straumann-Gruppe und wird oft für ganze Kiefer genutzt." },
-      { name: "MegaGen", origin: "Südkorea", desc: "Bietet auch Formen für weicheren Knochen." },
-      { name: "NucleOSS", origin: "Türkei", desc: "Türkischer Hersteller. Fragen Sie uns nach Ersatzteilen in Ihrem Land." },
+    brands: { title: "Verfügbare Implantatsysteme", subtitle: "Der Zahnarzt hilft bei der Wahl nach Fall und Budget. Das System steht in Ihrem Plan, und Sie bekommen den Implantatpass.", note: "Sie wünschen ein anderes System? Es kann nach vorheriger Absprache bereitgestellt werden, sofern es in der Türkei verfügbar ist.", alt: "Zahnimplantat", site: "Zur Herstellerseite", photo: "Bild: Hersteller", items: [
+      { name: "Straumann", origin: "Schweiz", desc: "Seit Jahrzehnten etabliert, Teile sind in vielen Ländern erhältlich.", image: "/implants/straumann.webp", url: "https://www.straumann.com/blx.html" },
+      { name: "Neodent", origin: "Brasilien", desc: "Gehört zur Straumann-Gruppe, wird oft für ganze Kiefer genutzt und bietet auch ein Zygoma-Implantat.", image: "/implants/neodent.webp", url: "https://www.straumann.com/neodent/en/discover/portfolio.html" },
+      { name: "MegaGen", origin: "Südkorea", desc: "Bietet auch Formen für weicheren Knochen. Rund 20 Tage Vorlauf sind möglich.", image: "/implants/megagen.webp", url: "https://imegagen.com/product/1292/" },
+      { name: "Medigma", origin: "Deutschland", desc: "Deutsche Marke, unter anderem mit konischer Verbindung.", image: "/implants/medigma.webp", url: "https://www.medigma-implants.com/products/conical-connection/" },
+      { name: "iRES", origin: "Schweiz", desc: "Schweizer Marke mit mehreren Implantatformen für unterschiedliche Knochenverhältnisse.", image: "/implants/ires.webp", url: "https://www.en.ires.dental/implant-systems/" },
+      { name: "ImplantSwiss", origin: "Schweiz", desc: "Von Novodent SA aus Yverdon-les-Bains, auch mit Zygoma-Implantat.", image: "/implants/implantswiss.webp", url: "https://www.implantswiss.com/en/" },
+      { name: "SLH", origin: "Deutschland", desc: "SLH Microtech aus Heppenheim. Bone-Level-Implantate in mehreren Durchmessern.", image: "/implants/slh.webp", url: "https://www.slhimplant.com/implants" },
+      { name: "NucleOSS", origin: "Türkei", desc: "Türkischer Hersteller. Fragen Sie uns nach Ersatzteilen in Ihrem Land.", url: "https://www.nucleoss.com/en/" },
     ] },
-    crowns: { title: "Und der Zahn darauf?", text: "Das Implantat trägt die Krone. Sehen und spüren werden Sie die Krone. Zirkon ist hart und passt zu Backenzähnen und Brücken. E-max lässt Licht durch und passt zu Frontzähnen. Material und Kosten stehen in Ihrem Plan.", links: [{ label: "Kronen und Brücken", href: "/zirconia-crowns" }, { label: "Veneers", href: "/veneers" }] },
+    crowns: { title: "Und der Zahn darauf?", text: "Das Implantat trägt die Krone. Sehen und spüren werden Sie die Krone. Zirkon ist hart und passt zu Backenzähnen und Brücken. E-max lässt Licht durch und passt zu Frontzähnen. Material und Kosten stehen in Ihrem Plan. Verwendet werden auch Materialien von Ivoclar.", links: [{ label: "Kronen und Brücken", href: "/zirconia-crowns" }, { label: "Veneers", href: "/veneers" }] },
     cta: "Welches System passt zu mir?",
   },
   "/services/dental-implants/aftercare-and-eligibility": {

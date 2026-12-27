@@ -8,6 +8,9 @@ Design, components and libraries are unchanged. Build and start as before: `npm 
 - **Texts:** `content/<lang>.json` (main pages) and `content/site.<lang>.js` (menus, forms, other pages). No visible text is left in the components.
 - **New pages:** `/guarantee`, `/legal/company-details`, `/legal/cookie-policy`, `/blog`.
 - **Blog:** `content/blog/<number>/<lang>.md`, with its picture in `public/articles/<number>/` (`image` and `image_alt` lines). An article appears after a build when its four files say `publish: yes`. With no published article, `/blog` returns 404 and is not linked.
+- **Implants:** `/services/dental-implants/types-and-materials` lists eight systems, each with a picture and a link to its manufacturer's site (`brands` in `content/site.<lang>.js`, pictures in `public/implants/`). New page `/services/dental-implants/zygomatic-implants`, linked in the implants menu.
+- **Ivoclar:** new section on `/zirconia-crowns`, picture in `public/crowns/`.
+- **Pictures inside articles:** `![description](file.jpg)` on its own line shows `public/articles/<number>/file.jpg`.
 - **Company certificate:** `public/certificate-ak-1736.jpg`, shown on `/about` and `/legal/company-details` through a new `img` block in `app/Sections.js`.
 - **Doctors:** `content/doctors.js` and `public/doctors/` hold the clinic's ten dentists, as on the clinic's team page. The three earlier AI-generated photos were removed.
 - **Forms:** same API address and fields. A consent checkbox was added in the browser only.

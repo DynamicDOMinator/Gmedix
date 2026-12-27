@@ -51,6 +51,7 @@ export default function Navbar() {
       submenu: [
         { name: ns.implants.single, href: "/services/dental-implants" },
         { name: ns.implants.allOn4, href: "/services/dental-implants/all-on-4-all-on-6" },
+        { name: ns.implants.zygoma, href: "/services/dental-implants/zygomatic-implants" },
         { name: ns.implants.types, href: "/services/dental-implants/types-and-materials" },
         { name: ns.implants.aftercare, href: "/services/dental-implants/aftercare-and-eligibility" },
       ]

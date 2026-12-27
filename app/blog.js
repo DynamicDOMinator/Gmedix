@@ -9,7 +9,10 @@ import { LOCALES, SITE_URL, stripLocale } from "./i18n";
 const DIR = path.join(process.cwd(), "content/blog");
 const PREFIX = "/blog/";
 
-function parse(source) {
+// A picture between two paragraphs: ![description](file.jpg), the file is in public/articles/<number>/.
+const PICTURE = /^!\[([^\]]*)\]\(([\w.-]+\.(?:jpe?g|png|webp))\)$/i;
+
+function parse(source, id) {
   const [, head, body] = source.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const meta = Object.fromEntries(
     head.split("\n").map((line) => {
@@ -32,6 +35,10 @@ function parse(source) {
     else if (/^[-*] /.test(first)) blocks.push({ ul: lines.map((l) => l.replace(/^[-*] /, "")) });
     else if (/^\d+\. /.test(first)) blocks.push({ ol: lines.map((l) => l.replace(/^\d+\. /, "")) });
     else if (/^\[[^\]]+\]\(\/consultation\)$/.test(part)) blocks.push({ btn: part.slice(1, part.indexOf("]")) });
+    else if (PICTURE.test(part)) {
+      const [, alt, file] = part.match(PICTURE);
+      blocks.push({ img: { src: `/articles/${id}/${file}`, alt, width: 1600, height: 900 } });
+    }
     else blocks.push({ p: lines.join(" ") });
   }
   const route = stripLocale(decodeURIComponent(meta.url));
@@ -42,7 +49,7 @@ const ids = fs.existsSync(DIR) ? fs.readdirSync(DIR).sort().reverse() : [];
 const articles = ids
   .map((id) => ({
     id,
-    ...Object.fromEntries(LOCALES.map((l) => [l, parse(fs.readFileSync(path.join(DIR, id, `${l}.md`), "utf8"))])),
+    ...Object.fromEntries(LOCALES.map((l) => [l, parse(fs.readFileSync(path.join(DIR, id, `${l}.md`), "utf8"), id)])),
   }))
   .filter((a) => LOCALES.every((l) => a[l].meta.publish === "yes"));
 

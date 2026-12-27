@@ -7,7 +7,7 @@ const ui = {
   nav: { home: "Home", services: "Services", implants: "Implants", tourism: "Your trip", results: "Results", about: "About", doctors: "Clinic", contact: "Contact", upload: "Upload photos", book: "Free assessment" },
   navSubmenu: {
     services: { general: "Check-up & cleaning", cosmetic: "Cosmetic dentistry", orthodontics: "Braces & aligners", endodontics: "Root canal", periodontics: "Gum treatment", oral_surgery: "Wisdom teeth & surgery", pediatric: "Children", emergency: "Urgent problems", veneers: "Veneers & Hollywood smile", crowns: "Crowns & bridges" },
-    implants: { single: "Dental implants", allOn4: "All-on-4 / All-on-6", types: "Brands & materials", aftercare: "Aftercare & eligibility" },
+    implants: { single: "Dental implants", allOn4: "All-on-4 / All-on-6", zygoma: "Zygomatic implants", types: "Brands & materials", aftercare: "Aftercare & eligibility" },
     tourism: { packages: "Treatment packages", travel: "Travel & stay", journey: "Patient journey", pricing: "Prices & what is included", guarantee: "Guarantee & your rights" },
   },
   bar: { call: "Call", book: "Book", upload: "Upload", results: "Results" },
@@ -241,13 +241,17 @@ const pages = {
     lead: "The brand on the box matters less than whether it suits your bone and whether parts will be available years from now. Here is what you can choose from, and what to ask.",
     titanium: { title: "Titanium implant", desc: "The usual material for the part in the bone. It has been used and studied for decades.", features: ["Bonds with the bone during healing", "Fits most situations, from one tooth to a full jaw", "Allergy is rare. Tell us about any you know of"] },
     zirconia: { title: "Zirconia on top", desc: "A hard, tooth-coloured ceramic for the visible part: the crown or the bridge.", features: ["Holds its colour", "Suits back teeth and full bridges", "Harder to repair than acrylic if it breaks"] },
-    brands: { title: "Implant systems available", subtitle: "The dentist helps you choose one for your case and budget. It is written in your plan, and you receive the implant card.", items: [
-      { name: "Straumann", origin: "Switzerland", desc: "A long-established system with wide international availability of parts." },
-      { name: "Neodent", origin: "Brazil", desc: "Part of the Straumann Group. Often used for full jaws." },
-      { name: "MegaGen", origin: "South Korea", desc: "Offers designs for softer bone." },
-      { name: "NucleOSS", origin: "Türkiye", desc: "A Turkish manufacturer. Ask us about parts in your country." },
+    brands: { title: "Implant systems available", subtitle: "The dentist helps you choose one for your case and budget. It is written in your plan, and you receive the implant card.", note: "Would you prefer a different system? It can be arranged for you, subject to availability in Türkiye and prior coordination.", alt: "Dental implant", site: "Official website", photo: "Image: manufacturer", items: [
+      { name: "Straumann", origin: "Switzerland", desc: "A long-established system with wide international availability of parts.", image: "/implants/straumann.webp", url: "https://www.straumann.com/blx.html" },
+      { name: "Neodent", origin: "Brazil", desc: "Part of the Straumann Group. Often used for full jaws, with a zygomatic implant in the range.", image: "/implants/neodent.webp", url: "https://www.straumann.com/neodent/en/discover/portfolio.html" },
+      { name: "MegaGen", origin: "South Korea", desc: "Offers designs for softer bone. Ordering can take around 20 days.", image: "/implants/megagen.webp", url: "https://imegagen.com/product/1292/" },
+      { name: "Medigma", origin: "Germany", desc: "A German brand. The range includes implants with a conical connection.", image: "/implants/medigma.webp", url: "https://www.medigma-implants.com/products/conical-connection/" },
+      { name: "iRES", origin: "Switzerland", desc: "A Swiss brand with several implant shapes for different bone situations.", image: "/implants/ires.webp", url: "https://www.en.ires.dental/implant-systems/" },
+      { name: "ImplantSwiss", origin: "Switzerland", desc: "Made by Novodent SA in Yverdon-les-Bains. The range includes a zygomatic implant.", image: "/implants/implantswiss.webp", url: "https://www.implantswiss.com/en/" },
+      { name: "SLH", origin: "Germany", desc: "SLH Microtech from Heppenheim. Bone-level implants in several diameters.", image: "/implants/slh.webp", url: "https://www.slhimplant.com/implants" },
+      { name: "NucleOSS", origin: "Türkiye", desc: "A Turkish manufacturer. Ask us about parts in your country.", url: "https://www.nucleoss.com/en/" },
     ] },
-    crowns: { title: "And the teeth on top?", text: "The implant carries the crown, but you see and feel the crown. Zirconia is hard and suits back teeth and bridges. E-max lets light through and suits front teeth. We write the material and its cost into your plan.", links: [{ label: "Crowns and bridges", href: "/zirconia-crowns" }, { label: "Veneers", href: "/veneers" }] },
+    crowns: { title: "And the teeth on top?", text: "The implant carries the crown, but you see and feel the crown. Zirconia is hard and suits back teeth and bridges. E-max lets light through and suits front teeth. We write the material and its cost into your plan. Ivoclar materials, including zirconia, are used as well.", links: [{ label: "Crowns and bridges", href: "/zirconia-crowns" }, { label: "Veneers", href: "/veneers" }] },
     cta: "Ask which system suits me",
   },
   "/services/dental-implants/aftercare-and-eligibility": {

@@ -345,7 +345,8 @@
       "ul": [
        "**Knochenaufbau:** Eingebrachtes Material hilft dem Körper, neuen Knochen zu bilden. Meist heilt das in drei bis sechs Monaten.",
        "**Sinuslift:** schafft Höhe für Implantate im hinteren Oberkiefer.",
-       "**Schräg gesetzte oder anders verteilte Implantate:** machen bei manchen Vollversorgungen einen Aufbau überflüssig. [All-on-4 und All-on-6 in der Türkei](/services/dental-implants/all-on-4-all-on-6)"
+       "**Schräg gesetzte oder anders verteilte Implantate:** machen bei manchen Vollversorgungen einen Aufbau überflüssig. [All-on-4 und All-on-6 in der Türkei](/services/dental-implants/all-on-4-all-on-6)",
+       "**Zygoma-Implantate:** Bei starkem Knochenschwund im Oberkiefer finden längere Implantate Halt im Jochbein. [Zygoma-Implantate](/services/dental-implants/zygomatic-implants)"
       ]
      },
      {
@@ -390,6 +391,9 @@
     "blocks": [
      {
       "p": "Der Zahnarzt hilft bei der Wahl passend zu Fall und Budget. Die Marke steht in Ihrem Plan. Verfügbar sind unter anderem Straumann, Neodent, MegaGen, iRES, ImplantSwiss, Medigma, SLH und NucleOSS. Nach der Behandlung erhalten Sie einen Pass mit Marke, Größe und Seriennummer. Vor dem Termin klären wir die Verfügbarkeit. MegaGen kann rund 20 Tage Vorlauf brauchen."
+     },
+     {
+      "p": "Sie wünschen ein anderes System? Es kann nach vorheriger Absprache bereitgestellt werden, sofern es in der Türkei verfügbar ist. [Implantatsysteme im Vergleich](/services/dental-implants/types-and-materials)"
      }
     ]
    },
@@ -586,6 +590,9 @@
        "eine Erkrankung nicht eingestellt ist oder ein Medikament derzeit gegen eine Operation spricht;",
        "eine Zahnfleischentzündung unbehandelt ist."
       ]
+     },
+     {
+      "p": "Starker Knochenschwund im Oberkiefer? [Zygoma-Implantate](/services/dental-implants/zygomatic-implants) können eine Alternative sein."
      }
     ]
    },
@@ -733,6 +740,220 @@
    }
   ],
   "name": "All-on-4 und All-on-6"
+ },
+ "/services/dental-implants/zygomatic-implants": {
+  "meta": {
+   "path": "/de/services/dental-implants/zygomatic-implants",
+   "title": "Zygoma-Implantate ohne Knochenaufbau, Türkei | Gmedix",
+   "desc": "Zygoma-Implantate halten im Jochbein, wenn der Oberkiefer zu wenig Knochen hat. Für wen sie infrage kommen, Risiken, Ablauf und Alternativen.",
+   "kw": "zygoma implantate",
+   "kw2": "jochbeinimplantate, zygoma implantat erfahrungen, zahnimplantate ohne knochenaufbau, zygoma implantate türkei"
+  },
+  "h1": "Zygoma-Implantate: feste Zähne im Oberkiefer, oft ohne Knochenaufbau",
+  "name": "Zygoma-Implantate",
+  "lead": [
+   {
+    "p": "„Für Implantate reicht Ihr Knochen nicht“: Dieser Satz muss nicht das Ende sein. Zygoma-Implantate finden ihren Halt im Jochbein und können eine feste Brücke tragen. Ob das bei Ihnen geht, zeigt eine 3D-Aufnahme."
+   }
+  ],
+  "sections": [
+   {
+    "h": "Was ist ein Zygoma-Implantat?",
+    "blocks": [
+     {
+      "p": "Das Zygoma-Implantat, auch Jochbeinimplantat genannt, ist deutlich länger als ein gewöhnliches Zahnimplantat, je nach System etwa 30 bis 55 mm. Es wird vom Oberkiefer aus gesetzt und im Jochbein verankert. Dieser Knochen bleibt meist stabil, auch wenn der Kiefer stark geschwunden ist."
+     },
+     {
+      "p": "Eingesetzt wird es nur im Oberkiefer, in der Regel für eine komplette feste Brücke und oft zusammen mit normalen Implantaten im Frontbereich."
+     },
+     {
+      "img": {
+       "src": "/implants/zygomatic-implants-xray.webp",
+       "alt": "Panorama-Röntgenbild mit zwei Zygoma-Implantaten im Jochbein und vier Standardimplantaten im Oberkiefer",
+       "width": 1600,
+       "height": 847
+      }
+     },
+     {
+      "p": "*Röntgenbild eines echten Falls: zwei lange Implantate im Jochbein, dazwischen vier Standardimplantate. Im Unterkiefer eine Brücke auf vier Implantaten. Mit Genehmigung veröffentlicht.*"
+     }
+    ]
+   },
+   {
+    "h": "Für wen kommen Zygoma-Implantate infrage?",
+    "blocks": [
+     {
+      "p": "Sie sind eine Lösung für starken Knochenschwund, nicht die erste Wahl für alle. Wenn normale Implantate möglich sind, ist das der einfachere Weg."
+     },
+     {
+      "p": "[All-on-4 und All-on-6 im Vergleich](/services/dental-implants/all-on-4-all-on-6)"
+     },
+     {
+      "ul": [
+       "Der Oberkiefer ist nach langer Zahnlosigkeit stark geschrumpft.",
+       "Ein Knochenaufbau oder Sinuslift ist gescheitert oder kommt nicht infrage.",
+       "Frühere Implantate gingen verloren, und es ist kaum Knochen übrig.",
+       "Sie wünschen sich feste Zähne statt einer Vollprothese."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Zygoma-Implantat oder Knochenaufbau?",
+    "blocks": [
+     {
+      "table": [
+       [
+        "Möglichkeit",
+        "Wann sinnvoll",
+        "Was das für Sie heißt"
+       ],
+       [
+        "Zygoma-Implantate",
+        "starker Knochenverlust im Oberkiefer",
+        "meist kein Aufbau nötig, dafür ein anspruchsvollerer Eingriff durch einen darin geschulten Zahnarzt"
+       ],
+       [
+        "Knochenaufbau, Sinuslift",
+        "Knochen lässt sich aufbauen, Zeit ist vorhanden",
+        "in der Regel drei bis sechs Monate Heilung bis zum nächsten Schritt"
+       ],
+       [
+        "Schräge Implantate (All-on-4)",
+        "vorn im Kiefer ist genug Knochen",
+        "oft ohne Aufbau, mit gewöhnlichen Implantaten"
+       ]
+      ]
+     },
+     {
+      "p": "Welche Zeile auf Sie zutrifft, entscheidet die Aufnahme. Manchmal ist trotz der Auskunft „zu wenig Knochen“ noch eine einfachere Lösung möglich."
+     }
+    ]
+   },
+   {
+    "h": "Ablauf der Behandlung",
+    "blocks": [
+     {
+      "ol": [
+       "**Vorab das Röntgenbild.** Ein vorhandenes Panoramabild (OPG) reicht für eine erste Einschätzung.",
+       "**Untersuchung und 3D-Aufnahme in Istanbul.** Der Zahnarzt vermisst das Jochbein und prüft die Kieferhöhlen. Die Kosten der Aufnahme erfahren Sie vorher.",
+       "**Schriftlicher Plan.** Zahl der Implantate, Art der Betäubung, Schritte und Kosten, bevor Sie zustimmen.",
+       "**Der Eingriff.** Sitzen die Implantate fest genug, sind früh feste provisorische Zähne möglich. Das klappt nicht bei jedem.",
+       "**Heilung und endgültige Brücke.** Der Termin der zweiten Reise richtet sich nach Ihrer Heilung."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Risiken, über die Sie Bescheid wissen sollten",
+    "blocks": [
+     {
+      "p": "Der Eingriff ist größer als eine normale Implantation. Eine Übersicht über 46 Studien nennt Entzündungen der Kieferhöhle bei knapp 5 % und Probleme an der Brücke bei rund 5 %, meist über etwa drei Jahre beobachtet. In einer zweiten Übersicht lag die Überlebensrate der Implantate je nach Studie zwischen 90 und 100 %. Das sind Forschungszahlen, keine Vorhersage für Sie."
+     },
+     {
+      "ul": [
+       "Entzündung der Kieferhöhle, auch noch Monate später",
+       "Schwellung und Blutergüsse an Wange und Auge in den ersten Tagen",
+       "Taubheit an Wange oder Oberlippe, meist vorübergehend",
+       "gereiztes Zahnfleisch am Implantat oder ein Implantat, das nicht einheilt",
+       "selten eine Verletzung nahe der Augenhöhle. Die 3D-Planung soll dieses Risiko senken"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Wann ist Vorsicht geboten?",
+    "blocks": [
+     {
+      "p": "Eine akute Kieferhöhlenentzündung wird zuerst behandelt. Schlecht eingestellter Diabetes, Bestrahlung im Kieferbereich, Medikamente mit Wirkung auf den Knochen und starkes Rauchen gehören unbedingt ins Gespräch mit dem Zahnarzt, manchmal auch mit Ihrem Hausarzt."
+     }
+    ]
+   },
+   {
+    "h": "Die Zeit nach dem Eingriff",
+    "blocks": [
+     {
+      "p": "Am zweiten und dritten Tag ist die Schwellung meist am stärksten, danach geht sie zurück. Weiche Kost, nicht rauchen und nicht kräftig schnäuzen, so lange der Zahnarzt es vorgibt. Bei Fieber oder verstopfter Nase mit übel schmeckendem Sekret melden Sie sich bei Ihrer Ansprechperson. Verändert sich Ihr Sehen, gehen Sie sofort in die Notaufnahme."
+     }
+    ]
+   },
+   {
+    "h": "Welche Systeme gibt es?",
+    "blocks": [
+     {
+      "p": "Das System wird mit Ihnen ausgewählt und steht im Plan. Ein bestimmtes Fabrikat kann nach vorheriger Absprache bereitgestellt werden, sofern es in der Türkei verfügbar ist. [Alle Implantatsysteme](/services/dental-implants/types-and-materials)"
+     },
+     {
+      "img": {
+       "src": "/implants/neodent-zygoma.webp",
+       "alt": "Zygoma-Implantat Neodent Zygoma GM",
+       "width": 800,
+       "height": 540
+      }
+     },
+     {
+      "p": "*Neodent Zygoma GM. Bild: Hersteller.*"
+     },
+     {
+      "ul": [
+       "[Neodent Zygoma GM, Herstellerseite](https://www.straumann.com/neodent/en/dental-professionals/implantology/neoarch/zygoma-gm.html): aus der Straumann-Gruppe, 30 bis 55 mm lang",
+       "[Zygoma-Implantat von ImplantSwiss, Herstellerseite](https://www.implantswiss.com/en/brands/implant-swiss/#zygoma): Schweizer Hersteller"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Zygoma-Implantate: Kosten in der Türkei",
+    "blocks": [
+     {
+      "p": "Entscheidend sind die Zahl der Zygoma- und Standardimplantate, das System und die endgültigen Zähne. Nach Durchsicht Ihres Röntgenbilds erhalten Sie eine Aufstellung mit Einzelposten. Verbindlich wird sie nach der Untersuchung, bevor etwas beginnt. [Kosten und enthaltene Leistungen](/medical-tourism/pricing-financing-and-insurance)"
+     }
+    ]
+   },
+   {
+    "h": "Häufige Fragen zu Zygoma-Implantaten",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Ist der Eingriff schmerzhaft?",
+        "a": "Während der Operation ist der Bereich betäubt. Danach berichten die meisten über Druck und Schwellung, gegen die Medikamente verordnet werden. Die Art der Betäubung wird nach einer Gesundheitsprüfung mit Ihnen festgelegt."
+       },
+       {
+        "q": "Wie lange halten Zygoma-Implantate?",
+        "a": "Die veröffentlichten Raten sind hoch, viele Studien laufen aber nur wenige Jahre. Pflege, Kontrollen und Nichtrauchen zählen ebenso wie das Implantat."
+       },
+       {
+        "q": "Bekomme ich sofort feste Zähne?",
+        "a": "Ein Provisorium ist früh möglich, wenn die Implantate stabil sitzen. Sicher weiß man das erst während des Eingriffs."
+       },
+       {
+        "q": "Geht das auch im Unterkiefer?",
+        "a": "Nein. Das Jochbein stützt nur den Oberkiefer. Für den Unterkiefer gibt es andere Wege, etwa All-on-4."
+       },
+       {
+        "q": "Welche Unterlagen brauchen Sie?",
+        "a": "Ein aktuelles Panoramabild, eine Liste Ihrer Medikamente und, falls vorhanden, Berichte über frühere Implantate oder Aufbauten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Lassen Sie prüfen, was noch möglich ist",
+    "blocks": [
+     {
+      "p": "Schicken Sie Ihr Panoramabild. Sie erfahren, worauf es hindeutet und ob sich eine 3D-Aufnahme lohnt."
+     },
+     {
+      "btn": "Röntgenbild senden"
+     },
+     {
+      "p": "*Quellen:* [Übersicht über 46 Studien, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8301194/) · [Systematische Übersicht, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10192488/)"
+     }
+    ]
+   }
+  ]
  },
  "/veneers": {
   "meta": {
@@ -987,7 +1208,7 @@
    "title": "Zahnkronen Türkei: Zirkon, E-max, Brücken | Gmedix",
    "desc": "Zahnkronen in der Türkei aus Zirkon oder E-max, meist in 6 bis 7 Tagen. Wann Krone, Brücke oder Implantat sinnvoll ist. 10 Jahre Garantie.",
    "kw": "zahnkronen türkei",
-   "kw2": "zahnersatz türkei, zahnersatz aus der türkei, zahnbrücke türkei"
+   "kw2": "zahnersatz türkei, zahnersatz aus der türkei, zahnbrücke türkei, ivoclar zirkon"
   },
   "h1": "Zahnkronen und Brücken in der Türkei: Zähne schützen, Lücken schließen",
   "lead": [
@@ -1053,6 +1274,33 @@
      },
      {
       "p": "Ein Plan kann mehrere Materialien enthalten. Entscheidend sind Position, Biss und gewünschtes Aussehen. In einer veröffentlichten Übersicht waren nach fünf Jahren noch rund 97 % der Glaskeramikkronen vorhanden. Das ist allgemeine Forschung, keine Vorhersage für Sie."
+     }
+    ]
+   },
+   {
+    "h": "Zirkon von Ivoclar: IPS e.max ZirCAD",
+    "blocks": [
+     {
+      "p": "Verarbeitet wird auch Zirkon von Ivoclar, dem Hersteller der IPS-e.max-Reihe. Es gibt mehrere Varianten, denn ein Frontzahn stellt andere Anforderungen als eine lange Brücke. Welche passt, entscheidet der Zahnarzt. Sie steht in Ihrem Plan."
+     },
+     {
+      "img": {
+       "src": "/crowns/ivoclar-ips-emax-zircad.webp",
+       "alt": "Zirkonscheibe IPS e.max ZirCAD Prime Esthetic von Ivoclar",
+       "width": 900,
+       "height": 1050
+      }
+     },
+     {
+      "p": "[IPS e.max ZirCAD auf der Website von Ivoclar](https://www.ivoclar.com/en_ca/products/digital-processes/ips-e.max-zircad)"
+     },
+     {
+      "ul": [
+       "**ZirCAD Prime Esthetic:** lichtdurchlässiger, für Kronen auch im Frontbereich und Brücken bis drei Glieder",
+       "**ZirCAD Prime:** fest, mit natürlichem Farbverlauf, von der Einzelkrone bis zur längeren Brücke",
+       "**ZirCAD MT:** mittlere Transluzenz, für Kronen und dreigliedrige Brücken",
+       "**ZirCAD LT:** geringe Transluzenz, hohe Festigkeit, für Gerüste, Kronen und Brücken"
+      ]
      }
     ]
    },

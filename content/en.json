@@ -345,7 +345,8 @@
       "ul": [
        "**Bone graft:** material is added to help your body build new bone. Healing usually takes three to six months.",
        "**Sinus lift:** gains height for upper back teeth.",
-       "**Angled or redistributed implants:** in some full-jaw cases this avoids a graft. [All-on-4 and All-on-6 in Turkey](/services/dental-implants/all-on-4-all-on-6)"
+       "**Angled or redistributed implants:** in some full-jaw cases this avoids a graft. [All-on-4 and All-on-6 in Turkey](/services/dental-implants/all-on-4-all-on-6)",
+       "**Zygomatic implants:** for severe bone loss in the upper jaw, longer implants hold in the cheekbone. [Zygomatic implants in Turkey](/services/dental-implants/zygomatic-implants)"
       ]
      },
      {
@@ -390,6 +391,9 @@
     "blocks": [
      {
       "p": "The dentist helps you choose a system that suits your case and budget, and it is written in your plan. Available systems include Straumann, Neodent, MegaGen, iRES, ImplantSwiss, Medigma, SLH and NucleOSS. After treatment you receive a card with brand, size and serial number. We confirm availability before fixing your date, as some systems are ordered in. MegaGen can take around 20 days."
+     },
+     {
+      "p": "Would you prefer a different system? It can be arranged for you, subject to availability in Türkiye and prior coordination. [Compare the implant systems](/services/dental-implants/types-and-materials)"
      }
     ]
    },
@@ -586,6 +590,9 @@
        "you have an uncontrolled illness, or take medication that rules out surgery for now;",
        "you have untreated gum disease."
       ]
+     },
+     {
+      "p": "Severe bone loss in the upper jaw? [Zygomatic implants](/services/dental-implants/zygomatic-implants) may be an alternative."
      }
     ]
    },
@@ -733,6 +740,220 @@
    }
   ],
   "name": "All-on-4 and All-on-6"
+ },
+ "/services/dental-implants/zygomatic-implants": {
+  "meta": {
+   "path": "/services/dental-implants/zygomatic-implants",
+   "title": "Zygomatic Implants in Turkey: Little Bone Left | Gmedix",
+   "desc": "Zygomatic implants in Turkey anchor fixed upper teeth in the cheekbone when jawbone is too thin. Who they suit, bone graft or not, risks and recovery.",
+   "kw": "zygomatic implants",
+   "kw2": "zygoma implants, zygomatic implants turkey, dental implants with bone loss, cheekbone implants"
+  },
+  "h1": "Zygomatic implants in Turkey: fixed upper teeth when little bone is left",
+  "name": "Zygomatic implants",
+  "lead": [
+   {
+    "p": "Told you don't have enough bone for implants? A longer implant that holds in the cheekbone may still give you fixed upper teeth, often without a bone graft. A 3D scan shows whether it is an option for you."
+   }
+  ],
+  "sections": [
+   {
+    "h": "What are zygomatic implants?",
+    "blocks": [
+     {
+      "p": "Zygomatic implants, also called zygoma or cheekbone implants, are much longer than ordinary ones. One leading range runs from 30 to 55 mm. They pass beside or through the sinus area and hold in the cheekbone, which usually stays dense even when the upper jaw has shrunk."
+     },
+     {
+      "p": "They are used in the upper jaw only, normally as part of a full fixed bridge. They are often combined with ordinary implants at the front."
+     },
+     {
+      "img": {
+       "src": "/implants/zygomatic-implants-xray.webp",
+       "alt": "Panoramic X-ray showing two zygomatic implants anchored in the cheekbones and four standard implants in the upper jaw",
+       "width": 1600,
+       "height": 847
+      }
+     },
+     {
+      "p": "*A real case: two long implants reach the cheekbones, with four standard implants between them. The lower jaw carries a bridge on four implants. Published with permission.*"
+     }
+    ]
+   },
+   {
+    "h": "Who are they for?",
+    "blocks": [
+     {
+      "p": "They are a solution for severe bone loss in the upper jaw, not a first choice for everyone. If ordinary implants can do the job, they are the simpler route."
+     },
+     {
+      "p": "[Compare All-on-4 and All-on-6](/services/dental-implants/all-on-4-all-on-6)"
+     },
+     {
+      "ul": [
+       "Your upper jaw has lost a lot of bone after years without teeth or with a loose denture.",
+       "A bone graft or sinus lift has failed, or is not suitable for you.",
+       "Earlier upper implants were lost and little bone remains.",
+       "You want fixed teeth rather than a removable denture."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Zygomatic implants or a bone graft?",
+    "blocks": [
+     {
+      "table": [
+       [
+        "Option",
+        "When it is considered",
+        "What it means for you"
+       ],
+       [
+        "Zygomatic implants",
+        "Severe upper bone loss, especially at the back",
+        "Often no graft. More demanding surgery, done by a dentist trained in it"
+       ],
+       [
+        "Bone graft or sinus lift",
+        "Bone can be rebuilt and time allows",
+        "Usually three to six months of healing before the next step"
+       ],
+       [
+        "Angled implants (All-on-4)",
+        "Enough bone remains at the front of the jaw",
+        "May avoid a graft with ordinary implants"
+       ]
+      ]
+     },
+     {
+      "p": "The scan decides which row you belong in. Many people who were told they have \"no bone\" still have enough for one of the simpler options."
+     }
+    ]
+   },
+   {
+    "h": "How the treatment works",
+    "blocks": [
+     {
+      "ol": [
+       "**Panoramic X-ray first.** Send us the one you have. It gives a first idea of the bone.",
+       "**3D scan and exam in Istanbul.** The dentist measures the cheekbone and checks the sinuses. The cost of the scan is explained to you beforehand.",
+       "**Your plan.** Number of implants, type of anaesthesia, stages and cost, all in writing before you agree.",
+       "**Surgery.** The implants are placed and, when they are stable enough, temporary fixed teeth can be fitted early. This is not possible for everyone.",
+       "**Healing, then the final bridge.** The dates of your second visit are set according to how you heal."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "What are the risks?",
+    "blocks": [
+     {
+      "p": "This is bigger surgery than ordinary implants, and you should hear the downsides before you decide. In a review of 46 studies, sinus inflammation was reported in just under 5% of patients and problems with the bridge in about 5%, mostly over roughly three years. Another review found implant survival between 90% and 100% depending on the study. These are research figures, not a forecast for you."
+     },
+     {
+      "ul": [
+       "Sinus inflammation, sometimes months later.",
+       "Swelling and bruising of the cheek and around the eye in the first days.",
+       "Numbness in the cheek or upper lip, usually temporary.",
+       "Irritated gum around the implant, or an implant that does not hold.",
+       "Rarely, injury close to the eye socket. The 3D plan is there to lower this risk."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "When it may not be right",
+    "blocks": [
+     {
+      "p": "Active sinus infection is treated first. Uncontrolled diabetes, radiotherapy to the jaw, medicines that affect bone and heavy smoking all need a careful conversation with the dentist, and sometimes your own doctor."
+     }
+    ]
+   },
+   {
+    "h": "Recovery",
+    "blocks": [
+     {
+      "p": "Swelling is usually at its worst on days two and three and then settles. Plan soft food, no smoking and no nose blowing for as long as the dentist tells you. Contact your coordinator about fever, a blocked nose with bad-tasting discharge, or any change in vision. For changed vision, go to an emergency department straight away."
+     }
+    ]
+   },
+   {
+    "h": "Which systems are used?",
+    "blocks": [
+     {
+      "p": "The system is chosen with you and written in your plan. If you have a particular make in mind, it can be arranged for you, subject to availability in Türkiye and prior coordination. [All implant systems](/services/dental-implants/types-and-materials)"
+     },
+     {
+      "img": {
+       "src": "/implants/neodent-zygoma.webp",
+       "alt": "Neodent Zygoma GM zygomatic implant",
+       "width": 800,
+       "height": 540
+      }
+     },
+     {
+      "p": "*Neodent Zygoma GM. Image: manufacturer.*"
+     },
+     {
+      "ul": [
+       "[Neodent Zygoma GM, official page](https://www.straumann.com/neodent/en/dental-professionals/implantology/neoarch/zygoma-gm.html): made by a Straumann Group company, 30 to 55 mm long.",
+       "[ImplantSwiss zygomatic implant, official page](https://www.implantswiss.com/en/brands/implant-swiss/#zygoma): Swiss manufacturer."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Zygomatic implants in Turkey: cost",
+    "blocks": [
+     {
+      "p": "The price depends on how many zygomatic and ordinary implants you need, the system and the final teeth. We do not publish a figure that may not fit you. You receive an itemised plan after your X-ray is reviewed, and it is confirmed at the exam before anything starts. [What is included](/medical-tourism/pricing-financing-and-insurance)"
+     }
+    ]
+   },
+   {
+    "h": "Zygomatic implants: FAQ",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Are zygomatic implants painful?",
+        "a": "The area is fully numbed for surgery. Afterwards most people describe pressure and swelling, controlled with the medicine prescribed. The type of anaesthesia is agreed with you after a health check."
+       },
+       {
+        "q": "How long do they last?",
+        "a": "Published reviews report high survival, but most studies follow patients for only a few years. Cleaning, check-ups and not smoking matter as much as the implant."
+       },
+       {
+        "q": "Can I have teeth the same day?",
+        "a": "Sometimes temporary teeth can be fitted early if the implants are stable. The dentist can only confirm it during surgery."
+       },
+       {
+        "q": "Do they go in my eye or sinus?",
+        "a": "They pass close to both, which is why a 3D scan and trained hands are essential. The implant holds in the cheekbone below and to the side of the eye socket."
+       },
+       {
+        "q": "Is it possible for the lower jaw?",
+        "a": "No. The cheekbone supports upper teeth only. The lower jaw has other options, including All-on-4."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Find out if you still have options",
+    "blocks": [
+     {
+      "p": "Send your panoramic X-ray. We will tell you what it suggests, and whether a 3D scan is worth doing."
+     },
+     {
+      "btn": "Send my X-ray"
+     },
+     {
+      "p": "*References:* [Review of 46 studies, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8301194/) · [Systematic review, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10192488/)"
+     }
+    ]
+   }
+  ]
  },
  "/veneers": {
   "meta": {
@@ -998,7 +1219,7 @@
    "title": "Dental Crowns in Turkey: Zirconia & E-max | Gmedix",
    "desc": "Zirconia and E-max crowns in Turkey, usually in 6 to 7 days. When you need a crown, bridge or implant, plus a 10-year written guarantee.",
    "kw": "zirconium crowns turkey",
-   "kw2": "turkey dental crowns, zirconia crowns turkey, dental bridge turkey"
+   "kw2": "turkey dental crowns, zirconia crowns turkey, dental bridge turkey, ivoclar zirconia"
   },
   "h1": "Dental crowns and bridges in Turkey: protect weak teeth, close the gaps",
   "lead": [
@@ -1064,6 +1285,33 @@
      },
      {
       "p": "A plan can use more than one material, depending on where the tooth sits, your bite and the look you want. In one published review, about 97% of glass-ceramic crowns were still in place after five years. That is general research, not an individual forecast."
+     }
+    ]
+   },
+   {
+    "h": "Ivoclar zirconia: IPS e.max ZirCAD",
+    "blocks": [
+     {
+      "p": "The zirconia range used includes Ivoclar, the maker of the IPS e.max family. It comes in several versions, because a front tooth and a long bridge ask for different things. The dentist picks the version, and it is written in your plan."
+     },
+     {
+      "img": {
+       "src": "/crowns/ivoclar-ips-emax-zircad.webp",
+       "alt": "IPS e.max ZirCAD Prime Esthetic zirconia disc by Ivoclar",
+       "width": 900,
+       "height": 1050
+      }
+     },
+     {
+      "p": "[IPS e.max ZirCAD on the official Ivoclar website](https://www.ivoclar.com/en_ca/products/digital-processes/ips-e.max-zircad)"
+     },
+     {
+      "ul": [
+       "**ZirCAD Prime Esthetic:** the more translucent version. For crowns, including front teeth, and bridges of up to three units.",
+       "**ZirCAD Prime:** strong, with a natural colour gradient. From single crowns to longer bridges.",
+       "**ZirCAD MT:** medium translucency. For crowns and three-unit bridges.",
+       "**ZirCAD LT:** low translucency and high strength. For frameworks, crowns and bridges."
+      ]
      }
     ]
    },
