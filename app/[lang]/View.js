@@ -43,12 +43,12 @@ function WordReveal({ text, className, delay = 0.3 }) {
         <motion.span
           key={i}
           variants={wordVariant}
-          className="inline-block"
+          className="inline-block me-[0.25em] last:me-0"
         >
           {word}
         </motion.span>,
-        // Words are separated by a real space, so that search engines and screen readers get separate words.
-        " ",
+        // A real space of no width: search engines and screen readers get separate words, the look stays the same.
+        <span key={`${i}-space`} className="text-[0px]"> </span>,
       ])}
     </motion.h1>
   );
