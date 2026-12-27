@@ -3,12 +3,12 @@ const phone = { display: "+90 549 872 80 24", tel: "tel:+905498728024", whatsapp
 
 const ui = {
   phone,
-  blog: "Ratgeber",
+  blog: "Blog", readNext: "Weiterlesen",
   nav: { home: "Start", services: "Behandlung", implants: "Implantate", tourism: "Ihre Reise", results: "Ergebnisse", about: "Über uns", doctors: "Klinik", contact: "Kontakt", upload: "Fotos senden", book: "Kostenlos beraten" },
   navSubmenu: {
     services: { general: "Kontrolle & Zahnreinigung", cosmetic: "Ästhetische Zahnmedizin", orthodontics: "Zahnspange & Aligner", endodontics: "Wurzelbehandlung", periodontics: "Parodontitis & Zahnfleisch", oral_surgery: "Weisheitszähne & Oralchirurgie", pediatric: "Kinder", emergency: "Zahnnotfall", veneers: "Veneers & Hollywood Smile", crowns: "Kronen & Brücken" },
     implants: { single: "Zahnimplantate", allOn4: "All-on-4 / All-on-6", zygoma: "Zygoma-Implantate", types: "Marken & Material", aftercare: "Eignung & Pflege" },
-    tourism: { packages: "Behandlungspakete", travel: "Anreise & Hotel", journey: "Ablauf der Reise", pricing: "Kosten & Leistungen", guarantee: "Garantie & Ihre Rechte" },
+    tourism: { packages: "Behandlungspakete", travel: "Anreise & Hotel", journey: "Ablauf der Reise", pricing: "Kosten & Leistungen", guarantee: "Garantie", rights: "Patientenrechte" },
   },
   bar: { call: "Anruf", book: "Beratung", upload: "Fotos", results: "Ergebnisse" },
   backHome: "Zur Startseite", backImplants: "Zu den Zahnimplantaten", backTourism: "Zur Zahnreise",

@@ -1758,7 +1758,7 @@
    "title": "Garantie Zahnimplantate Türkei & Rechte | Gmedix",
    "desc": "Garantie auf Zahnimplantate, Kronen und Veneers in der Türkei: Dauer, Bedingungen, Nachsorge und was Sie bei Problemen zu Hause tun können.",
    "kw": "garantie zahnimplantate",
-   "kw2": "nachsorge zahnimplantate türkei, patientenrechte türkei"
+   "kw2": "nachsorge zahnimplantate türkei"
   },
   "h1": "Garantie auf Zahnimplantate und Zahnersatz: Ihre Rechte nach der Türkei",
   "lead": [
@@ -1865,12 +1865,15 @@
     "blocks": [
      {
       "ul": [
-       "**Provisorische Zähne.** Sie sind nur für die Einheilzeit gedacht und in dieser Zeit abgedeckt, höchstens 6 Monate und nach den Nutzungsbedingungen. Möchten Sie zum erneuten Einsetzen kommen, zahlen Sie Flug, ein bis zwei Hotelnächte und Transfers.",
-       "**Rückkehr zur Korrektur.** Reise und Unterkunft zahlen Sie als genutzte Leistungen. Für die Korrektur selbst gilt Ihr Garantiedokument.",
+       "**Behandlung und Reise sind zwei getrennte Zusagen.** Jede hat ihren eigenen Umfang, keine löst die andere aus.",
+       "**Schlägt die Behandlung fehl oder liegt ein medizinischer Fehler vor,** wird sie im Rahmen Ihrer Garantie korrigiert, und die Korrektur zahlen Sie nicht. Flug, Hotel und Transfers für die erneute Anreise zahlen Sie selbst.",
        "**Hotel nicht bereit, Fahrer nicht da?** Haben wir es organisiert, sorgen wir sofort für Ersatz oder entschädigen Sie.",
-       "**Flug durch unseren Fehler verpasst.** Liegt es an unserer Organisation, übernehmen wir das Ticket und, falls nötig, den Aufenthalt.",
-       "**Medizinischer Fehler.** Die behandelnde Klinik korrigiert ihn im Rahmen Ihrer Garantie. Wir begleiten das bis zum Abschluss."
+       "**Ticket durch unseren Fehler verfallen.** Liegt es an unserer Organisation, übernehmen wir das Ticket und, falls nötig, den Aufenthalt.",
+       "**Provisorische Zähne.** Sie sind nur für die Einheilzeit gedacht und in dieser Zeit abgedeckt, höchstens 6 Monate und nach den Nutzungsbedingungen. Möchten Sie zum erneuten Einsetzen kommen, zahlen Sie Flug, ein bis zwei Hotelnächte und Transfers."
       ]
+     },
+     {
+      "p": "[Alle Patientenrechte und Zusagen](/patient-rights)"
      }
     ]
    },
@@ -1919,7 +1922,507 @@
     ]
    }
   ],
-  "name": "Garantie und Patientenrechte"
+  "name": "Garantie"
+ },
+ "/patient-rights": {
+  "meta": {
+   "path": "/de/patient-rights",
+   "title": "Patientenrechte und Garantie auf Zahnersatz | Gmedix",
+   "desc": "Patientenrechte bei der Zahnbehandlung in der Türkei: Garantie auf Zahnersatz, wer Flug und Hotel zahlt, Fristen bei Reklamation und Beschwerde.",
+   "kw": "patientenrechte",
+   "kw2": "zahnersatz garantie, gewährleistung zahnersatz, gewährleistung zahnarzt, zahnbehandlung im ausland"
+  },
+  "h1": "Patientenrechte bei der Zahnbehandlung im Ausland: was Ihnen zusteht und wofür wir einstehen",
+  "name": "Patientenrechte und unsere Zusagen",
+  "lead": [
+   {
+    "p": "Wer sich im Ausland behandeln lässt, möchte vorher wissen, woran er ist. Deshalb steht hier schriftlich, welche Rechte Sie haben, was wir Ihnen zusagen und was geschieht, wenn etwas nicht wie geplant läuft."
+   }
+  ],
+  "sections": [
+   {
+    "h": "Das Wichtigste auf einen Blick",
+    "blocks": [
+     {
+      "table": [
+       [
+        "Ihre Frage",
+        "Unsere Zusage"
+       ],
+       [
+        "Zahle ich, bevor ich beim Zahnarzt war?",
+        "Nein. Die Untersuchung ist kostenlos. Die Behandlung zahlen Sie erst danach und nur, wenn Sie zustimmen."
+       ],
+       [
+        "Wird es vor Ort plötzlich teurer?",
+        "Kein Posten kommt hinzu, bevor er erklärt ist und Sie zugestimmt haben. Bestätigt die Untersuchung den Plan, bleibt sein Preis gleich."
+       ],
+       [
+        "Und wenn ich die Sprache nicht verstehe?",
+        "Ein Dolmetscher begleitet Untersuchung, Aufklärung, Einwilligung und Behandlung, ohne Aufpreis."
+       ],
+       [
+        "Kann ich es mir anders überlegen?",
+        "Vor Beginn können Sie ablehnen oder verschieben. Nicht erbrachte Arbeit zahlen Sie nicht."
+       ],
+       [
+        "Was, wenn zu Hause ein Problem auftritt?",
+        "Das Team antwortet Tag und Nacht. Eine schriftliche Entscheidung mit Begründung folgt innerhalb einer festen Frist."
+       ],
+       [
+        "Bekomme ich die Garantie schriftlich?",
+        "Ja, zusammen mit Ihrem Behandlungsplan."
+       ]
+      ]
+     },
+     {
+      "btn": "Kostenlose Einschätzung anfordern"
+     }
+    ]
+   },
+   {
+    "h": "Behandlung und Reise: zwei Zusagen, klar getrennt",
+    "blocks": [
+     {
+      "p": "Ihr Aufenthalt hat eine medizinische und eine organisatorische Seite. Für beide stehen wir ein, jeweils mit eigenem Umfang. So wissen Sie schon bei der Planung, womit Sie rechnen können."
+     },
+     {
+      "table": [
+       [
+        "",
+        "Zahnbehandlung",
+        "Reise und Unterkunft"
+       ],
+       [
+        "Was gehört dazu?",
+        "Diagnose, Behandlung und Material",
+        "Hotel und Transfers, die wir organisiert haben, und die Abstimmung Ihrer Reisetermine"
+       ],
+       [
+        "Wann stehen wir dafür ein?",
+        "Die Behandlung schlägt fehl oder ist mangelhaft, und die Ursache liegt in Diagnose, Ausführung oder Material",
+        "Uns ist bei Hotel oder Transfer ein Fehler unterlaufen, oder Ihr Ticket ist durch einen Organisationsfehler von uns verfallen"
+       ],
+       [
+        "Was leisten wir?",
+        "Die Behandlung wird im Rahmen Ihrer Garantie korrigiert oder wiederholt. Die Korrektur zahlen Sie nicht",
+        "Wir sorgen sofort für Ersatz oder entschädigen Sie und übernehmen das Ticket sowie, falls nötig, den Aufenthalt"
+       ],
+       [
+        "Was gehört nicht dazu?",
+        "Flug, Hotel und Transfers, auch bei einer erneuten Anreise zur Korrektur",
+        "Die Kosten der Behandlung oder ihrer Korrektur"
+       ]
+      ]
+     },
+     {
+      "p": "**Jede Zusage steht für sich, keine löst die andere aus.** Gelingt eine Behandlung nicht, begleiten wir Sie, bis sie im Rahmen Ihrer Garantie medizinisch korrigiert ist. Flug, Hotel und Transfers zahlen Sie dabei selbst. Machen wir bei Hotel, Transfer oder Reiseplanung einen Fehler, entschädigen wir Sie dafür, auch wenn Ihre Behandlung einwandfrei verlaufen ist."
+     },
+     {
+      "p": "Das sind unsere Zusagen, und wir halten sie ein. Ihre gesetzlichen Rechte bestehen daneben und werden dadurch nicht eingeschränkt."
+     }
+    ]
+   },
+   {
+    "h": "Ihre Rechte vor der Behandlung",
+    "blocks": [
+     {
+      "ul": [
+       "**Aufklärung.** Sie erfahren Befund, Behandlungsvorschlag, Alternativen, Risiken und Kosten in einer Sprache, die Sie verstehen.",
+       "**Name und Ort.** Behandelnder Zahnarzt und Behandlungsort werden Ihnen vor der Reise schriftlich genannt, Änderungen vor Beginn mitgeteilt.",
+       "**Material.** Implantatmarke, Material des Zahnersatzes und Herkunft stehen in Ihrem Plan.",
+       "**Bedenkzeit.** Sie können Ihren Hauszahnarzt fragen oder eine zweite Meinung einholen.",
+       "**Freie Arztwahl.** Sie wählen Ihren Zahnarzt, bitten um einen anderen oder entscheiden sich für einen anderen Behandlungsort."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Ihre Rechte während der Behandlung",
+    "blocks": [
+     {
+      "ul": [
+       "**Nichts ohne Einwilligung.** Kein Eingriff beginnt ohne Ihre schriftliche Zustimmung, erst recht nicht das Beschleifen oder Ziehen von Zähnen.",
+       "**Jederzeit Stopp.** Sie können jeden Schritt ablehnen oder Ihre Einwilligung vor der Ausführung widerrufen, nachdem die Folgen erklärt wurden.",
+       "**Hygiene und Privatsphäre.** Sterile Bedingungen und Respekt vor Ihrer Privatsphäre, Religion und Kultur.",
+       "**Gleichbehandlung** unabhängig von Nationalität, Sprache, Religion oder Geschlecht."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Ihre Rechte nach der Behandlung",
+    "blocks": [
+     {
+      "ul": [
+       "**Ihre Unterlagen gehören Ihnen.** Befunde, Röntgenbilder, Plan, Rechnung, Implantatpass, Garantie und Pflegehinweise.",
+       "**Nachsorge endet nicht am Flughafen.** Unser Team bleibt auch zu Hause für Sie erreichbar.",
+       "**Beschwerde ohne Hürden.** Bei uns oder direkt bei den Behörden, ganz wie Sie möchten."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Zehn Zusagen, an denen Sie uns messen können",
+    "blocks": [
+     {
+      "ol": [
+       "**Klarheit vor der Reise.** Ein vorläufiger schriftlicher Plan mit Behandlung, Material, Dauer und voraussichtlichen Kosten.",
+       "**Erst untersuchen, dann zahlen.** Und nur, wenn Sie dem endgültigen Plan zugestimmt haben.",
+       "**Behandlung mit Zulassung.** Ausschließlich in Einrichtungen mit Lizenz des türkischen Gesundheitsministeriums und bei Zahnärzten mit Pflichtversicherung gegen Behandlungsfehler.",
+       "**Ihre Sprache.** Dolmetscher und Koordinator bei jedem Schritt, ohne Aufpreis.",
+       "**Echte Einwilligung.** Sie unterschreiben nichts, was Sie nicht verstehen, und nicht, bevor alle Fragen beantwortet sind.",
+       "**Ein ehrlicher Preis.** Kein Lockangebot, das vor Ort teurer wird.",
+       "**Vollständige Unterlagen.** Zum Abschluss oder wann immer Sie danach fragen.",
+       "**Vertraulichkeit.** Daten und Fotos verwenden wir nur so, wie Sie es erlaubt haben.",
+       "**Schriftliche Garantie.** Mit klaren Fristen und Bedingungen, die Sie vor der Zustimmung lesen.",
+       "**Antwort in der Frist.** Für jede Beschwerde gilt ein Termin, und der Weg zu den Behörden bleibt immer offen."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Wenn die Untersuchung den Plan ändert",
+    "blocks": [
+     {
+      "p": "Die Online-Einschätzung ist vorläufig, denn sie beruht auf Ihren Fotos und Röntgenbildern. Die Untersuchung kann zeigen, was ein Bild nicht zeigt, etwa die Knochendichte oder Karies unter einer alten Füllung. Neu zu bewerten gehört zur zahnärztlichen Sorgfalt und schützt Sie."
+     },
+     {
+      "ol": [
+       "**Alles ruht,** bis Sie dem neuen Plan schriftlich zustimmen.",
+       "**Sie sehen den Grund selbst** auf Röntgenbild oder Foto, erklärt in Ihrer Sprache.",
+       "**Sie erhalten eine Aufstellung.** Die bisherigen Posten behalten ihren Preis, nur neue kommen hinzu.",
+       "**Sie nehmen sich Zeit** zum Überlegen oder Nachfragen, ohne Druck.",
+       "**Sie können ablehnen,** ganz oder teilweise, und zahlen nicht für Arbeit, die nicht gemacht wurde."
+      ]
+     },
+     {
+      "p": "Reisen Sie ohne Behandlung ab, tragen Sie die Kosten für Reise, Unterkunft und genutzte Leistungen. Eine Ausnahme gibt es: Der Plan hat sich durch einen Fehler geändert, den wir vor Ihrer Reise gemacht haben, zum Beispiel weil ein deutliches Röntgenbild von Ihnen nachlässig ausgewertet wurde. Dann tragen Sie diese Kosten nicht."
+     }
+    ]
+   },
+   {
+    "h": "Garantie auf Zahnersatz und Implantate",
+    "blocks": [
+     {
+      "p": "Der Grundsatz ist einfach: Liegt die Ursache nachweislich in Diagnose, Ausführung oder Material, zahlen Sie die Korrektur nicht."
+     },
+     {
+      "table": [
+       [
+        "Behandlung",
+        "Dauer",
+        "Was ist abgedeckt?"
+       ],
+       [
+        "Zahnimplantate (Implantatkörper)",
+        "lebenslang",
+        "Das Implantat wächst nicht ein oder bricht, weil Material oder Ausführung fehlerhaft waren"
+       ],
+       [
+        "Kronen und Brücken aus Zirkon und E-max",
+        "10 Jahre",
+        "Bruch sowie Fehler bei Herstellung oder Einsetzen"
+       ],
+       [
+        "Veneers",
+        "5 Jahre",
+        "Ablösen oder Risse, sofern nicht durch falschen Gebrauch entstanden"
+       ],
+       [
+        "Füllungen und Wurzelbehandlung",
+        "2 Jahre",
+        "Defekte Füllung oder erneute Behandlung wegen der Ausführung"
+       ],
+       [
+        "Herausnehmbare Prothesen",
+        "2 Jahre",
+        "Fehler bei Herstellung und Anpassung"
+       ],
+       [
+        "Provisorische Zähne",
+        "Einheilzeit, höchstens 6 Monate",
+        "Normaler Gebrauch während der Einheilzeit"
+       ]
+      ]
+     },
+     {
+      "p": "„Lebenslang“ heißt: Die Implantatgarantie hat kein Enddatum, solange ihre Bedingungen erfüllt sind. Es heißt nicht, dass jedes Problem automatisch abgedeckt oder ein medizinisches Ergebnis zugesagt ist. Das kann niemand ehrlich versprechen. [Garantie im Detail](/guarantee)"
+     }
+    ]
+   },
+   {
+    "h": "So bleibt Ihre Garantie bestehen",
+    "blocks": [
+     {
+      "ul": [
+       "Reinigen Sie Ihre Zähne täglich und halten Sie sich an die Pflegehinweise.",
+       "Nehmen Sie die Kontroll- und Röntgentermine wahr, die Ihr Zahnarzt festlegt.",
+       "Tragen Sie die Aufbissschiene, wenn sie verordnet wurde.",
+       "Rauchen Sie während der Einheilung nicht.",
+       "Sprechen Sie mit uns, bevor ein anderer Zahnarzt die Arbeit verändert. In dringenden Fällen lassen Sie sich zuerst behandeln und informieren uns danach.",
+       "Nennen Sie alle Erkrankungen und Medikamente, auch spätere Änderungen."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Was die Garantie nicht abdeckt",
+    "blocks": [
+     {
+      "p": "Das lesen Sie besser jetzt als später."
+     },
+     {
+      "table": [
+       [
+        "Ursache",
+        "Beispiele"
+       ],
+       [
+        "Natürliche Veränderungen",
+        "Rückgang von Knochen oder Zahnfleisch durch Alter, Krankheit oder Medikamente"
+       ],
+       [
+        "Vernachlässigte Pflege",
+        "Zahnfleischentzündung oder Karies nach ausgelassener Reinigung und Kontrolle"
+       ],
+       [
+        "Der eigene Zahn unter der Krone",
+        "Spätere Wurzelfraktur, Zahnfleischerkrankung oder Nerventzündung, sofern nicht die Krone die Ursache ist"
+       ],
+       [
+        "Falscher Gebrauch und Unfälle",
+        "Eis kauen, Verpackungen mit den Zähnen öffnen, Stürze, Sportverletzungen"
+       ],
+       [
+        "Knirschen ohne Schiene",
+        "Risse und Brüche, wenn die verordnete Schiene nicht getragen wurde"
+       ],
+       [
+        "Starkes Rauchen entgegen dem Rat",
+        "Implantat wächst nicht ein oder entzündet sich"
+       ],
+       [
+        "Änderungen durch einen anderen Zahnarzt",
+        "Ohne schriftliche Abstimmung mit uns"
+       ],
+       [
+        "Verschwiegene Gesundheitsangaben",
+        "Eine Erkrankung oder ein Medikament, nach dem wir gefragt hatten"
+       ],
+       [
+        "Normale Alterung des Materials",
+        "Leichte Abnutzung oder Farbunterschiede zu den eigenen Zähnen nach Jahren"
+       ],
+       [
+        "Reise und Unterkunft",
+        "Flug, Hotel und Transfers, wenn Sie zur Korrektur erneut anreisen"
+       ]
+      ]
+     },
+     {
+      "p": "Eine medizinische Ursache aus dieser Liste führt nicht automatisch zur Ablehnung. Jeder Fall wird einzeln geprüft. Hat ein Behandlungsfehler mitgewirkt, übernehmen wir unseren Anteil an der Korrektur vollständig."
+     }
+    ]
+   },
+   {
+    "h": "Zahnersatz reklamieren: so gehen Sie vor",
+    "blocks": [
+     {
+      "ol": [
+       "**Schreiben Sie uns,** was Sie spüren, mit Fotos und, falls vorhanden, dem Befund Ihres Zahnarztes.",
+       "**Innerhalb von 48 Stunden** wird Ihr Fall angelegt und dem behandelnden Zahnarzt zur Beurteilung aus der Ferne übergeben.",
+       "**Innerhalb von 7 Tagen nach vollständigen Unterlagen** erhalten Sie eine schriftliche Entscheidung mit Ursache und Korrekturplan.",
+       "**Nicht überzeugt?** Sie können eine zweite Meinung einholen. Anerkannte Gutachten aus Ihrem Land berücksichtigen wir bei der Beurteilung."
+      ]
+     },
+     {
+      "btn": "Zur Garantie nachfragen"
+     }
+    ]
+   },
+   {
+    "h": "Beschwerde einreichen: Fristen und Kontakt",
+    "blocks": [
+     {
+      "p": "Am schnellsten finden wir eine Lösung, wenn Sie sich zuerst an uns wenden. Die Behörden können Sie trotzdem jederzeit einschalten."
+     },
+     {
+      "table": [
+       [
+        "Schritt",
+        "Frist"
+       ],
+       [
+        "Eingangsbestätigung",
+        "innerhalb von 24 Stunden"
+       ],
+       [
+        "Lösungsvorschlag des Qualitätsmanagements",
+        "innerhalb von 7 Tagen nach vollständigen Unterlagen"
+       ],
+       [
+        "Endgültige schriftliche Entscheidung mit Begründung",
+        "innerhalb von 14 Tagen nach vollständigen Unterlagen"
+       ]
+      ]
+     },
+     {
+      "p": "**E-Mail:** patientcare@gmedix.online"
+     },
+     {
+      "p": "**Beschwerdetelefon:** +90 549 872 80 12"
+     },
+     {
+      "p": "**Im Notfall:** Blutung, die nicht aufhört, Atem- oder Schluckbeschwerden, Schwellung mit Fieber. Rufen Sie 112 oder fahren Sie sofort in die nächste Notaufnahme. Danach informieren Sie uns."
+     }
+    ]
+   },
+   {
+    "h": "Welche Stellen schützen Patienten in der Türkei?",
+    "blocks": [
+     {
+      "table": [
+       [
+        "Stelle",
+        "Wofür?"
+       ],
+       [
+        "Patientenrechtsstelle am Behandlungsort",
+        "Erste offizielle Anlaufstelle für Beschwerden"
+       ],
+       [
+        "Gesundheitsdirektion Istanbul (İl Sağlık Müdürlüğü)",
+        "Beschwerden über eine Einrichtung oder Behandlung"
+       ],
+       [
+        "Leitung 184 des Gesundheitsministeriums (SABİM)",
+        "Aus der Türkei"
+       ],
+       [
+        "Leitung für internationale Patienten +90 850 288 38 38",
+        "Rund um die Uhr, auch auf Deutsch"
+       ],
+       [
+        "Verbraucherschiedsstelle",
+        "Geldforderungen bis zu einer jährlich angepassten Grenze"
+       ]
+      ]
+     },
+     {
+      "p": "Mit der Heimreise verlieren Sie keine Rechte. Eine Beschwerde können Sie aus der Ferne weiterführen oder einen Anwalt in der Türkei beauftragen."
+     }
+    ]
+   },
+   {
+    "h": "Auf welche Gesetze stützen sich Ihre Rechte?",
+    "blocks": [
+     {
+      "ul": [
+       "**Verordnung über Patientenrechte (1998, mit Änderungen):** Aufklärung, Einwilligung, Privatsphäre, Ablehnung der Behandlung und Beschwerde. Sie gilt auch für ausländische Patienten.",
+       "**Verordnung über internationalen Gesundheitstourismus (26. April 2025):** Ohne Zulassung darf niemand in diesem Bereich arbeiten. Vorgeschrieben sind ein Dienst rund um die Uhr in mindestens zwei Fremdsprachen und ein Beschwerdeverfahren.",
+       "**Verbraucherschutzgesetz Nr. 6502:** Ist eine Leistung nachweislich mangelhaft, wählen Sie zwischen erneuter Ausführung, kostenloser Nachbesserung, Preisminderung oder Rücktritt mit Erstattung.",
+       "**Obligationengesetz Nr. 6098:** Grundlage für Schadenersatz.",
+       "**Gesetz Nr. 1219:** Pflichtversicherung gegen Behandlungsfehler für jeden Zahnarzt.",
+       "**Datenschutzgesetz Nr. 6698 (KVKK):** strenge Regeln für Ihre Gesundheitsdaten."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Ihre Daten und Fotos",
+    "blocks": [
+     {
+      "ul": [
+       "Ihre Daten liegen in einer elektronischen Akte, damit wir Sie betreuen und Ihre Garantie prüfen können, bis Sie die Löschung verlangen.",
+       "Vorher-Nachher-Fotos erscheinen nur mit Ihrer gesonderten, ausdrücklichen Einwilligung.",
+       "Widerrufen Sie diese, entfernen wir die Fotos innerhalb eines Werktags.",
+       "Sie können erfahren, wer Ihre Daten gesehen hat, und sie berichtigen oder löschen lassen."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Fragen zu Flug, Hotel und Transfer",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Welche Fahrten und welche Unterkunft sind enthalten?",
+        "a": "Fahrten innerhalb Istanbuls während der Behandlung sind enthalten, für Sie und Ihre Begleitung. Im VIP-Paket kommen Abholung und Rückfahrt zum Flughafen sowie der Aufenthalt im Hotel Ihrer Wahl hinzu. Den Flug buchen und zahlen Sie immer selbst."
+       },
+       {
+        "q": "Die Behandlung ist fehlgeschlagen. Übernehmen Sie Flug und Hotel?",
+        "a": "Nein. Wir sorgen dafür, dass die Behandlung selbst im Rahmen Ihrer Garantie korrigiert wird, und die Korrektur zahlen Sie nicht. Flug, Hotel und Transfers für die erneute Anreise zahlen Sie, denn Reiseleistungen sind von der Behandlung getrennt."
+       },
+       {
+        "q": "Was, wenn Hotel oder Fahrer nicht wie vereinbart bereitstehen?",
+        "a": "Rufen Sie sofort Ihren Koordinator an. Haben wir die Leistung organisiert, sorgen wir umgehend für Ersatz oder entschädigen Sie. Diese Zusage gilt für sich und hat keinen Einfluss auf Behandlung oder Garantie."
+       },
+       {
+        "q": "Wer zahlt, wenn ich meinen Flug verpasse?",
+        "a": "Liegt es an einem Organisationsfehler von uns, übernehmen wir das Ticket und, falls nötig, den Aufenthalt. Liegt es an der Fluggesellschaft oder an Umständen außerhalb unseres Einflusses, gelten deren Bedingungen. Bei neuen Terminen helfen wir Ihnen."
+       },
+       {
+        "q": "Wer zahlt zusätzliche Nächte, wenn die Heilung länger dauert?",
+        "a": "Sie. Eine Hotelnacht ist eine Reiseleistung, auch wenn der Grund medizinisch ist. Die Kosten nennen wir Ihnen, bevor etwas gebucht wird."
+       },
+       {
+        "q": "Was zahle ich, wenn provisorische Zähne neu eingesetzt werden sollen?",
+        "a": "Flug, ein bis zwei Hotelnächte und Transfers. Die provisorischen Zähne selbst sind während der Einheilzeit abgedeckt, höchstens sechs Monate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Fragen zu Garantie und Gewährleistung",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Was ist der Unterschied zwischen Garantie und Gewährleistung?",
+        "a": "Gewährleistung ist Ihr gesetzliches Recht, wenn eine Leistung mangelhaft ist. Eine Garantie ist eine zusätzliche, freiwillige Zusage mit eigenen Bedingungen. Die Regeln aus Deutschland lassen sich nicht ohne Weiteres auf eine Behandlung im Ausland übertragen. Umso wichtiger ist, was schriftlich vereinbart ist."
+       },
+       {
+        "q": "Gibt es die lebenslange Garantie auf Implantate wirklich?",
+        "a": "Ja, sie steht in Ihrem Dokument. Sie gilt für das Implantat selbst, wenn die Ursache in Material oder Ausführung liegt und Sie Pflege und Kontrollen einhalten."
+       },
+       {
+        "q": "Muss ich vor der Reise eine Anzahlung leisten?",
+        "a": "Die Behandlung zahlen Sie nicht vor der Untersuchung. Was eine gewählte Reiseleistung kostet, wissen Sie im Voraus."
+       },
+       {
+        "q": "Mein Zahnarzt zu Hause bemängelt die Arbeit. Was nun?",
+        "a": "Schicken Sie uns seinen Befund. Er fließt in die Beurteilung ein, und Sie erhalten eine schriftliche Antwort mit Begründung."
+       },
+       {
+        "q": "Verliere ich die Garantie, wenn mich ein anderer Zahnarzt behandelt?",
+        "a": "Eine dringende Behandlung braucht keine Erlaubnis. Änderungen an der Arbeit selbst stimmen Sie bitte vorher schriftlich mit uns ab, damit sich die Verantwortung noch klären lässt."
+       },
+       {
+        "q": "Woran erkenne ich, dass Gmedix zugelassen ist?",
+        "a": "An der Zulassungsnummer AK-1736. Sie lässt sich auf der [offiziellen Prüfseite](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242) nachsehen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Mit klaren Verhältnissen starten",
+    "blocks": [
+     {
+      "p": "Schicken Sie uns Fotos oder ein Röntgenbild. Sie erhalten kostenlos und unverbindlich einen ersten Plan, den Sie in Ruhe lesen, hinterfragen und abwägen können."
+     },
+     {
+      "btn": "Kostenlose Einschätzung erhalten"
+     },
+     {
+      "p": "*Quellen:* [Verordnung über Gesundheitstourismus, 2025](https://www.lexpera.com.tr/mevzuat/yonetmelikler/uluslararasi-saglik-turizmi-ve-turistin-sagligi-hakkinda-yonetmelik-4) · [Leitung für internationale Patienten](https://shgmturizmdb.saglik.gov.tr/EN,69450/0-850-288-38-38-international-patient-assistance-unit-interpreting-and-call-center-continues-service.html)"
+     }
+    ]
+   }
+  ]
  },
  "/medical-tourism/patient-journey": {
   "meta": {
@@ -2737,7 +3240,7 @@
        },
        {
         "q": "Wer zahlt die Reise, wenn etwas korrigiert werden muss?",
-        "a": "Flug und Hotel zahlen Sie. Für die Korrektur selbst gilt Ihr Garantiedokument. Liegt die Ursache in unserer Organisation, tragen wir den Schaden. [Garantie und Reise](/guarantee)"
+        "a": "Flug, Hotel und Transfers zahlen Sie, auch wenn die Behandlung selbst im Rahmen der Garantie kostenlos korrigiert wird. Fehler von uns bei Hotel, Transfer oder Ticket sind davon getrennt, dafür entschädigen wir Sie. [Behandlung und Reise: wer zahlt was](/patient-rights)"
        },
        {
         "q": "Kann auch mein Kind behandelt werden?",
@@ -2951,8 +3454,8 @@
      "**Freie Wahl und Stornierung.** Vor Beginn können Sie eine zweite Meinung einholen oder eine andere Klinik wählen, ohne Stornogebühr von Gmedix. Bereits genutzte, vereinbarte Leistungen wie Hotel und Transfer sind zu zahlen. Ist ein Teil der Behandlung erfolgt, werden Leistungen, Kosten und Folgen einer Änderung vor der Fortsetzung erklärt.",
      "**Ihre Gesundheitsangaben.** Sie informieren uns und den Zahnarzt genau über Erkrankungen und Medikamente und befolgen die Nachsorgehinweise.",
      "**Garantie.** Nach dem schriftlichen Dokument, das Sie erhalten. Niemand kann ein bestimmtes medizinisches Ergebnis garantieren.",
-     "**Wenn der Fehler bei uns liegt.** Schäden durch einen Organisationsfehler von Gmedix tragen wir. Dazu gehören das Flugticket und, falls nötig, der Aufenthalt. Einen medizinischen Fehler korrigiert die behandelnde Klinik im Rahmen Ihrer Garantie. Wir begleiten das bis zum Abschluss.",
-     "**Beschwerden.** Wie auf der Seite Garantie und Patientenrechte beschrieben.",
+     "**Wenn der Fehler bei uns liegt.** Behandlung und Reise sind zwei getrennte Zusagen. Eine fehlgeschlagene Behandlung oder ein medizinischer Fehler wird im Rahmen Ihrer Garantie korrigiert, ohne dass Sie die Korrektur zahlen. Flug, Hotel und Transfers gehören nicht zu dieser Deckung. Unterläuft uns bei Hotel, Transfer oder Ticket ein Organisationsfehler, entschädigen wir Sie für diesen Fehler, einschließlich Ticket und, falls nötig, Aufenthalt. Ihre gesetzlichen Rechte bleiben unberührt. [Einzelheiten](/patient-rights)",
+     "**Beschwerden.** Wie auf der [Seite Patientenrechte](/patient-rights) beschrieben.",
      "**Aufsicht.** Unsere Tätigkeit unterliegt der Aufsicht des türkischen Gesundheitsministeriums, des Handelsministeriums (Verbraucherschutz) und des Ministeriums für Kultur und Tourismus."
     ]
    }

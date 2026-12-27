@@ -3,12 +3,12 @@ const phone = { display: "+90 549 872 80 22", tel: "tel:+905498728022", whatsapp
 
 const ui = {
   phone,
-  blog: "Blog",
+  blog: "Blog", readNext: "Read next",
   nav: { home: "Home", services: "Services", implants: "Implants", tourism: "Your trip", results: "Results", about: "About", doctors: "Clinic", contact: "Contact", upload: "Upload photos", book: "Free assessment" },
   navSubmenu: {
     services: { general: "Check-up & cleaning", cosmetic: "Cosmetic dentistry", orthodontics: "Braces & aligners", endodontics: "Root canal", periodontics: "Gum treatment", oral_surgery: "Wisdom teeth & surgery", pediatric: "Children", emergency: "Urgent problems", veneers: "Veneers & Hollywood smile", crowns: "Crowns & bridges" },
     implants: { single: "Dental implants", allOn4: "All-on-4 / All-on-6", zygoma: "Zygomatic implants", types: "Brands & materials", aftercare: "Aftercare & eligibility" },
-    tourism: { packages: "Treatment packages", travel: "Travel & stay", journey: "Patient journey", pricing: "Prices & what is included", guarantee: "Guarantee & your rights" },
+    tourism: { packages: "Treatment packages", travel: "Travel & stay", journey: "Patient journey", pricing: "Prices & what is included", guarantee: "Guarantee", rights: "Patient rights" },
   },
   bar: { call: "Call", book: "Book", upload: "Upload", results: "Results" },
   backHome: "Back to home", backImplants: "Back to implants", backTourism: "Back to your trip",

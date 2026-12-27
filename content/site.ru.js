@@ -3,12 +3,12 @@ const phone = { display: "+90 549 872 80 12", tel: "tel:+905498728012", whatsapp
 
 const ui = {
   phone,
-  blog: "Блог",
+  blog: "Блог", readNext: "Читайте также",
   nav: { home: "Главная", services: "Услуги", implants: "Импланты", tourism: "Поездка", results: "Работы", about: "О нас", doctors: "Клиника", contact: "Контакты", upload: "Отправить фото", book: "Бесплатная оценка" },
   navSubmenu: {
     services: { general: "Осмотр и чистка зубов", cosmetic: "Эстетическая стоматология", orthodontics: "Элайнеры и брекеты", endodontics: "Лечение каналов", periodontics: "Лечение дёсен", oral_surgery: "Зубы мудрости и хирургия", pediatric: "Детям", emergency: "Срочная помощь", veneers: "Виниры и голливудская улыбка", crowns: "Коронки и мосты" },
     implants: { single: "Имплантация зубов", allOn4: "All-on-4 / All-on-6", zygoma: "Скуловые импланты", types: "Виды и бренды", aftercare: "Показания и уход" },
-    tourism: { packages: "Пакеты лечения", travel: "Дорога и проживание", journey: "Как проходит поездка", pricing: "Стоимость и что в неё входит", guarantee: "Гарантия и ваши права" },
+    tourism: { packages: "Пакеты лечения", travel: "Дорога и проживание", journey: "Как проходит поездка", pricing: "Стоимость и что в неё входит", guarantee: "Гарантия", rights: "Права пациента" },
   },
   bar: { call: "Звонок", book: "Запись", upload: "Фото", results: "Работы" },
   backHome: "На главную", backImplants: "К имплантации зубов", backTourism: "К поездке на лечение",

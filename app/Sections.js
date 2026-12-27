@@ -113,7 +113,7 @@ export function Table({ rows, card = "bg-white" }) {
         <thead>
           <tr className="border-b border-[#C9A96E]/30">
             {head.map((cell, i) => (
-              <th key={i} scope="col" className="px-4 md:px-7 py-4 text-start text-[#A98442] text-xs font-black uppercase tracking-wider">{cell}</th>
+              <th key={i} scope="col" className="px-3 md:px-7 py-4 text-start text-[#A98442] max-md:hyphens-auto text-xs font-black uppercase tracking-wider">{cell}</th>
             ))}
           </tr>
         </thead>
@@ -121,7 +121,7 @@ export function Table({ rows, card = "bg-white" }) {
           {body.map((row, r) => (
             <tr key={r} className="border-b border-gray-200/70 last:border-0">
               {row.map((cell, i) => (
-                <td key={i} className={`px-4 md:px-7 py-4 align-top leading-relaxed ${i === 0 ? "text-[#0D1B2A] font-bold" : "text-gray-600"}`}><Rich text={cell} /></td>
+                <td key={i} className={`px-3 md:px-7 py-4 align-top leading-relaxed max-md:hyphens-auto ${i === 0 ? "text-[#0D1B2A] font-bold" : "text-gray-600"}`}><Rich text={cell} /></td>
               ))}
             </tr>
           ))}

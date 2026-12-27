@@ -3,12 +3,12 @@ const phone = { display: "+90 549 872 80 22", tel: "tel:+905498728022", whatsapp
 
 const ui = {
   phone,
-  blog: "المدونة",
+  blog: "المقالات", readNext: "اقرأ أيضاً",
   nav: { home: "الرئيسية", services: "العلاجات", implants: "الزراعة", tourism: "رحلتك", results: "النتائج", about: "من نحن", doctors: "العيادة", contact: "تواصل", upload: "أرسل صورك", book: "تقييم مجاني" },
   navSubmenu: {
     services: { general: "الفحص وتنظيف الأسنان", cosmetic: "تجميل الأسنان", orthodontics: "التقويم الشفاف والمعدني", endodontics: "علاج عصب الأسنان", periodontics: "علاج اللثة", oral_surgery: "ضرس العقل وجراحة الفم", pediatric: "أسنان الأطفال", emergency: "الحالات العاجلة", veneers: "الفينير وهوليود سمايل", crowns: "التيجان والجسور" },
     implants: { single: "زراعة الأسنان", allOn4: "زراعة الفك الكامل", zygoma: "زراعة الزيجوما", types: "الأنواع والماركات", aftercare: "الشروط والعناية" },
-    tourism: { packages: "باقات العلاج", travel: "السفر والإقامة", journey: "خطوات الرحلة", pricing: "التكلفة وما تشمله", guarantee: "الضمان وحقوقك" },
+    tourism: { packages: "باقات العلاج", travel: "السفر والإقامة", journey: "خطوات الرحلة", pricing: "التكلفة وما تشمله", guarantee: "الضمان", rights: "حقوق المريض" },
   },
   bar: { call: "اتصال", book: "احجز", upload: "صورك", results: "النتائج" },
   backHome: "العودة إلى الرئيسية", backImplants: "العودة إلى زراعة الأسنان", backTourism: "العودة إلى رحلة العلاج",
@@ -77,7 +77,7 @@ const ui = {
 
 const pages = {
   "/blog": {
-    name: "المدونة", h1: "أسئلتك عن الأسنان: إجابات واضحة",
+    name: "المقالات", h1: "أسئلتك عن الأسنان: إجابات واضحة",
     meta: { title: "مدونة علاج الأسنان: إجابات واضحة | Gmedix", desc: "إجابات واضحة عن زراعة الأسنان والفينير والتيجان والسفر إلى إسطنبول للعلاج، مع مصادر يمكنك الرجوع إليها." },
     lead: "ما يسأل عنه المرضى قبل العلاج في إسطنبول وأثناءه وبعده، مع المصادر.",
   },

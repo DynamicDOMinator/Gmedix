@@ -45,6 +45,7 @@ export default function Footer() {
               <li><Link href="/results" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.nav.results}</Link></li>
               <li><Link href="/about" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.nav.about}</Link></li>
               <li><Link href="/guarantee" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.navSubmenu.tourism.guarantee}</Link></li>
+              <li><Link href="/patient-rights" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.navSubmenu.tourism.rights}</Link></li>
               <li><Link href="/faq" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.footer.faq}</Link></li>
               {articlePaths.length > 0 && <li><Link href="/blog" className="text-gray-500 hover:text-[#C9A96E] text-[10px] font-black uppercase tracking-[0.2em] transition-colors">{t.blog}</Link></li>}
             </ul>

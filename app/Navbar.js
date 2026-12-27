@@ -65,11 +65,13 @@ export default function Navbar() {
         { name: ns.tourism.journey, href: "/medical-tourism/patient-journey" },
         { name: ns.tourism.pricing, href: "/medical-tourism/pricing-financing-and-insurance" },
         { name: ns.tourism.guarantee, href: "/guarantee" },
+        { name: ns.tourism.rights, href: "/patient-rights" },
       ]
     },
     { name: t.nav.results, href: "/results" },
     { name: t.nav.about, href: "/about" },
     { name: t.nav.doctors, href: "/doctors" },
+    ...(articlePaths.length > 0 ? [{ name: t.blog, href: "/blog" }] : []),
     { name: t.nav.contact, href: "/contact" },
   ];
 
@@ -129,7 +131,7 @@ export default function Navbar() {
                 <div key={link.href} className="relative group">
                   <Link
                     href={link.href}
-                    className="flex items-center gap-1 px-2 xl:px-3 py-2 text-[11px] font-bold uppercase tracking-normal xl:tracking-wider text-gray-600 hover:text-[#0D1B2A] transition-colors whitespace-nowrap"
+                    className="flex items-center gap-1 px-2 xl:px-2.5 py-2 text-[11px] font-bold uppercase tracking-normal xl:tracking-wider text-gray-600 hover:text-[#0D1B2A] transition-colors whitespace-nowrap"
                   >
                     {link.name}
                     {link.submenu && (

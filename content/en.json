@@ -1769,7 +1769,7 @@
    "title": "Dental Implants Turkey: Guarantee & Rights | Gmedix",
    "desc": "What our dental guarantee covers, how long it lasts, and what to do if something goes wrong after treatment in Turkey. Clear terms before you agree.",
    "kw": "turkey teeth gone wrong",
-   "kw2": "turkey teeth fail, dental implant guarantee, patient rights turkey"
+   "kw2": "turkey teeth fail, dental implant guarantee"
   },
   "h1": "Your guarantee and your rights after dental treatment in Turkey",
   "lead": [
@@ -1876,12 +1876,15 @@
     "blocks": [
      {
       "ul": [
-       "**Temporary teeth.** They are made for the recovery period only and are covered for all of it, up to 6 months, under the conditions of use. If you choose to come back to have them refitted, you pay for your flight, one or two hotel nights and transfers.",
-       "**Coming back for a correction.** Travel and accommodation are yours to pay, as services you use. The correction itself follows your guarantee document.",
+       "**Your treatment is one commitment, your trip another.** Each has its own cover, and one does not trigger the other.",
+       "**If treatment fails or a medical error is found,** it is corrected under your guarantee and you don't pay for the correction. Flights, hotel and transfers for the return visit are yours to pay.",
        "**Hotel not ready or transport not there?** If we arranged it, we put it right or compensate you straight away.",
-       "**Flight lost because of our mistake.** If an organisational mistake of ours costs you your flight, we cover the ticket and, if needed, your stay.",
-       "**Medical error.** The treating clinic corrects it under your guarantee, and we follow it through with you."
+       "**Ticket lost because of our mistake.** If an organisational mistake of ours costs you your flight, we cover the ticket and, if needed, your stay.",
+       "**Temporary teeth.** They are made for the recovery period only and are covered for all of it, up to 6 months, under the conditions of use. If you choose to come back to have them refitted, you pay for your flight, one or two hotel nights and transfers."
       ]
+     },
+     {
+      "p": "[Patient rights and our commitments in full](/patient-rights)"
      }
     ]
    },
@@ -1930,7 +1933,507 @@
     ]
    }
   ],
-  "name": "Guarantee and patient rights"
+  "name": "Guarantee"
+ },
+ "/patient-rights": {
+  "meta": {
+   "path": "/patient-rights",
+   "title": "Dental Treatment Abroad: Your Patient Rights | Gmedix",
+   "desc": "Going to a dentist abroad? See your patient rights in Turkey, what the guarantee covers, who pays for flights and hotels, and how complaints are handled.",
+   "kw": "dental treatment abroad",
+   "kw2": "dentist abroad, is it safe to get teeth done in turkey, dental implant warranty, dental tourism"
+  },
+  "h1": "Dental treatment abroad: your rights and our commitments, in writing",
+  "name": "Patient rights and our commitments",
+  "lead": [
+   {
+    "p": "Seeing a dentist abroad means trusting people you haven't met yet. So don't take our word for it. Here is what you are entitled to, what we commit to, and what happens if something doesn't go to plan."
+   }
+  ],
+  "sections": [
+   {
+    "h": "The short version",
+    "blocks": [
+     {
+      "table": [
+       [
+        "You may be wondering",
+        "What we commit to"
+       ],
+       [
+        "Do I pay before I've seen the dentist?",
+        "No. The exam is free, and you pay for treatment only after it and with your agreement."
+       ],
+       [
+        "Could the price jump when I arrive?",
+        "Nothing is added until it has been explained and you have agreed. If the exam confirms the plan, its price stays the same."
+       ],
+       [
+        "What if I don't speak the language?",
+        "An interpreter is with you for the exam, the explanation, the consent form and the treatment, free of charge."
+       ],
+       [
+        "What if I change my mind?",
+        "You can say no or postpone before treatment starts. You don't pay for work that hasn't been done."
+       ],
+       [
+        "What if there's a problem once I'm home?",
+        "The team answers day and night, and you get a written decision with reasons by a set deadline."
+       ],
+       [
+        "Is the guarantee in writing?",
+        "Yes. You receive the guarantee document with your treatment plan."
+       ]
+      ]
+     },
+     {
+      "btn": "Get your free assessment"
+     }
+    ]
+   },
+   {
+    "h": "Your treatment and your trip: two separate commitments",
+    "blocks": [
+     {
+      "p": "Your visit has a medical side and a travel side. We stand behind both, and each has its own cover. Knowing where one ends and the other begins makes planning easier."
+     },
+     {
+      "table": [
+       [
+        "",
+        "Your dental treatment",
+        "Your travel and stay"
+       ],
+       [
+        "What it includes",
+        "Diagnosis, treatment and materials",
+        "The hotel and transfers we arranged, and the coordination of your travel dates"
+       ],
+       [
+        "When we cover it",
+        "The treatment fails or shows a fault because of the diagnosis, the work or the materials",
+        "We made a mistake with your hotel or transfers, or you lost your ticket through an organisational error of ours"
+       ],
+       [
+        "How we cover it",
+        "The treatment is corrected or redone under your guarantee, and you don't pay for the correction",
+        "We provide a replacement or compensate you straight away, and pay for the ticket and, if needed, your stay"
+       ],
+       [
+        "What it doesn't include",
+        "Flights, hotel and transfers, including those for a return visit",
+        "The cost of treatment or of correcting it"
+       ]
+      ]
+     },
+     {
+      "p": "**Each commitment stands on its own, and one does not trigger the other.** If treatment doesn't succeed, we stay with you until it has been put right medically under your guarantee, while flights, hotel and transfers are yours to pay. If we get your hotel, transfer or travel arrangements wrong, we compensate you for that mistake, even when your treatment has gone perfectly."
+     },
+     {
+      "p": "These are our commitments and we keep them. They come on top of the rights the law gives you and take nothing away from them."
+     }
+    ]
+   },
+   {
+    "h": "Your rights before treatment",
+    "blocks": [
+     {
+      "ul": [
+       "**To understand.** Your condition, the proposed treatment, the alternatives, the risks and the cost, in a language you understand.",
+       "**To know who treats you, and where.** You get the dentist's name and the place of treatment in writing before you travel, and hear about any change before anything starts.",
+       "**To know what goes in your mouth.** The implant brand, the crown material and where they come from are written in your plan.",
+       "**To take your time.** Talk to your own dentist or get a second opinion first.",
+       "**To choose.** Pick your dentist, ask for a different one, or go elsewhere."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Your rights during treatment",
+    "blocks": [
+     {
+      "ul": [
+       "**Nothing without your consent.** No procedure begins, least of all filing or removing teeth, until you have agreed in writing.",
+       "**To stop.** You can refuse a step or withdraw consent before it is carried out, once the effect has been explained.",
+       "**Safety and privacy.** Sterile conditions, and respect for your privacy, faith and culture.",
+       "**Equal treatment,** whatever your nationality, language, religion or gender."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Your rights after treatment",
+    "blocks": [
+     {
+      "ul": [
+       "**Your records are yours.** Reports, X-rays, treatment plan, invoice, implant cards, guarantee and aftercare instructions.",
+       "**Follow-up that doesn't end at the airport.** Our team stays in touch once you are home.",
+       "**To complain freely.** To us or straight to the authorities. It's your choice."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Ten commitments you can hold us to",
+    "blocks": [
+     {
+      "ol": [
+       "**Clarity before you fly.** A written initial plan with treatment, materials, timing and expected cost.",
+       "**No payment before the exam.** You pay after it, once you have agreed to the final plan.",
+       "**Licensed care only.** You are treated in a facility licensed by the Turkish Ministry of Health, by dentists who carry compulsory malpractice insurance.",
+       "**Your language.** An interpreter and a coordinator at every step, at no charge.",
+       "**Real consent.** You never sign a page you don't understand, or before your questions are answered.",
+       "**An honest price.** No low quote to bring you in, followed by a higher one on arrival.",
+       "**Complete records.** Handed over when you finish, or whenever you ask.",
+       "**Confidentiality.** Your data and photos are used only as you have agreed.",
+       "**A written guarantee.** Clear periods and terms you can read before you agree.",
+       "**Replies on time.** Every complaint has a deadline, and we never stand between you and the authorities."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "What if the exam changes the plan?",
+    "blocks": [
+     {
+      "p": "An online assessment is a first opinion based on the photos and X-rays you send. The exam can show what a picture can't, such as bone density or decay under an old filling. Looking again is part of proper care. It is not going back on what was agreed."
+     },
+     {
+      "ol": [
+       "**Everything stops** until you agree to the new plan in writing.",
+       "**You see why,** on the X-ray or photos, explained in your language.",
+       "**You get an itemised price.** The original items keep their price, and only the new ones are added.",
+       "**You take your time** to think or ask someone else, without pressure.",
+       "**You can decline** all or part of it, and you don't pay for work that hasn't been done."
+      ]
+     },
+     {
+      "p": "If you decide to go home without treatment, your travel, your stay and any services you used are yours to pay. There is one exception: the plan changed because of a mistake we made before you travelled, such as carelessly reading a clear X-ray you had sent us. In that case you don't bear those costs."
+     }
+    ]
+   },
+   {
+    "h": "Dental guarantee: how long and what for",
+    "blocks": [
+     {
+      "p": "The rule is simple. If the problem is shown to come from the diagnosis, the work or the materials, you don't pay to have it fixed."
+     },
+     {
+      "table": [
+       [
+        "Treatment",
+        "Period",
+        "What is covered"
+       ],
+       [
+        "Dental implants (the implanted part)",
+        "Lifetime",
+        "The implant not bonding with the bone, or breaking, because of a fault in the material or the work"
+       ],
+       [
+        "Zirconia and E-max crowns and bridges",
+        "10 years",
+        "Breakage, and faults in making or fitting"
+       ],
+       [
+        "Veneers",
+        "5 years",
+        "Coming loose or cracking, unless caused by misuse"
+       ],
+       [
+        "Fillings and root canals",
+        "2 years",
+        "A failed filling, or retreatment needed because of how the work was done"
+       ],
+       [
+        "Removable dentures",
+        "2 years",
+        "Faults in making or fitting"
+       ],
+       [
+        "Temporary teeth",
+        "The recovery period, up to 6 months",
+        "Normal use during recovery"
+       ]
+      ]
+     },
+     {
+      "p": "\"Lifetime\" means the implant guarantee has no end date as long as its conditions are met. It doesn't mean every problem is covered automatically, or that a medical result is promised. Nobody can honestly promise that. [The guarantee in detail](/guarantee)"
+     }
+    ]
+   },
+   {
+    "h": "How to keep your guarantee valid",
+    "blocks": [
+     {
+      "ul": [
+       "Clean your teeth daily and follow the aftercare instructions you were given.",
+       "Go to the check-ups and X-rays your dentist schedules.",
+       "Wear your night guard if you were prescribed one.",
+       "Don't smoke while you are healing.",
+       "Tell us before another dentist alters the work. If it's urgent, get treated first and tell us afterwards.",
+       "List all your illnesses and medicines, and tell us when they change."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "What the guarantee doesn't cover",
+    "blocks": [
+     {
+      "p": "We would rather you read this now than find out later."
+     },
+     {
+      "table": [
+       [
+        "Reason",
+        "For example"
+       ],
+       [
+        "Natural changes in the body",
+        "Bone or gums receding with age, illness or medication"
+       ],
+       [
+        "Neglected care",
+        "Gum disease or decay after missed cleaning and check-ups"
+       ],
+       [
+        "The natural tooth under a crown",
+        "A later root fracture, gum disease or nerve infection, unless the crown caused it"
+       ],
+       [
+        "Misuse and accidents",
+        "Chewing ice, opening things with your teeth, falls and sports injuries"
+       ],
+       [
+        "Grinding without a guard",
+        "Cracks and breaks when a guard was prescribed but not worn"
+       ],
+       [
+        "Heavy smoking against advice",
+        "An implant that doesn't bond, or inflammation around it"
+       ],
+       [
+        "Changes by another dentist",
+        "When not agreed with us in writing"
+       ],
+       [
+        "Health information left out",
+        "An illness or medicine we asked about and weren't told of"
+       ],
+       [
+        "Normal ageing of materials",
+        "Slight wear, or a shade that differs from your natural teeth over the years"
+       ],
+       [
+        "Travel and stay",
+        "Flights, hotel and transfers when you return for a correction"
+       ]
+      ]
+     },
+     {
+      "p": "A medical reason on this list doesn't mean an automatic no. Every case is looked at individually, and if a treatment error played a part, we carry our full share of putting it right."
+     }
+    ]
+   },
+   {
+    "h": "How to make a guarantee claim",
+    "blocks": [
+     {
+      "ol": [
+       "**Send us** a description of what you feel, photos, and a report from your local dentist if you have one.",
+       "**Within 48 hours** your case is opened and passed to the dentist who treated you for a remote assessment.",
+       "**Within 7 days of a complete file** you receive a written decision with the cause and the repair plan.",
+       "**Not convinced?** You can get a second opinion. Certified reports from your country are accepted as part of the assessment."
+      ]
+     },
+     {
+      "btn": "Ask about your guarantee"
+     }
+    ]
+   },
+   {
+    "h": "How to make a complaint",
+    "blocks": [
+     {
+      "p": "We'd like to hear from you first, because it's the quickest way to a solution. You are free to go to the authorities at any point."
+     },
+     {
+      "table": [
+       [
+        "Step",
+        "Deadline"
+       ],
+       [
+        "We confirm your complaint",
+        "Within 24 hours"
+       ],
+       [
+        "Quality management proposes a solution",
+        "Within 7 days of a complete file"
+       ],
+       [
+        "Final written decision with reasons",
+        "Within 14 days of a complete file"
+       ]
+      ]
+     },
+     {
+      "p": "**Email:** patientcare@gmedix.online"
+     },
+     {
+      "p": "**Complaints line:** +90 549 872 80 12"
+     },
+     {
+      "p": "**In an emergency:** bleeding that won't stop, trouble breathing or swallowing, or swelling with fever. Go to the nearest A&E straight away, then tell us."
+     }
+    ]
+   },
+   {
+    "h": "Who protects patients in Turkey?",
+    "blocks": [
+     {
+      "table": [
+       [
+        "Authority",
+        "When to contact them"
+       ],
+       [
+        "Patient rights unit where you were treated",
+        "The first official place to register a complaint"
+       ],
+       [
+        "Istanbul Provincial Health Directorate (İl Sağlık Müdürlüğü)",
+        "A complaint about a health facility or treatment"
+       ],
+       [
+        "Ministry of Health line 184 (SABİM)",
+        "From inside Turkey"
+       ],
+       [
+        "International patient line +90 850 288 38 38",
+        "24 hours a day, with English among its languages"
+       ],
+       [
+        "Consumer arbitration committee",
+        "Financial claims up to a limit updated every year"
+       ]
+      ]
+     },
+     {
+      "p": "Going home doesn't end your rights. You can follow up a complaint remotely or appoint a lawyer in Turkey."
+     }
+    ]
+   },
+   {
+    "h": "The laws behind your rights",
+    "blocks": [
+     {
+      "ul": [
+       "**Patient Rights Regulation (1998, as amended):** information, consent, privacy, refusing treatment and complaints. It applies to Turkish and foreign patients alike.",
+       "**International Health Tourism Regulation (26 April 2025):** nobody may work in this field without authorisation. It requires a 24-hour service in at least two foreign languages and complaint handling.",
+       "**Consumer Protection Law 6502:** if a service is shown to be defective, you may choose to have it done again, repaired free of charge, reduced in price, or cancelled and refunded.",
+       "**Code of Obligations 6098:** the basis for claiming damages.",
+       "**Law 1219:** compulsory malpractice insurance for every dentist.",
+       "**Data Protection Law 6698 (KVKK):** strict rules on using and sharing your health data."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Your data and photos",
+    "blocks": [
+     {
+      "ul": [
+       "Your data is kept in an electronic file to look after you and check your guarantee, until you ask us to delete it.",
+       "Before-and-after photos are published only with your separate, explicit consent.",
+       "If you withdraw it, the photos are removed within one working day.",
+       "You can ask who has seen your data, correct it or have it deleted."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Flights, hotel and transfers: your questions",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Which transport and accommodation are included?",
+        "a": "Rides within Istanbul during your treatment are included, for you and your companions. The VIP package adds airport pick-up and drop-off and a stay at the hotel you choose. You always book and pay for your own flight."
+       },
+       {
+        "q": "If my treatment fails, do you pay for my flight and hotel?",
+        "a": "No. We make sure the treatment itself is corrected under your guarantee, and you don't pay for the correction. Flights, hotel and transfers for the return visit are yours to pay, because travel is a separate service from treatment."
+       },
+       {
+        "q": "What if my hotel or driver isn't there as agreed?",
+        "a": "Call your coordinator right away. If we arranged it, we find a replacement or compensate you immediately. This is a commitment of its own and has no effect on your treatment or guarantee."
+       },
+       {
+        "q": "Who pays if I miss my flight?",
+        "a": "If an organisational mistake of ours caused it, we pay for the ticket and, if needed, your stay. If the cause lies with the airline or something outside our control, the airline's conditions apply and we help you rearrange your appointments."
+       },
+       {
+        "q": "Who pays if I need extra days to recover?",
+        "a": "You pay for the extra nights. A hotel stay is a travel service even when the reason is medical. We tell you the cost before anything is booked."
+       },
+       {
+        "q": "What if I come back to have temporary teeth refitted?",
+        "a": "You pay for the flight, one or two hotel nights and transfers. The temporary teeth themselves are covered during recovery, for up to six months."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Guarantee and safety: your questions",
+    "blocks": [
+     {
+      "faq": [
+       {
+        "q": "Is it safe to get your teeth done in Turkey?",
+        "a": "It depends on who treats you and what is agreed beforehand. Check the licence, get the dentist's name and the materials in writing, and don't pay for treatment before an exam. No dental treatment is free of risk, wherever you have it."
+       },
+       {
+        "q": "Is a lifetime implant guarantee real?",
+        "a": "Yes, and it is written in your document. It covers the implant itself when failure comes from the material or the work, provided you keep up care and check-ups."
+       },
+       {
+        "q": "Do I pay a deposit before I travel?",
+        "a": "You are not asked to pay for treatment before the exam. You know the cost of any travel service you choose in advance."
+       },
+       {
+        "q": "What if my dentist at home says the work is poor?",
+        "a": "Send us the report. It becomes part of your case, and you receive a written answer with reasons."
+       },
+       {
+        "q": "Do I lose the guarantee if another dentist treats me?",
+        "a": "Urgent care needs no permission. For changes to the work itself, agree them with us in writing first, so that responsibility can still be established."
+       },
+       {
+        "q": "How do I check that Gmedix is authorised?",
+        "a": "Our authorisation certificate is number AK-1736. You can check it on the [official verification page](https://aracikurulus.ushas.com.tr/belge_goster?belge_no=AK-1736&id=4242)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Start by knowing where you stand",
+    "blocks": [
+     {
+      "p": "Send your photos or X-ray and receive a clear initial plan, free and with no obligation. Read it, ask questions, and decide in your own time."
+     },
+     {
+      "btn": "Get your free assessment"
+     },
+     {
+      "p": "*References:* [International Health Tourism Regulation, 2025](https://www.lexpera.com.tr/mevzuat/yonetmelikler/uluslararasi-saglik-turizmi-ve-turistin-sagligi-hakkinda-yonetmelik-4) · [International patient line](https://shgmturizmdb.saglik.gov.tr/EN,69450/0-850-288-38-38-international-patient-assistance-unit-interpreting-and-call-center-continues-service.html)"
+     }
+    ]
+   }
+  ]
  },
  "/medical-tourism/patient-journey": {
   "meta": {
@@ -2760,7 +3263,7 @@
        },
        {
         "q": "Who pays for travel if something needs correcting?",
-        "a": "You pay for the flight and hotel. The correction itself follows your guarantee document. If the cause is an organisational mistake of ours, we cover the loss. [Guarantee and travel](/guarantee)"
+        "a": "You pay for the flight, hotel and transfers, even when the treatment itself is corrected under your guarantee at no cost to you. Mistakes of ours in the hotel, transfers or ticket are a separate matter, and we compensate you for them. [Treatment and travel: who covers what](/patient-rights)"
        },
        {
         "q": "Can my child be treated too?",
@@ -2974,8 +3477,8 @@
      "**Free choice and cancellation.** Before treatment starts, you may get a second opinion or choose another clinic with no cancellation fee from Gmedix. Agreed services already used, such as hotel and transfers, are payable. If part of the treatment is done, the completed work, its cost and the effect of changing the plan are explained before anything continues.",
      "**Your health information.** You tell us and the dentist accurately about illnesses and medication, and follow aftercare instructions.",
      "**Guarantee.** As set out in the written document you receive. No one can guarantee a specific medical result.",
-     "**If the mistake is ours.** We make good any loss caused by an organisational mistake on our part. That includes your flight ticket and, if needed, your stay. The treating clinic is responsible for correcting a medical error under your guarantee, and we follow it through with you.",
-     "**Complaints.** As described on the guarantee and patient rights page.",
+     "**If the mistake is ours.** Treatment and travel are two separate commitments. A failed treatment or medical error is corrected under your guarantee, without charge for the correction. Flights, hotel and transfers are not part of that cover. If we make an organisational mistake with your hotel, transfers or ticket, we compensate you for that mistake, including the ticket and, if needed, your stay. This does not limit your rights under the law. [Details](/patient-rights)",
+     "**Complaints.** As described on the [patient rights page](/patient-rights).",
      "**Supervision.** Our work is overseen by the Turkish Ministry of Health, the Ministry of Trade (consumer protection) and the Ministry of Culture and Tourism."
     ]
    }

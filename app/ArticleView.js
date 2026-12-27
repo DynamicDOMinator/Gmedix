@@ -1,13 +1,13 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "./LocaleLink";
 import { Blocks } from "./Sections";
 import { useLanguage } from "./LanguageContext";
 
 // Article page, in the card style of the legal pages.
-export default function ArticleView({ article }) {
+export default function ArticleView({ article, next }) {
   const { t } = useLanguage();
   const groups = [];
   article.blocks.forEach((b) => {
@@ -36,6 +36,25 @@ export default function ArticleView({ article }) {
           ))}
         </div>
       </div>
+
+      {/* Other articles and pages */}
+      <aside className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-24">
+        <h2 className="text-2xl md:text-3xl font-bold font-outfit text-[#0D1B2A] mb-10 text-center">{t.readNext}</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {next.map((a) => (
+            <Link key={a.route} href={a.route} className="group flex flex-col bg-gray-100 rounded-[2.5rem] p-8 border border-gray-100 hover:border-[#C9A96E]/30 transition-all">
+              <h3 className="text-xl font-black font-outfit text-[#0D1B2A] mb-4 tracking-tight rtl:leading-snug">{a.title}</h3>
+              <p className="text-gray-500 text-sm leading-relaxed mb-8">{a.desc}</p>
+              <span className="mt-auto inline-flex items-center gap-2 text-[#C9A96E] text-xs font-black uppercase tracking-widest group-hover:gap-4 transition-all">
+                {t.learnMore} <ArrowRight size={14} />
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div className="text-center mt-12">
+          <Link href="/blog" className="text-[#0D1B2A] text-xs font-black uppercase tracking-widest hover:text-[#C9A96E] transition-colors">{t.blog}</Link>
+        </div>
+      </aside>
     </article>
   );
 }
