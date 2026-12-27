@@ -39,15 +39,17 @@ function WordReveal({ text, className, delay = 0.3 }) {
       initial="hidden"
       animate="visible"
     >
-      {words.map((word, i) => (
+      {words.map((word, i) => [
         <motion.span
           key={i}
           variants={wordVariant}
-          className="inline-block me-[0.25em] last:me-0"
+          className="inline-block"
         >
           {word}
-        </motion.span>
-      ))}
+        </motion.span>,
+        // Words are separated by a real space, so that search engines and screen readers get separate words.
+        " ",
+      ])}
     </motion.h1>
   );
 }
