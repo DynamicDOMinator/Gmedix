@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
     description,
     alternates: { canonical: languages[lang], languages },
     openGraph: { title, description, url: languages[lang], siteName: "Gmedix", type: "article", images: [image ? { url: image.src, alt: image.alt } : "/hollywood_smile.png"] },
-    icons: { icon: "/logo2.png" },
+    icons: { icon: "/fav.png" },
   };
 }
 
