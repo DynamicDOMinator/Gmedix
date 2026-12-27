@@ -11,8 +11,8 @@ import BeforeAfterSlider from "../../BeforeAfterSlider";
 import Gallery from "../../Gallery";
 
 const caseImages = [
-  { before: "/compare3.webp", after: "/compare4.webp" },
-  { before: "/compare2.webp", after: "/compare1.webp" },
+  { before: "/compare3.webp?v=gmedix", after: "/compare4.webp?v=gmedix" },
+  { before: "/compare2.webp?v=gmedix", after: "/compare1.webp?v=gmedix" },
 ];
 
 export default function ResultsPage({ c }) {
@@ -91,10 +91,10 @@ export default function ResultsPage({ c }) {
              <p className="text-gray-500">{r.galleryText}</p>
           </div>
           <Gallery alt={r.galleryTitle} images={[
-            "/Screenshot1.png", "/Screenshot2.png", "/Screenshot3.png", 
-            "/Screenshot4.png", "/Screenshot5.png", "/Screenshot6.png", 
-            "/Screenshot7.png", "/Screenshot8.png", "/Screenshot9.png", 
-            "/Screenshot10.png"
+            "/Screenshot1.png?v=gmedix", "/Screenshot2.png?v=gmedix", "/Screenshot3.png?v=gmedix", 
+            "/Screenshot4.png?v=gmedix", "/Screenshot5.png?v=gmedix", "/Screenshot6.png?v=gmedix", 
+            "/Screenshot7.png?v=gmedix", "/Screenshot8.png?v=gmedix", "/Screenshot9.png?v=gmedix", 
+            "/Screenshot10.png?v=gmedix"
           ]} />
         </div>
       </section>

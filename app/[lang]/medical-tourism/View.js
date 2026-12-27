@@ -10,8 +10,8 @@ import FadeIn from "../../FadeIn";
 
 const icons = [Hotel, Car, Globe, Plane, Shield, Heart];
 const cards = [
-  { href: "/medical-tourism/packages", image: "/Screenshot3.png" },
-  { href: "/medical-tourism/patient-journey", image: "/Screenshot5.png" },
+  { href: "/medical-tourism/packages", image: "/Screenshot3.png?v=gmedix" },
+  { href: "/medical-tourism/patient-journey", image: "/Screenshot5.png?v=gmedix" },
 ];
 
 export default function MedicalTourismPage({ c }) {

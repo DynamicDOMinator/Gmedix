@@ -62,7 +62,7 @@ export default function AboutPage({ c }) {
             </FadeIn>
             <FadeIn direction="right">
               <div className="relative rounded-[3rem] overflow-hidden aspect-square shadow-2xl">
-                <Image src="/Screenshot8.png" alt={mission.h} fill className="object-cover" />
+                <Image src="/Screenshot8.png?v=gmedix" alt={mission.h} fill className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-white to-transparent opacity-40" />
               </div>
             </FadeIn>

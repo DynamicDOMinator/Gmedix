@@ -8,15 +8,15 @@ import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 
 const services = [
-  { id: "general", href: "/services/general-dentistry", image: "/Screenshot1.png" },
+  { id: "general", href: "/services/general-dentistry", image: "/Screenshot1.png?v=gmedix" },
   { id: "cosmetic", href: "/services/cosmetic-dentistry", image: "/hollywood_smile.png" },
   { id: "implants", href: "/services/dental-implants", image: "/dental_man.png" },
-  { id: "orthodontics", href: "/services/orthodontics", image: "/Screenshot4.png" },
-  { id: "endodontics", href: "/services/endodontics", image: "/Screenshot7.png" },
-  { id: "oral_surgery", href: "/services/oral-surgery", image: "/Screenshot10.png" },
+  { id: "orthodontics", href: "/services/orthodontics", image: "/Screenshot4.png?v=gmedix" },
+  { id: "endodontics", href: "/services/endodontics", image: "/Screenshot7.png?v=gmedix" },
+  { id: "oral_surgery", href: "/services/oral-surgery", image: "/Screenshot10.png?v=gmedix" },
   { id: "periodontics", href: "/services/periodontics", image: "/dental_implants.png" },
-  { id: "veneers", href: "/veneers", image: "/Screenshot8.png" },
-  { id: "crowns", href: "/zirconia-crowns", image: "/Screenshot9.png" },
+  { id: "veneers", href: "/veneers", image: "/Screenshot8.png?v=gmedix" },
+  { id: "crowns", href: "/zirconia-crowns", image: "/Screenshot9.png?v=gmedix" },
 ];
 
 export default function ServicesPage({ c }) {

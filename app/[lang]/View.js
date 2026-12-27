@@ -53,7 +53,7 @@ function WordReveal({ text, className, delay = 0.3 }) {
 }
 
 const cardIcons = [Globe, Shield, Heart, Award];
-const pillarImages = ["/dental_man.png", "/Screenshot9.png", "/hollywood_smile.png", "/Screenshot4.png", "/dental_implants.png", "/hotel_gonen.png"];
+const pillarImages = ["/dental_man.png", "/Screenshot9.png?v=gmedix", "/hollywood_smile.png", "/Screenshot4.png?v=gmedix", "/dental_implants.png", "/hotel_gonen.png"];
 
 export default function Home({ c, reviews }) {
   const { t } = useLanguage();
@@ -240,7 +240,7 @@ export default function Home({ c, reviews }) {
               viewport={{ once: true }}
               transition={{ duration: 1 }}
             >
-              <Image src="/Screenshot1.png" alt={h.workTitle} fill className="object-cover" />
+              <Image src="/Screenshot1.png?v=gmedix" alt={h.workTitle} fill className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-white to-transparent opacity-40"></div>
               <div className="absolute bottom-8 left-8 right-8 p-6 bg-black/10 backdrop-blur-2xl rounded-2xl border border-gray-200">
                 <p className="text-[#0D1B2A] text-sm font-bold leading-relaxed italic">
@@ -366,8 +366,8 @@ export default function Home({ c, reviews }) {
             <FadeIn direction="left">
               <div className="p-4 bg-gray-100 rounded-[2rem] border border-gray-200 shadow-3xl">
                 <BeforeAfterSlider
-                  beforeImage="/compare2.webp"
-                  afterImage="/compare1.webp"
+                  beforeImage="/compare2.webp?v=gmedix"
+                  afterImage="/compare1.webp?v=gmedix"
                   labels={t.beforeAfter}
                 />
               </div>
@@ -375,8 +375,8 @@ export default function Home({ c, reviews }) {
             <FadeIn direction="right">
               <div className="p-4 bg-gray-100 rounded-[2rem] border border-gray-200 shadow-3xl">
                 <BeforeAfterSlider
-                  beforeImage="/compare3.webp"
-                  afterImage="/compare4.webp"
+                  beforeImage="/compare3.webp?v=gmedix"
+                  afterImage="/compare4.webp?v=gmedix"
                   labels={t.beforeAfter}
                 />
               </div>

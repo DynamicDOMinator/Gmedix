@@ -4,6 +4,9 @@
 // prefix (/ar/about, /de/about, /ru/about). Internally every page is rendered by
 // app/[lang]/..., so root URLs are rewritten to /en/... without changing the address.
 const nextConfig = {
+  images: {
+    localPatterns: [{ pathname: "/**" }],
+  },
   async redirects() {
     const prefix = ["", "/ar", "/de", "/ru"];
     return [
