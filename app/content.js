@@ -48,7 +48,7 @@ export function pageMetadata(lang, route) {
       locale: OG_LOCALE[lang],
       images: ["/hollywood_smile.png"],
     },
-    icons: { icon: "/fav.png" },
+    icons: { icon: "/gmedix-fav.png" },
   };
 }
 

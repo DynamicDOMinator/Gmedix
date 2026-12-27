@@ -20,7 +20,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-1">
             <Link href="/" className="inline-flex items-center gap-2 mb-8 group">
-              <Image src="/logo2.png" alt="GMedix" width={200} height={200} className="w-auto h-16 md:h-20 object-contain" />
+              <Image src="/gmedix-logo.png" alt="GMedix" width={200} height={200} className="w-auto h-16 md:h-20 object-contain" />
             </Link>
             <p className="text-gray-500 text-sm leading-relaxed mb-8">
               {l.desc}

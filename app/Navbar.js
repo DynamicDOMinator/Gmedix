@@ -113,7 +113,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link href="/" className="flex items-center shrink-0 transition-all" onClick={() => setIsMobileMenuOpen(false)}>
               <Image
-                src="/logo2.png"
+                src="/gmedix-logo.png"
                 alt="GMedix"
                 width={150}
                 height={150}
@@ -199,7 +199,7 @@ export default function Navbar() {
       >
         {/* Drawer header */}
         <div className="flex items-center justify-between p-5 border-b border-gray-100 shrink-0">
-          <Image src="/logo2.png" alt="GMedix" width={150} height={150} className="w-auto h-14 object-contain" />
+          <Image src="/gmedix-logo.png" alt="GMedix" width={150} height={150} className="w-auto h-14 object-contain" />
           <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-[#0D1B2A] hover:bg-gray-100 rounded-lg">
             <X size={24} />
           </button>

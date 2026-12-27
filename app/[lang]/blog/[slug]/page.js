@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
     description,
     alternates: { canonical: languages[lang], languages },
     openGraph: { title, description, url: languages[lang], siteName: "Gmedix", type: "article", images: [image ? { url: image.src, alt: image.alt } : "/hollywood_smile.png"] },
-    icons: { icon: "/fav.png" },
+    icons: { icon: "/gmedix-fav.png" },
   };
 }
 
@@ -37,7 +37,7 @@ export default async function Page({ params }) {
     inLanguage: lang,
     mainEntityOfPage: articleUrls(article)[lang],
     author: { "@type": "Organization", name: "Gmedix", url: SITE_URL },
-    publisher: { "@type": "Organization", name: "Gmedix", logo: { "@type": "ImageObject", url: `${SITE_URL}/logo2.png` } },
+    publisher: { "@type": "Organization", name: "Gmedix", logo: { "@type": "ImageObject", url: `${SITE_URL}/gmedix-logo.png` } },
   };
   return (
     <>

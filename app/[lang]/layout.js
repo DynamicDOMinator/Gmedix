@@ -17,7 +17,7 @@ const organization = {
   name: "Gmedix",
   legalName: "GRAVİTY İVORY LUMO GMEDİX SAĞLIK TURİZMİ LİMİTED ŞİRKETİ",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo2.png`,
+  logo: `${SITE_URL}/gmedix-logo.png`,
   email: "patientcare@gmedix.online",
   address: {
     "@type": "PostalAddress",
